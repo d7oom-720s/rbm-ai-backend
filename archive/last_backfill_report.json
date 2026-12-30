@@ -1,0 +1,16 @@
+{
+  "runAt": "2026-12-30T20:12:02.995080+00:00",
+  "added": 77,
+  "remainingCandidates": 80,
+  "dupesSkipped": 45,
+  "excluded": 29,
+  "multiImageAdded": 49,
+  "avgImagesBatch": 2.87,
+  "totalArchived": 128,
+  "activeBrands": 49,
+  "totalBrands": 78,
+  "blockedSources": [
+    "عرب جي تي (ERR)"
+  ],
+  "pushSent": 0
+}
