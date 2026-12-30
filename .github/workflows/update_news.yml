@@ -1,11 +1,16 @@
-name: Update RPM AI News Archive
+name: Update Apex News Archive
 
 on:
   schedule:
     # Runs automatically every 3 hours (UTC)
     - cron: "0 */3 * * *"
   workflow_dispatch:
-    # Allows manual one-click run from GitHub Actions tab
+    inputs:
+      test_push:
+        description: "Send a single FCM test push without fetching news"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -31,7 +36,15 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Fetch, rank, extract real images & process with Gemini AI
+      - name: Send FCM test push
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.test_push == true }}
+        env:
+          PYTHONUNBUFFERED: "1"
+          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+        run: python scripts/fetch_and_process.py --send-test-push
+
+      - name: Fetch, rank, extract real images, process with Gemini & send FCM
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.test_push == true) }}
         env:
           PYTHONUNBUFFERED: "1"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -39,10 +52,11 @@ jobs:
         run: python scripts/fetch_and_process.py
 
       - name: Commit updated permanent archive
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.test_push == true) }}
         run: |
           if [ -n "$(git status --porcelain archive/)" ]; then
-            git config user.name "RPM AI Bot"
-            git config user.email "bot@rpmai.local"
+            git config user.name "Apex News Bot"
+            git config user.email "bot@apex.local"
             git add archive/
             git commit -m "chore(archive): update live automotive news [skip ci]"
             git push

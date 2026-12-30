@@ -419,38 +419,78 @@ def call_gemini_batch(
     return {}
 
 
+def _init_firebase_app(sa_raw: str) -> bool:
+    import firebase_admin
+    from firebase_admin import credentials
+
+    if not firebase_admin._apps:
+        cred = credentials.Certificate(json.loads(sa_raw))
+        firebase_admin.initialize_app(cred)
+    return True
+
+
+def send_fcm_notifications(articles_to_push: list[dict[str, Any]], max_pushes: int = 2) -> None:
+    """Sends closed-app Android FCM push notifications independently of Firestore."""
+    sa_raw = os.environ.get("FIREBASE_SERVICE_ACCOUNT_JSON", "").strip()
+    if not sa_raw:
+        print("[FCM] skipped: FIREBASE_SERVICE_ACCOUNT_JSON secret not set.", flush=True)
+        return
+    if not articles_to_push:
+        return
+    try:
+        from firebase_admin import messaging
+
+        _init_firebase_app(sa_raw)
+        sent = 0
+        for art in articles_to_push[:max_pushes]:
+            title = str(art.get("titleAr") or "خبر جديد في Apex")[:120]
+            body = str(art.get("summaryAr") or "")[:160]
+            msg = messaging.Message(
+                notification=messaging.Notification(
+                    title=title,
+                    body=body,
+                    image=art.get("imageUrl") if str(art.get("imageUrl") or "").startswith("https://") else None,
+                ),
+                android=messaging.AndroidConfig(
+                    priority="high",
+                    notification=messaging.AndroidNotification(
+                        channel_id="apex_breaking_news",
+                        icon="ic_stat_apex",
+                        color="#FF202D",
+                        click_action="FLUTTER_NOTIFICATION_CLICK",
+                    ),
+                ),
+                data={
+                    "articleId": str(art.get("id") or ""),
+                    "type": "article",
+                },
+                topic="rpm_breaking_news",
+            )
+            msg_id = messaging.send(msg)
+            sent += 1
+            print(f"[FCM] SENT {sent}: id={msg_id} | {title[:55]}", flush=True)
+    except Exception as e:
+        print(f"[FCM] error: {e}", flush=True)
+
+
 def sync_to_firestore(new_articles: list[dict[str, Any]]) -> None:
+    """Optional cloud Firestore mirror — skipped cleanly if no Firestore DB is created yet."""
     sa_raw = os.environ.get("FIREBASE_SERVICE_ACCOUNT_JSON", "").strip()
     if not sa_raw or not new_articles:
         return
     try:
-        import firebase_admin
-        from firebase_admin import credentials, firestore, messaging
+        from firebase_admin import firestore
 
-        if not firebase_admin._apps:
-            cred = credentials.Certificate(json.loads(sa_raw))
-            firebase_admin.initialize_app(cred)
+        _init_firebase_app(sa_raw)
         db = firestore.client()
         batch = db.batch()
         for art in new_articles:
             ref = db.collection("articles").document(art["id"])
             batch.set(ref, art, merge=True)
         batch.commit()
-        print(f"Synced {len(new_articles)} articles to Firestore.")
-
-        urgent = [a for a in new_articles if a.get("importanceScore", 0) >= 8]
-        for art in urgent[:2]:
-            msg = messaging.Message(
-                notification=messaging.Notification(
-                    title=art["titleAr"],
-                    body=art["summaryAr"][:140],
-                ),
-                data={"articleId": art["id"], "type": "article"},
-                topic="rpm_breaking_news",
-            )
-            messaging.send(msg)
+        print(f"[Firestore] Synced {len(new_articles)} articles.", flush=True)
     except Exception as e:
-        print(f"[Firestore/FCM] skipped: {e}")
+        print(f"[Firestore] optional mirror skipped: {e}", flush=True)
 
 
 def build_region_ids(source_regions: list[str], country_code: str, text: str) -> list[str]:
@@ -480,7 +520,20 @@ def build_region_ids(source_regions: list[str], country_code: str, text: str) ->
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="Fetch and rank feeds without calling Gemini or writing archive")
+    ap.add_argument("--send-test-push", action="store_true", help="Send a single test FCM push notification using the latest archived article")
     args = ap.parse_args()
+
+    if args.send_test_push:
+        arch = load_json(ARTICLES_PATH, [])
+        if arch:
+            send_fcm_notifications([arch[0]], max_pushes=1)
+        else:
+            send_fcm_notifications([{
+                "id": "test",
+                "titleAr": "Apex — تم ربط الإشعارات بنجاح",
+                "summaryAr": "سيصلك هنا إشعار فوري بأهم أخبار السيارات والتسريبات.",
+            }], max_pushes=1)
+        return
 
     cfg = load_json(SOURCES_PATH, {})
     profile = load_json(PROFILE_PATH, {})
@@ -719,6 +772,12 @@ def main() -> None:
         save_json(ARTICLES_PATH, archive)
         save_json(LATEST_PATH, archive[:latest_limit])
         save_json(SEEN_PATH, sorted(seen_set)[-12000:])
+        urgent = [
+            a for a in new_articles
+            if a.get("importanceScore", 0) >= 8 or a.get("tier") == "A"
+        ]
+        urgent.sort(key=lambda a: (a.get("importanceScore", 0), a.get("priorityScore", 0)), reverse=True)
+        send_fcm_notifications(urgent, max_pushes=2)
         sync_to_firestore(new_articles)
 
     meta = {
