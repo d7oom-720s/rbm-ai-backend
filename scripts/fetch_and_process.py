@@ -205,19 +205,35 @@ def fetch_page_images(article_url: str) -> list[str]:
     return imgs[:4]
 
 
-def match_entities(text: str, catalog: list[dict[str, Any]], max_items: int = 3) -> list[str]:
-    norm = normalize_text(text)
+def match_entities(
+    text: str,
+    catalog: list[dict[str, Any]],
+    max_items: int = 3,
+    title_text: str = "",
+) -> list[str]:
     found: list[str] = []
-    for item in catalog:
-        candidates = [item.get("nameEn", ""), item.get("nameAr", ""), *item.get("aliases", [])]
-        for c in candidates:
-            nc = normalize_text(c)
-            if len(nc) >= 3 and re.search(rf"(?<!\w){re.escape(nc)}(?!\w)", norm):
-                found.append(item["id"])
-                break
-        if len(found) >= max_items:
-            break
+    # Match headline first so comparison mentions in excerpt (e.g. "vs G63") never hijack primary brand!
+    pass_texts = [normalize_text(title_text), normalize_text(text)] if title_text else [normalize_text(text)]
+    for norm in pass_texts:
+        if not norm:
+            continue
+        for item in catalog:
+            if item["id"] in found:
+                continue
+            candidates = [item.get("nameEn", ""), item.get("nameAr", ""), *item.get("aliases", [])]
+            for c in candidates:
+                nc = normalize_text(c)
+                if len(nc) >= 3 and re.search(rf"(?<!\w){re.escape(nc)}(?!\w)", norm):
+                    found.append(item["id"])
+                    break
+            if len(found) >= max_items:
+                return found
     return found
+
+
+def clean_stray_scripts(text: str) -> str:
+    """Strips stray accidental tokens (e.g., Thai/Hangul/CJK glitches from fast LLM outputs)."""
+    return re.sub(r"[\u0E00-\u0E7F\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF\u0400-\u04FF]+", "", text or "").strip()
 
 
 def is_excluded(text: str, profile: dict[str, Any]) -> bool:
@@ -525,9 +541,11 @@ def main() -> None:
                 continue
 
             pub_dt = parse_pub_date(entry)
-            matched_brands = match_entities(combined, brands_ref)
-            matched_tuners = match_entities(combined, tuners_ref)
-            matched_cars = match_entities(combined, cars_ref)
+            if (datetime.now(timezone.utc) - pub_dt).days > 14:
+                continue
+            matched_brands = match_entities(combined, brands_ref, title_text=title)
+            matched_tuners = match_entities(combined, tuners_ref, title_text=title)
+            matched_cars = match_entities(combined, cars_ref, title_text=title)
 
             if src["language"] == "en":
                 ar_hit = arabic_duplicate_match(
@@ -635,12 +653,14 @@ def main() -> None:
 
         country_code = str(ai.get("countryCode") or ("SA" if is_ar else "WW")).upper()[:2]
         country_ar = ai.get("countryAr") or ("السعودية" if is_ar else "عالمي")
-        title_ar = ai.get("titleAr") or c["titleOriginal"]
-        summary_ar = ai.get("summaryAr") or c["excerpt"][:240]
-        ai_summary_ar = ai.get("aiSummaryAr") or (
-            c["excerpt"][:300] if is_ar else f"ملخص أولي من {c['sourceName']}: {c['excerpt'][:220]}"
+        title_ar = clean_stray_scripts(ai.get("titleAr") or c["titleOriginal"])
+        summary_ar = clean_stray_scripts(ai.get("summaryAr") or c["excerpt"][:240])
+        ai_summary_ar = clean_stray_scripts(
+            ai.get("aiSummaryAr")
+            or (c["excerpt"][:300] if is_ar else f"ملخص أولي من {c['sourceName']}: {c['excerpt'][:220]}")
         )
         whats_new = ai.get("whatsNewAr") if isinstance(ai.get("whatsNewAr"), list) else []
+        whats_new = [clean_stray_scripts(str(x)) for x in whats_new if str(x).strip()]
         key_metrics = ai.get("keyMetrics") if isinstance(ai.get("keyMetrics"), list) else []
 
         importance = ai.get("importanceScore")
