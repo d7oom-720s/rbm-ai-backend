@@ -30,10 +30,16 @@ from urllib.parse import quote, urlsplit, urlunsplit
 
 import feedparser
 import requests
+import sys
 from bs4 import BeautifulSoup
 from dateutil import parser as date_parser
 
-ROOT = Path(__file__).resolve().parent.parent
+_SCRIPTS_DIR = Path(__file__).resolve().parent
+if str(_SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(_SCRIPTS_DIR))
+import media_extractor as mx  # noqa: E402
+
+ROOT = _SCRIPTS_DIR.parent
 SOURCES_PATH = ROOT / "sources.json"
 PROFILE_PATH = ROOT / "editorial_profile.json"
 DATA_DIR = ROOT / "data"
@@ -674,7 +680,21 @@ def write_archive_meta(
     skipped_dupes: int = 0,
     excluded_count: int = 0,
     gemini_enabled: bool = False,
+    total_brands: int = 78,
 ) -> dict[str, Any]:
+    active_brands = {b for a in archive for b in (a.get("brandIds") or [])}
+    multi_img = 0
+    total_unique_imgs = 0
+    for a in archive:
+        keys: set[str] = set()
+        for u in [a.get("imageUrl"), *(a.get("galleryImages") or []), *(a.get("galleryUrls") or [])]:
+            if isinstance(u, str) and u.strip():
+                keys.add(mx.canonical_image_key(u))
+        n = len(keys)
+        total_unique_imgs += n
+        if n > 1:
+            multi_img += 1
+    avg_imgs = round(total_unique_imgs / max(len(archive), 1), 2)
     meta = {
         "lastRunAt": datetime.now(timezone.utc).isoformat(),
         "totalArchived": len(archive),
@@ -682,6 +702,11 @@ def write_archive_meta(
         "mergedDupesLastRun": skipped_dupes,
         "excludedLastRun": excluded_count,
         "withImagesCount": sum(1 for a in archive if a.get("imageUrl")),
+        "multiImageCount": multi_img,
+        "avgImagesPerArticle": avg_imgs,
+        "specsTableCount": sum(1 for a in archive if a.get("specsTable")),
+        "activeBrandsCount": len(active_brands),
+        "totalBrandsCount": total_brands,
         "aiProcessedCount": sum(1 for a in archive if a.get("isAiProcessed")),
         "fullReportsCount": sum(1 for a in archive if len(a.get("bodyParagraphsAr") or []) >= 3),
         "leaksAndSpyCount": sum(1 for a in archive if a.get("reportType") in ("leak", "spy")),
@@ -959,18 +984,27 @@ def main() -> None:
             print(f"  [P={c['priorityScore']}] [{c['originalLanguage'].upper()}] img={len(c['rssImages'])} | {c['titleOriginal'][:65]}")
         return
 
-    # Fetch og:image + full readable article body in ONE HTTP pass per winner!
+    # Fetch verified high-res cover + unique galleryImages (2-6) + full article text + specsTable!
     for c in selected:
-        imgs = list(c["rssImages"])
-        page_imgs, page_text = fetch_page_images_and_text(c["sourceUrl"], max_chars=4800)
-        for u in page_imgs:
-            if u not in imgs:
-                imgs.append(u)
-            if len(imgs) >= 4:
-                break
-        c["galleryUrls"] = imgs[:4]
-        c["imageUrl"] = imgs[0] if imgs else None
-        # Prefer richer full scraped text, fall back to RSS content:encoded / excerpt
+        rss_cover = c["rssImages"][0] if c["rssImages"] else None
+        rich = mx.fetch_article_rich_data(
+            c["sourceUrl"],
+            cover_hint=rss_cover,
+            max_chars=4800,
+            max_gallery=6,
+        )
+        if rich["cover"] or rich["galleryImages"]:
+            c["imageUrl"] = rich["cover"]
+            c["galleryImages"] = rich["galleryImages"]
+            c["galleryUrls"] = ([rich["cover"]] if rich["cover"] else []) + list(rich["galleryImages"])
+        else:
+            # Fallback to verified RSS candidates if article HTML returned 403
+            cov, gal, _ = mx.verify_unique_images(c["rssImages"], cover_url=rss_cover, min_width=600, max_gallery=6)
+            c["imageUrl"] = cov
+            c["galleryImages"] = gal
+            c["galleryUrls"] = ([cov] if cov else []) + list(gal)
+        c["specsTable"] = rich["specsTable"]
+        page_text = rich["fullText"]
         best_text = page_text if len(page_text) >= len(c["rssBody"]) else c["rssBody"]
         if len(best_text) < len(c["excerpt"]):
             best_text = c["excerpt"]
@@ -1048,6 +1082,7 @@ def main() -> None:
             "readTimeMinutes": read_mins,
             "whatsNewAr": [str(x) for x in whats_new[:4]],
             "keyMetrics": [str(x) for x in key_metrics[:3]],
+            "specsTable": c.get("specsTable", []),
             "categoryId": cat_id,
             "reportType": report_type,
             "stage": stage,
@@ -1061,6 +1096,7 @@ def main() -> None:
             "tunerIds": c["tunerIds"],
             "carIds": c["carIds"],
             "imageUrl": c["imageUrl"],
+            "galleryImages": c.get("galleryImages", []),
             "galleryUrls": c["galleryUrls"],
             "sourceName": c["sourceName"],
             "sourceUrl": c["sourceUrl"],
@@ -1073,7 +1109,7 @@ def main() -> None:
         }
         new_articles.append(record)
         seen_set.add(aid)
-        print(f"   + [Tier {tier} | {report_type} | P={c['priorityScore']}] img={len(c['galleryUrls'])} paras={len(body_paras)} ai={'Y' if ai else 'N'} | {title_ar[:50]}")
+        print(f"   + [Tier {tier} | {report_type} | P={c['priorityScore']}] img={len(c['galleryUrls'])} specs={len(record['specsTable'])} paras={len(body_paras)} ai={'Y' if ai else 'N'} | {title_ar[:45]}")
 
     if new_articles:
         archive.extend(new_articles)
@@ -1103,6 +1139,7 @@ def main() -> None:
         skipped_dupes=skipped_dupes,
         excluded_count=excluded_count,
         gemini_enabled=bool(api_key),
+        total_brands=len(brands_ref),
     )
     print(f"\nDONE: +{len(new_articles)} new | total={len(archive)} | full={meta['fullReportsCount']} | withImages={meta['withImagesCount']} | ai={meta['aiProcessedCount']}")
 
