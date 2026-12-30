@@ -1,5 +1,232 @@
 [
   {
+    "id": "ce314da4cafdcc7f",
+    "titleAr": "بورشه تؤكد إطلاق النسخة الكهربائية الجديدة من بوستر بفئة GTS",
+    "titleOriginal": "Porsche Confirms the New Electric Boxster Will Launch with a GTS Trim",
+    "summaryAr": "كشفت بورشه بطريقة غير مباشرة عن نسخة GTS الرياضية من سيارتها الرياضية الكهربائية القادمة عبر فيديو على يوتيوب. تؤكد هذه الخطوة حرص العلامة الألمانية على تقديم أداء رياضي بحت حتى في era السيارات الكهربائية.",
+    "aiSummaryAr": "ظهرت فئة GTS لبوستر الكهربائية القادمة في مقطع فيديو رسمي لبورشه، مما يمهد لإطلاق نسخة عالية الأداء. يهم هذا الخبر عشاق الأداء الألماني الرياضي بانتظار التفاصيل الكاملة.",
+    "whatsNewAr": [
+      "ماذا حدث؟ بورشه تشوق لفئة GTS لسيارتها الكهربائية القادمة.",
+      "ما الجديد؟ تأكيد رسمي لهوية الأداء العالي لطراز بوستر الجديد."
+    ],
+    "keyMetrics": [],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "porsche"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/0d93f08d-1aa2-4d77-b130-349f534638c4.png",
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/0d93f08d-1aa2-4d77-b130-349f534638c4.png",
+      "https://hips.hearstapps.com/hmg-prod/images/0d93f08d-1aa2-4d77-b130-349f534638c4.png?crop=1xw:0.889659520807xh;center,top&resize=1200:*",
+      "https://hips.hearstapps.com/hmg-prod/images/0d93f08d-1aa2-4d77-b130-349f534638c4.png?crop=1xw:0.889659520807xh;center,top&resize=640:*"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/news/a74818652/2028-porsche-718-boxster-gts-electric-confirmed/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T18:28:36+00:00",
+    "fetchedAt": "2026-12-30T18:40:08.002989+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "6e399d8d6741eb43",
+    "titleAr": "تعديلات مذهلة من Jaos لخمس سيارات دفع رباعي يابانية معرض طوكيو",
+    "titleOriginal": "Five Japanese SUVs Are Getting Major Off-Road Upgrades For Tokyo",
+    "summaryAr": "استعرضت شركة التعديل Jaos قدراتها بتعديلات مخصصة للطرق الوعرة تشمل ميتسوبيشي باجيرو، نيسان باترول، واثنين من طرازات تويوتا لاند كروزر ولكسوس GX550h. تأتي هذه الحزم لتمنح هذه الأيقونات اليابانية حضوراً خارقاً وقدرات ميدانية استثنائية.",
+    "aiSummaryAr": "قدمت شركة التعديل حزماً مخصصة للطرق الوعرة لأسماء بارزة في عالم الدفع الرباعي الياباني استعداداً لمعرض طوكيو. يمثل هذا الخبر وجهة ملهمة لعشاق التعديل والرحلات البرية.",
+    "whatsNewAr": [
+      "ماذا حدث؟ شركة Jaos تكشف عن حزم تعديل للطرق الوعرة.",
+      "ما الجديد؟ استهداف باترول ولاند كروزر وباجيرو ولكسوس بتعديلات فريدة."
+    ],
+    "keyMetrics": [],
+    "categoryId": "tuning",
+    "reportType": "tuning",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 24,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "toyota",
+      "lexus",
+      "nissan"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "nissan-patrol"
+    ],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/lE4AyW/s3/jaos-off-road-suvs-tokyo.jpg",
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/lE4AyW/s3/jaos-off-road-suvs-tokyo.jpg",
+      "https://cdn.motor1.com/images/mgl/lE4AyW/s1/jaos-off-road-suvs-tokyo.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820415/jaos-tokyo-suv-builds/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T18:00:00+00:00",
+    "fetchedAt": "2026-12-30T18:40:08.003071+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "5dafc6a163005652",
+    "titleAr": "تسلا تطلق حزمة إطارات مخصصة للحلبات لطراز Model 3 Performance",
+    "titleOriginal": "Tesla Launches a Track-Focused Tire Option for the Model 3 Performance",
+    "summaryAr": "طرحت تسلا حزمة مخصصة للحلبات لطراز Model 3 Performance بسعر $4950 تضم إطارات Pirelli P Zero Trofeo RS Elect مثبتة على مجموعة ثانية من الجنوط. تمنح هذه الإضافات السيارة قدرات تحكم وثبات أفقوى على حلبات السباق.",
+    "aiSummaryAr": "توفر تسلا خياراً ترقية متقدماً لعشاق القيادة السريعة والحلبات لرفع أداء سيارتهم الكهربائية الرياضية. يبرز هذا الخبر اهتمام تسلا بتقديم تجربة قيادة رياضية متكاملة.",
+    "whatsNewAr": [
+      "ماذا حدث؟ تسلا تكشف عن حزمة إطارات مخصصة للحلبات.",
+      "ما الجديد؟ توفر إطارات Pirelli P Zero Trofeo RS ضمن حزمة بسعر $4950."
+    ],
+    "keyMetrics": [
+      "$4950"
+    ],
+    "categoryId": "tech",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "tesla"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/12d1b3e8-67bd-46c4-9406-b1f9cdfb3026.jpg",
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/12d1b3e8-67bd-46c4-9406-b1f9cdfb3026.jpg",
+      "https://hips.hearstapps.com/hmg-prod/images/12d1b3e8-67bd-46c4-9406-b1f9cdfb3026.jpg?crop=0.54xw:0.405xh;0.264xw,0.284xh&resize=1200:*",
+      "https://hips.hearstapps.com/hmg-prod/images/12d1b3e8-67bd-46c4-9406-b1f9cdfb3026.jpg?crop=0.54xw:0.405xh;0.264xw,0.284xh&resize=640:*"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/news/a74772323/tesla-model-3-performance-track-tire-option/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T17:00:00+00:00",
+    "fetchedAt": "2026-12-30T18:40:08.003191+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "d2da91fca1913f17",
+    "titleAr": "هيماي وكييا وجينيسيس تقود هجوماً إنتاجياً ضخماً لعام 2027",
+    "titleOriginal": "Next-Gen Kia Sportage And Hyundai Kona Lead A Massive 2027 Product Blitz",
+    "summaryAr": "تخطط مجموعة هيونداي موتور، التي تضم هيونداي وجينيسيس وكييا، لإطلاق سلسلة واسعة من الطرازات الجديدة بحلول عام 2027. يعكس هذا الهجوم المنتج استراتيجية المجموعة الكورية لتعزيز حضورها العالمي التنافسي.",
+    "aiSummaryAr": "تستعد مجموعة هيونداي لإطلاق موجة واسعة من السيارات الجديدة تشمل أجيالاً جديدة من كيا سبورتاج وهيونداي كونا. يهم المتابعون لعالم السيارات معرفة خطط التوسع الكبرى للمجموعة.",
+    "whatsNewAr": [
+      "ماذا حدث؟ مجموعة هيونداي تعلن عن خطط منتجات ضخمة لعام 2027.",
+      "ما الجديد؟ الكشف عن توجهات جديدة تشمل طرازات رئيسية مثل سبورتاج وكونا."
+    ],
+    "keyMetrics": [],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 24,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa",
+      "south_korea"
+    ],
+    "countryCode": "KR",
+    "countryAr": "كوريا الجنوبية",
+    "brandIds": [
+      "hyundai",
+      "kia",
+      "genesis"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/next-gen-kia-sportage-and-hyundai-kona-lead-a-massive-2027-product-blitz/l-intro-1798648026.jpg",
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/next-gen-kia-sportage-and-hyundai-kona-lead-a-massive-2027-product-blitz/l-intro-1798648026.jpg",
+      "https://www.carscoops.com/img/gallery/next-gen-kia-sportage-and-hyundai-kona-lead-a-massive-2027-product-blitz/intro-1798648026.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2360059/kia-sportage-kona-report/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T16:34:10+00:00",
+    "fetchedAt": "2026-12-30T18:40:08.003131+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "f43cd059c6ef82b9",
+    "titleAr": "شيفروليه تؤكد استمرار رحلة كورفيت C8 وعدم توقفها قريباً",
+    "titleOriginal": "Chevy Is 'Not Done' With The C8 Corvette",
+    "summaryAr": "ألمحت شيفروليه إلى أن الجيل الحالي من كورفيت C8 لم ينتهِ فصولاً بعد، مع وجود خطط مستقبلية لإبقائه في دائرة الضوء. يؤكد هذا التوجه التزام الشركة بتطوير الرياضية الأمريكية الشهيرة وتقديم المزيد من المفاجآت لعشاقها.",
+    "aiSummaryAr": "تواصل شيفروليه تعزيز نجاحات كورفيت C8 عبر تلميحات رسمية تؤكد وجود المزيد من النسخ والتطويرات القادمة. يثير هذا الخبر حماس عشاق السيارات الرياضية الأمريكية لمتابعة ما ستكشف عنه العلامة لاحقاً.",
+    "whatsNewAr": [
+      "ماذا حدث؟ شيفروليه تؤكد مواصلة العمل على كورفيت C8.",
+      "ما الجديد؟ إشارات رسمية لعدم توقف التطوير واقتراب مفاجآت جديدة."
+    ],
+    "keyMetrics": [],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 34,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "chevrolet"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/xqA1Ak/s3/chevrolet-corvette-zr1x-quail-silver-edition.jpg",
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/xqA1Ak/s3/chevrolet-corvette-zr1x-quail-silver-edition.jpg",
+      "https://cdn.motor1.com/images/mgl/xqA1Ak/s1/chevrolet-corvette-zr1x-quail-silver-edition.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820499/chevy-not-done-c8-corvette/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T16:00:00+00:00",
+    "fetchedAt": "2026-12-30T18:40:08.002875+00:00",
+    "extraSources": []
+  },
+  {
     "id": "d6b65c65bc0611dd",
     "titleAr": "فورد فييستا ST قد تعود للحياة كسيارة هاتشباك كهربائية بقوة 200 حصان",
     "titleOriginal": "Ford Fiesta ST Could Return With 200 Horsepower",
@@ -683,6 +910,48 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-30T11:00:00+00:00",
     "fetchedAt": "2026-12-30T14:34:49.147771+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "a817ad7be85e909c",
+    "titleAr": "جولة عرب جي تي تكشف حقيقة ثقة المشتري العربي في سيارات سو إيست",
+    "titleOriginal": "هل تكسب سيارات سو إيست ثقة المشتري العربي؟ جولتنا في 6 دول لنكشف لكم التفاصيل",
+    "summaryAr": "أجرى فريق عرب جي تي جولة ميدانية في 6 دول عربية لاختبار مدى توفر قطع الغيار وقوة الوكيل المحلي لسيارات سو إيست.",
+    "aiSummaryAr": "يسلط التقرير الضوء על معيار الثقة وخدمات ما بعد البيع لسيارات سو إيست في الأسواق العربية، وهو أمر يهم المشتري الباحث عن الاعتمادية والوكيل القوي.",
+    "whatsNewAr": [
+      "ماذا حدث؟ جولة ميدانية عبر 6 دول عربية لتقييم علامة سو إيست.",
+      "ما الجديد؟ الكشف عن معايير قوة الوكيل وتوفر قطع الغيار للمستهلك العربي."
+    ],
+    "keyMetrics": [],
+    "categoryId": "reviews",
+    "reportType": "review",
+    "stage": "dealer",
+    "tier": "B",
+    "importanceScore": 5,
+    "priorityScore": 10,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi",
+      "uae"
+    ],
+    "countryCode": "SA",
+    "countryAr": "السعودية",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.youtube.com/embed/IXvAelzJFtM",
+    "galleryUrls": [
+      "https://www.youtube.com/embed/IXvAelzJFtM",
+      "https://arabgt.com/wp-content/uploads/2026/12/ixvaelzjftm.jpg"
+    ],
+    "sourceName": "عرب جي تي",
+    "sourceUrl": "https://arabgt.com/اخبار-سيارات/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa/%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ad%d8%b1%d8%b1%d9%8a%d9%86/%d9%87%d9%84-%d8%aa%d9%83%d8%b3%d8%a8-%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%b3%d9%88-%d8%a5%d9%8a%d8%b3%d8%aa-%d8%ab%d9%82%d8%a9-%d8%a7%d9%84%d9%85%d8%b4%d8%aa%d8%b1%d9%8a-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%9f-%d8%ac%d9%88%d9%84%d8%a9-%d9%85%d9%8a%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d9%81%d9%8a-6-%d8%af%d9%88%d9%84-%d8%aa%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T10:53:54+00:00",
+    "fetchedAt": "2026-12-30T18:40:08.003357+00:00",
     "extraSources": []
   },
   {
@@ -1378,6 +1647,51 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-29T20:30:50+00:00",
     "fetchedAt": "2026-12-30T14:34:49.146054+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "d650ba2c890a9c7a",
+    "titleAr": "نيسان وهوندا تستأنفان المباحثات لبحث شراكة استراتيجية أعمق",
+    "titleOriginal": "Nissan and Honda Said to Be Discussing a Closer Partnership",
+    "summaryAr": "بعد تعثر خطط الاندماج السابقة التي أعلنت في عام 2024، عادت نيسان وهوندا إلى طاولة المفاوضات لبحث آفاق جديدة للتعاون المشترك. تهدف هذه المحادثات إلى استكشاف سبل تكامل تقني واقتصادي بين العملاقين اليابانيين.",
+    "aiSummaryAr": "تتجدد المفاوضات بين نيسان وهوندا لتعزيز الشراكة والتعاون في قطاع صناعة السيارات بعد توقف محادثات الاندماج السابقة. يترقب قطاع السيارات نتائج هذه المباحثات لما لها من تأثير على مستقبل الصناعة اليابانية.",
+    "whatsNewAr": [
+      "ماذا حدث؟ نيسان وهوندا تستأنفان محادثات الشراكة.",
+      "ما الجديدD عودة النقاشات بعد تعثر محادثات الاندماج السابقة لعام 2024."
+    ],
+    "keyMetrics": [],
+    "categoryId": "latest",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 12,
+    "regionIds": [
+      "world",
+      "usa",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "nissan",
+      "honda"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/6c2ad008-1b9b-4415-813d-2de148ab2e36.jpg",
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/6c2ad008-1b9b-4415-813d-2de148ab2e36.jpg",
+      "https://hips.hearstapps.com/hmg-prod/images/6c2ad008-1b9b-4415-813d-2de148ab2e36.jpg?crop=1xw:0.75xh;0xw,0.115xh&resize=1200:*",
+      "https://hips.hearstapps.com/hmg-prod/images/6c2ad008-1b9b-4415-813d-2de148ab2e36.jpg?crop=1xw:0.75xh;0xw,0.115xh&resize=640:*"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/news/a74811288/nissan-honda-discussing-closer-partnership/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-29T16:48:36+00:00",
+    "fetchedAt": "2026-12-30T18:40:08.003249+00:00",
     "extraSources": []
   },
   {

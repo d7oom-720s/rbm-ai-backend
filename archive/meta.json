@@ -1,13 +1,13 @@
 {
-  "lastRunAt": "2026-12-30T15:43:02.241885+00:00",
-  "totalArchived": 44,
-  "addedLastRun": 20,
+  "lastRunAt": "2026-12-30T18:40:08.671859+00:00",
+  "totalArchived": 51,
+  "addedLastRun": 7,
   "mergedDupesLastRun": 0,
   "excludedLastRun": 4,
-  "withImagesCount": 39,
-  "aiProcessedCount": 44,
+  "withImagesCount": 46,
+  "aiProcessedCount": 51,
   "leaksAndSpyCount": 7,
-  "tuningCount": 0,
+  "tuningCount": 1,
   "auctionCount": 1,
   "geminiEnabled": true
 }
