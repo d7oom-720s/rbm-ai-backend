@@ -1,5 +1,95 @@
 [
   {
+    "id": "d6b65c65bc0611dd",
+    "titleAr": "فورد فييستا ST قد تعود للحياة كسيارة هاتشباك كهربائية بقوة 200 حصان",
+    "titleOriginal": "Ford Fiesta ST Could Return With 200 Horsepower",
+    "summaryAr": "تدرس فورد إعادة إحياء طراز فييستا ST الشهير كسيارة هاتشباك كهربائية رياضية بقوة تتجاوز 200 حصان.",
+    "aiSummaryAr": "تخطط فورد لاستغلال شعبية سيارات الهاتشباك الرياضية عبر تقديم جيل كهربائي بالكامل من فورد فييستا ST. يثير هذا الخبر اهتمام عشاق الأداء المدمج بفضل الديناميكيات المستوحاة من عالم الراليات.",
+    "whatsNewAr": [
+      "ماذا حدث؟ دراسة إعادة إنتاج فورد فييستا ST.",
+      "ما الجديد؟ التحول لمنظومة دفع كهربائية بقوة أكثر من 200 حصان."
+    ],
+    "keyMetrics": [
+      "200 حصان"
+    ],
+    "categoryId": "new_cars",
+    "reportType": "leak",
+    "stage": "leak",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "ford"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/2N9xGx/s3/ford-fiesta-st.jpg",
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/2N9xGx/s3/ford-fiesta-st.jpg",
+      "https://cdn.motor1.com/images/mgl/2N9xGx/s1/ford-fiesta-st.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820494/ford-fiesta-st-rumored-with-200-hp/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T15:10:41+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.234647+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "72e4c11e08849fee",
+    "titleAr": "تسلا سايبركاب تقتصر على سرعة قصوى تبلغ 50 ميل في الساعة وفقاً لمالك جديد",
+    "titleOriginal": "The Tesla Cybercab Tops Out At 50 MPH, New Owner Claims",
+    "summaryAr": "كشف اليوتيوبر ماركيز براونلي بوصفه أحد مالكي تسلا سايبركاب الجدد عن تفاصيل مثيرة حول أداء وسرعة السيارة.",
+    "aiSummaryAr": "يسلط مالكو تسلا سايبركاب الأوائل الضوء على الحدود التشغيلية والتقنية للسيارة ذاتية القيادة بالكامل. يوضح هذا التقرير أن السرعة القصوى تبلغ 50 ميلاً في الساعة، مما يهم متابعي تقنيات المستقبل.",
+    "whatsNewAr": [
+      "ما ماذا حدث؟ تجربة تسلا سايبركاب من قبل مالكين جدد.",
+      "ما الجديد؟ التأكيد على أن السرعة القصوى للسيارة تقف عن حد 50 ميل في الساعة."
+    ],
+    "keyMetrics": [
+      "50 MPH"
+    ],
+    "categoryId": "tech",
+    "reportType": "review",
+    "stage": "delivery",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "tesla"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/OoZvLB/s3/tesla-cybercab-robotaxi.jpg",
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/OoZvLB/s3/tesla-cybercab-robotaxi.jpg",
+      "https://cdn.motor1.com/images/mgl/OoZvLB/s1/tesla-cybercab-robotaxi.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820486/tesla-cybercab-top-speed-limited-weather/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T15:00:00+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.234755+00:00",
+    "extraSources": []
+  },
+  {
     "id": "defba81ede8887fc",
     "titleAr": "السعودية أول دولة خليجية تعتمد نظام تسلا للقيادة الذاتية وبدء التجارب في الرياض",
     "titleOriginal": "السعودية أول دولة خليجية تعتمد نظام تسلا للقيادة الذاتية.. والتجارب تبدأ في الرياض",
@@ -41,6 +131,53 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-30T14:21:47+00:00",
     "fetchedAt": "2026-12-30T14:34:49.145842+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "e06dc3a75baa2a52",
+    "titleAr": "فينتاج مودرن تكشف عن بيج سكاي بتصميم فورد برونكو كلاسيكي وإنتاج محدود",
+    "titleOriginal": "Vintage Modern's Big Sky Looks Like An Old Ford Bronco, But It's Actually New",
+    "summaryAr": "أطلقت شركة فينتاج مودرن طراز بيج سكاي المستوحى من فورد برونكو الكلاسيكية مع إطارات طينية قياس 35 بوصة وونش بقوة 8000 رطل بعدد محدود يبلغ 100 وحدة.",
+    "aiSummaryAr": "تجمع فينتاج مودرن بيج سكاي بين التصميم الكلاسيكي الأيقوني لفورد برونكو والقدرات الميكانيكية العصرية فائقة الصلابة. مع إنتاج حصري يقتصر على 100 نسخة فقط وبأسعار مرتفعة، تستهدف هذه التحفة عشاق الطرق الوعرة الحصريين.",
+    "whatsNewAr": [
+      "ما ماذا حدث؟ إطلاق طراز بيج سكاي من فينتاج مودرن.",
+      "ما الجديد؟ توفر إطارات 35 بوصة وونش 8,000 رطل وإنتاج حصري بـ 100 وحدة فقط."
+    ],
+    "keyMetrics": [
+      "35-inch",
+      "8,000-pound",
+      "100"
+    ],
+    "categoryId": "supercars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "ford"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/vintage-moderns-big-sky-looks-like-an-old-ford-bronco-but-its-actually-new/l-intro-1798090610.jpg",
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/vintage-moderns-big-sky-looks-like-an-old-ford-bronco-but-its-actually-new/l-intro-1798090610.jpg",
+      "https://www.carscoops.com/img/gallery/vintage-moderns-big-sky-looks-like-an-old-ford-bronco-but-its-actually-new/intro-1798090610.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2357684/vintage-modern-big-sky-retro-ford-bronco-style-suv/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T14:03:59+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.234850+00:00",
     "extraSources": []
   },
   {
@@ -88,6 +225,100 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-30T14:01:19+00:00",
     "fetchedAt": "2026-12-30T14:34:49.147649+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "4b427b4e29c20389",
+    "titleAr": "تقارير عن احتمالية تقارب استراتيجي بين هوندا ونيسان",
+    "titleOriginal": "Honda And Nissan Could Be Getting Back Together",
+    "summaryAr": "تستكشف هوندا إمكانية عقد شراكة رأسمالية مع نيسان وسط تغيرات واسعة في تحالفات صناعة السيارات.",
+    "aiSummaryAr": "يشير التقرير إلى تحركات كبرى في السوق الياباني تبحث فيها هوندا ونيسان التعاون الاستراتيجي بينما تمضي تويوتا في خطط الهايبرد المستقلة.",
+    "whatsNewAr": [
+      "ماذا حدث؟ تقارير عن مباحثات شراكة بين هوندا ونيسان.",
+      "ما الجديد؟ استكشاف تحالف رأسمالي بين العملاقين اليابانيين."
+    ],
+    "keyMetrics": [],
+    "categoryId": "latest",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 12,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "nissan",
+      "honda",
+      "toyota"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/W8Mp1o/s3/honda-nissan-mitsubishi-partnership.jpg",
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/W8Mp1o/s3/honda-nissan-mitsubishi-partnership.jpg",
+      "https://cdn.motor1.com/images/mgl/W8Mp1o/s1/honda-nissan-mitsubishi-partnership.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820398/honda-nissan-capital-alliance/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T13:58:29+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.236835+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "00d31af86b630ed6",
+    "titleAr": "تويوتا GR86 الأوتوماتيكية قد تحصل على ترقية رياضية مستوحاة من GR كورولا",
+    "titleOriginal": "The Two-Pedal Toyota GR86 May Get A Serious Upgrade Borrowed From The GR Corolla",
+    "summaryAr": "تشير تقارير يابانية إلى أن تويوتا تخطط لتطوير ناقل الحركة الأوتوماتيكي في تويوتا GR86 وسط تراجع المبيعات، مع توقع استمرار السيارة الرياضية حتى عام 2030.",
+    "aiSummaryAr": "تسعى تويوتا لتعزيز أداء النسخة الأوتوماتيكية من تويوتا GR86 عبر تقنيات مستوحاة من شقيقتها GR كورولا. يهم هذا التحديث عشاق السيارات الرياضية اليابانية لضمان استمرار الجيل الحالي بفعالية حتى نهاية العقد.",
+    "whatsNewAr": [
+      "ماذا حدث؟ تقارير تؤكد توجه تويوتا لتطوير تويوتا GR86 أوتوماتيك.",
+      "ما الجديد؟ احتمالية الحصول على نظام نقل أداء مأخوذ من تويوتا GR كورولا."
+    ],
+    "keyMetrics": [
+      "2030"
+    ],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 24,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "toyota"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "toyota-gr86"
+    ],
+    "imageUrl": "https://www.carscoops.com/img/gallery/the-two-pedal-toyota-gr86-may-get-a-serious-upgrade-borrowed-from-the-gr-corolla/l-intro-1798616988.jpg",
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/the-two-pedal-toyota-gr86-may-get-a-serious-upgrade-borrowed-from-the-gr-corolla/l-intro-1798616988.jpg",
+      "https://www.carscoops.com/img/gallery/the-two-pedal-toyota-gr86-may-get-a-serious-upgrade-borrowed-from-the-gr-corolla/intro-1798616988.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2359718/toyota-gr88-automatic-report/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T13:00:00+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.234374+00:00",
     "extraSources": []
   },
   {
@@ -185,6 +416,51 @@
     "extraSources": []
   },
   {
+    "id": "0962d4cedfd363df",
+    "titleAr": "كيا تستعد لإنتاج الجيل الخامس والجديد كلياً من سورينتو في عام 2028",
+    "titleOriginal": "كل ما نعرفه عن كيا سورينتو الجيل الخامس الجديد كلياً وأهم التحديثات المنتظرة",
+    "summaryAr": "تشير تقارير صحفية كورية ووثائق داخلية إلى خطط كيا لبدء إنتاج الجيل الخامس والجديد كلياً من سورينتو في عام 2028 مع تقنيات متطورة.",
+    "aiSummaryAr": "يأتي هذا الخبر استمراراً للنجاح التجاري الكبير للجيل الحالي من كيا سورينتو، حيث تخطط العلامة الكورية لتطوير محركات وتقنيات داخلية جديدة بالكامل للجيل القادم المقررة إفراجه في عام 2028.",
+    "whatsNewAr": [
+      "ماذا حدث؟ تسريب خطط إنتاج الجيل القادم من كيا سورينتو.",
+      "ما الجديد؟ موعد الإنتاج المتوقع في عام 2028 مع تحديزات تقنية شاملة."
+    ],
+    "keyMetrics": [
+      "2028"
+    ],
+    "categoryId": "new_cars",
+    "reportType": "leak",
+    "stage": "leak",
+    "tier": "C",
+    "importanceScore": 4,
+    "priorityScore": 18,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi",
+      "south_korea"
+    ],
+    "countryCode": "KR",
+    "countryAr": "كوريا الجنوبية",
+    "brandIds": [
+      "kia"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/Gray-Kia-Sorento-Beneath-the-Blue-Sky.png",
+    "galleryUrls": [
+      "https://www.almuraba.net/wp-content/uploads/2026/12/Gray-Kia-Sorento-Beneath-the-Blue-Sky.png"
+    ],
+    "sourceName": "المربع نت",
+    "sourceUrl": "https://www.almuraba.net/%d9%83%d9%8a%d8%a7-%d8%b3%d9%88%d8%b1%d9%8a%d9%86%d8%aa%d9%88-4/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T12:13:00+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.236485+00:00",
+    "extraSources": []
+  },
+  {
     "id": "d983954ee4b420f5",
     "titleAr": "دينزا Z من BYD تبدأ من 80,700 دولار بإصدارات فائقة الأداء",
     "titleOriginal": "BYD's Record-Breaking EV Starts At $80,700",
@@ -229,6 +505,99 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-30T12:10:00+00:00",
     "fetchedAt": "2026-12-30T14:34:49.147591+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "0166bd349ae6dc7e",
+    "titleAr": "مقارنة الفئات: هل يستحق لينكون افياتور بلاك ليبل فارق 18 ألف دولار؟",
+    "titleOriginal": "Lincoln Aviator Black Label vs Reserve: Is It Worth $18K More?",
+    "summaryAr": "يكلف طراز لينكون افياتور بلاك ليبل 2027 مبلغ 18,415 دولاراً إضافياً مقارنة بفئة ريسيرف، رغم مشاركتهما نفس محرك V6 بقوة 400 حصان.",
+    "aiSummaryAr": "يسلط هذا التقرير الضوء على جدوى دفع فارق سعر كبير بين فئتي لينكون افياتور، مما يساعد المشترين على تقييم ما إذا كانت التحسينات الإضافية تستحق التكلفة.",
+    "whatsNewAr": [
+      "ماذا حدث؟ مقارنة سعرية ومواصفاتية بين فئتي لينكون افياتور بلاك ليبل وريسيرف.",
+      "ما الجديد؟ الكشف عن فارق السعر البالغ 18,415 دولاراً ومقارنة المحركات."
+    ],
+    "keyMetrics": [
+      "400 hp",
+      "$18,415"
+    ],
+    "categoryId": "prices",
+    "reportType": "review",
+    "stage": "pricing",
+    "tier": "C",
+    "importanceScore": 4,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "lincoln"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/lincoln-aviator-interior.png",
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/lincoln-aviator-interior.png",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/lincoln-aviator-interior.png?w=1600&h=900&fit=crop",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/lincoln-aviator-interior.png?q=70&fit=crop&w=1200&h=628&dpr=1"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/lincoln-aviator-black-label-versus-reserve-comparison-cost-and-value/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T12:02:19+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.234938+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "41fa587421c280d3",
+    "titleAr": "تسلا تبدأ تسليم سيارة سايبركاب ذاتية القيادة بالكامل لأولئك الأفراد",
+    "titleOriginal": "زبون جديد تسلّم تسلا سايبركاب بلا مقود أو دواسات.. سرعتها محددة بـ80 كم/س وقيود أخرى",
+    "summaryAr": "تلقى صانع المحتوى ماركيز براونلي سيارة تسلا سايبركاب ذاتية القيادة بلا مقود أو دواسات مع قيود تشمل تحديد سرعتها بـ80 كم/س.",
+    "aiSummaryAr": "تواصل تسلا تسليم الروبوتاكسي سايبركاب لأفراد للتحجيم الشخصي، وسط قيود صارمة تتضمن إلغاء المقود والدواسات وتحديد السرعة القصوى بـ80 كم/س.",
+    "whatsNewAr": [
+      "ماذا حدث؟ تسليم تسلا سايبركاب لزبون فرد جديد.",
+      "ما الجديد؟ السيارة بلا مقود أو دواسات وسرعتها محددة بـ80 كم/س مع قيود أخرى."
+    ],
+    "keyMetrics": [
+      "80 كم/س"
+    ],
+    "categoryId": "tech",
+    "reportType": "news",
+    "stage": "delivery",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 25,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi",
+      "uae",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "tesla"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://arabgt.com/wp-content/uploads/2026/12/%D8%B2%D8%A8%D9%88%D9%86-%D8%AA%D8%B3%D9%84%D9%91%D9%85-%D8%AA%D8%B3%D9%84%D8%A7-%D8%B3%D8%A7%D9%8A%D8%A8%D8%B1%D9%83%D8%A7%D8%A8-%D8%A8%D9%84%D8%A7-%D9%85%D9%82%D9%88%D8%AF-%D8%A3%D9%88-%D8%AF%D9%88%D8%A7%D8%B3%D8%A7%D8%AA--%D8%B3%D8%B1%D8%B9%D8%AA%D9%87%D8%A7-%D9%85%D8%AD%D8%AF%D8%AF%D8%A9-%D8%A8%D9%8080-%D9%83%D9%85%D8%B3-%D9%88%D9%82%D9%8A%D9%88%D8%AF-%D8%A3%D8%AE%D8%B1%D9%89-07.jpg",
+    "galleryUrls": [
+      "https://arabgt.com/wp-content/uploads/2026/12/%D8%B2%D8%A8%D9%88%D9%86-%D8%AA%D8%B3%D9%84%D9%91%D9%85-%D8%AA%D8%B3%D9%84%D8%A7-%D8%B3%D8%A7%D9%8A%D8%A8%D8%B1%D9%83%D8%A7%D8%A8-%D8%A8%D9%84%D8%A7-%D9%85%D9%82%D9%88%D8%AF-%D8%A3%D9%88-%D8%AF%D9%88%D8%A7%D8%B3%D8%A7%D8%AA--%D8%B3%D8%B1%D8%B9%D8%AA%D9%87%D8%A7-%D9%85%D8%AD%D8%AF%D8%AF%D8%A9-%D8%A8%D9%8080-%D9%83%D9%85%D8%B3-%D9%88%D9%82%D9%8A%D9%88%D8%AF-%D8%A3%D8%AE%D8%B1%D9%89-07.jpg"
+    ],
+    "sourceName": "عرب جي تي",
+    "sourceUrl": "https://arabgt.com/اخبار-سيارات/%d8%ac%d8%af%d9%8a%d8%af-%d8%a7%d9%84%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1/%d8%b2%d8%a8%d9%88%d9%86-%d8%aa%d8%b3%d9%84%d9%91%d9%85-%d8%aa%d8%b3%d9%84%d8%a7-%d8%b3%d8%a7%d9%8a%d8%a8%d8%b1%d9%83%d8%a7%d8%a8-%d8%a8%d9%84%d8%a7-%d9%85%d9%82%d9%88%d8%af-%d8%a3%d9%88-%d8%af%d9%88%d8%a7%d8%b3%d8%a7%d8%aa-%d8%b3%d8%b1%d8%b9%d8%aa%d9%87%d8%a7-%d9%85%d8%ad%d8%af%d8%af%d8%a9-%d8%a8%d9%8080-%d9%83%d9%85-%d8%b3-%d9%88%d9%82%d9%8a%d9%88%d8%af-%d8%a3%d8%ae%d8%b1%d9%89/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T11:17:44+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.234262+00:00",
     "extraSources": []
   },
   {
@@ -314,6 +683,54 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-30T11:00:00+00:00",
     "fetchedAt": "2026-12-30T14:34:49.147771+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "3f703fd760f1c8b8",
+    "titleAr": "فورد تختبر موستانج GT بهدوء تلميحاً لتحديث محرك V8 سعة 5.0 لتر",
+    "titleOriginal": "Ford Is Quietly Testing The Mustang GT, Hinting At A 5.0-Liter V8 Update",
+    "summaryAr": "رصد نماذج أولية لفورد موستانج GT بالقرب من ديربورن وديترويت يرجح وجود اختبارات مستمرة لتحديثات مرتقبة.",
+    "aiSummaryAr": "تواصل فورد اختبار نماذج موستانج GT مما يعطي إشارات قوية لعشاق السيارات الرياضية الأمريكية عن تحديثات قادمة لمحرك V8 الشهير.",
+    "whatsNewAr": [
+      "ما ماذا حدث؟ رصد نماذج أولية لفورد موستانج GT في مناطق الاختبار.",
+      "ما الجديد؟ تلميحات قوية حول تحديثات محرك V8 سعة 5.0 لتر دون تأكيد رسمي بعد."
+    ],
+    "keyMetrics": [
+      "5.0L",
+      "V8"
+    ],
+    "categoryId": "tests",
+    "reportType": "spy",
+    "stage": "spy",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "ford"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "ford-mustang-gt"
+    ],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/ojJKLE/s3/ford-mustang-dark-horse-coyote-5.0-liter-v8.jpg",
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/ojJKLE/s3/ford-mustang-dark-horse-coyote-5.0-liter-v8.jpg",
+      "https://cdn.motor1.com/images/mgl/ojJKLE/s1/ford-mustang-dark-horse-coyote-5.0-liter-v8.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820436/ford-mustang-gt-prototype-testing/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T10:40:00+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.235021+00:00",
     "extraSources": []
   },
   {
@@ -460,6 +877,144 @@
     "extraSources": []
   },
   {
+    "id": "532f86d549e61f5b",
+    "titleAr": "جون سينا يزور هوندا ويلقي نظرة خاطفة على المستقبل الرياضي للعلامة",
+    "titleOriginal": "John Cena Visits Honda And Gets A Sneak Peek At What’s Coming Next",
+    "summaryAr": "جمع لقاء خاص بين النجم جون سينا وهبيري كاكينوما كبير مهندسي هوندا سيفيك تايب آر للتلميح عن مشاريع الأداء القادمة.",
+    "aiSummaryAr": "تواصل هوندا تشويق عشاق الأداء العالي من خلال إشراك شخصيات شهيرة مثل جون سينا مع كبار مهندسي طرازاتها الرياضية. يعكس هذا اللقاء رغبة العلامة في إبقاء الحماس عالياً حول مشاريعها القادمة دون الكشف عن تفاصيل حساسة.",
+    "whatsNewAr": [
+      "ما ماذا حدث؟ زيارة جون سينا لمرافق هوندا.",
+      "ما الجديد؟ تلميحات لمشاريع أداء مستقبلية برفقة مهندس هوندا سيفيك تايب آر."
+    ],
+    "keyMetrics": [],
+    "categoryId": "latest",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "C",
+    "importanceScore": 5,
+    "priorityScore": 24,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan",
+      "gulf",
+      "saudi"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "honda"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/9mWwVp/s3/john-cena-visits-honda-hq.jpg",
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/9mWwVp/s3/john-cena-visits-honda-hq.jpg",
+      "https://cdn.motor1.com/images/mgl/9mWwVp/s1/john-cena-visits-honda-hq.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820429/john-cena-honda-civic-type/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T09:30:00+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.234471+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "c5c1badbe74f3daa",
+    "titleAr": "تجربة قيادة النموذج الأولي لهيونداي توسان: أكبر وأجرأ وأذكى",
+    "titleOriginal": "Hyundai Tucson prototype driven: bigger, bolder and smarter",
+    "summaryAr": "تصميم جديد ومساحة أكبر وتعديلات شاملة تضع سيارة هيونداي توسان الجديدة في صدارة فئتها.",
+    "aiSummaryAr": "تستعد هيونداي لإطلاق الجيل الرابع من توسان مع تحسينات جذرية في التصميم والمساحة، مستندة إلى نجاحات عالمية واسعة النطاق.",
+    "whatsNewAr": [
+      "ما ماذا حدث؟ اختبار النموذج الأولي للجيل القادم من هيونداي توسان.",
+      "ما الجديد؟ تصميم أكبر وأجرأ مع تحسينات تقنية ومساحات رحبة."
+    ],
+    "keyMetrics": [],
+    "categoryId": "reviews",
+    "reportType": "review",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 5,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "europe",
+      "uk",
+      "south_korea"
+    ],
+    "countryCode": "KR",
+    "countryAr": "كوريا الجنوبية",
+    "brandIds": [
+      "hyundai",
+      "ford",
+      "honda"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/hyundai_tucson_proto_lead.jpg?itok=XjRdy3dX",
+    "galleryUrls": [
+      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/hyundai_tucson_proto_lead.jpg?itok=XjRdy3dX",
+      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/hyundai_tucson_proto_rear_dynamic.jpg?itok=c16PS9B9",
+      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/hyundai_tucson_proto_drive_front_cornering.jpg?itok=np9_s9J4",
+      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/hyundai_tucson_drive_interior_dash.jpg?itok=ItpG20_7"
+    ],
+    "sourceName": "Autocar",
+    "sourceUrl": "https://www.autocar.co.uk/car-news/new-cars/hyundai-tucson-prototype-driven-bigger-bolder-and-smarter",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T09:14:58+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.235782+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "375b0869147ca7a4",
+    "titleAr": "تويوتا تؤكد الكشف عن GR كورولا موريزو RR في يناير 2027",
+    "titleOriginal": "تويوتا ستكشف عن GR كورولا موريزو RR في يناير 2027",
+    "summaryAr": "تستعد تويوتا للكشف عن GR كورولا موريزو RR المخصصة للإنتاج خلال معرض طوكيو أوتو صالون في يناير 2027 بناقل حركة أوتوماتيكي وخمسة مقاعد.",
+    "aiSummaryAr": "تأتي تويوتا بنسخة عملية رياضية جديدة من GR كورولا موريزو RR تجمع بين خمسة مقاعد وناقل حركة أوتوماتيكي، لتلبي رغبات عشاق هاتشباك الرياضية في يناير 2027.",
+    "whatsNewAr": [
+      "ماذا حدث؟ تويوتا تؤكد موعد الكشف عن GR كورولا موريزو RR.",
+      "ما الجديد؟ توفير خمسة مقاعد مع ناقل حركة أوتوماتيكي في معرض طوكيو أوتو صالون 2027."
+    ],
+    "keyMetrics": [],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 30,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi",
+      "uae",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "toyota"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://arabgt.com/wp-content/uploads/2026/12/%D9%83%D9%88%D8%B1%D9%88%D9%84%D8%A7-01.jpg",
+    "galleryUrls": [
+      "https://arabgt.com/wp-content/uploads/2026/12/%D9%83%D9%88%D8%B1%D9%88%D9%84%D8%A7-01.jpg"
+    ],
+    "sourceName": "عرب جي تي",
+    "sourceUrl": "https://arabgt.com/اخبار-سيارات/%d8%ac%d8%af%d9%8a%d8%af-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa/%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7-%d8%b3%d8%aa%d9%83%d8%b4%d9%81-%d8%b9%d9%86-gr-%d9%83%d9%88%d8%b1%d9%88%d9%84%d8%a7-%d9%85%d9%88%d8%b1%d9%8a%d8%b2%d9%88-rr-%d9%81%d9%8a-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-2027/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T08:50:16+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.234128+00:00",
+    "extraSources": []
+  },
+  {
     "id": "bd5e2108c8428445",
     "titleAr": "أكثر من 68 مليون درهم حصيلة مزاد لوحات السيارات المميزة في دبي وتصدر للوحة AA14",
     "titleOriginal": "أكثر من 68 مليون درهم إماراتي حصيلة مزاد لوحات السيارات المميزة بدبي",
@@ -501,6 +1056,51 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-30T08:31:05+00:00",
     "fetchedAt": "2026-12-30T14:34:49.144546+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "318d7961d4f69918",
+    "titleAr": "تيسلا تفرض حظراً على إعادة بيع سيارات سايبركاب تحت تهديد غرامة 50 ألف دولار",
+    "titleOriginal": "Tesla Bans Cybercab Resales Under Threat Of A $50,000 Fine",
+    "summaryAr": "تضع اتفاقية طلبات تيسلا سايبركاب قيوداً صارمة للغاية على المالكين الأفراد تخص شروط إعادة البيع.",
+    "aiSummaryAr": "تواصل تيسلا تشديد سياساتها التجارية عبر فرض عقوبات مالية صارمة على إعادة بيع طرازاتها المستقبلية لحمايتها من المضاربة.",
+    "whatsNewAr": [
+      "ماذا حدث؟ فرض قيود صارمة على إعادة بيع تيسلا سايبركاب.",
+      "ما الجديد؟ عقوبات مالية تصل إلى 50,000 دولار لمخالفة شروط اتفاقية الشراء."
+    ],
+    "keyMetrics": [
+      "$50,000"
+    ],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "orders",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "tesla"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/tesla-bans-cybercab-resales-under-threat-of-a-50000-fine/l-intro-1798610449.jpg",
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/tesla-bans-cybercab-resales-under-threat-of-a-50000-fine/l-intro-1798610449.jpg",
+      "https://www.carscoops.com/img/gallery/tesla-bans-cybercab-resales-under-threat-of-a-50000-fine/intro-1798610449.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2359696/tesla-cybercab-resale-ban/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T06:03:15+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.235882+00:00",
     "extraSources": []
   },
   {
@@ -601,6 +1201,94 @@
     "extraSources": []
   },
   {
+    "id": "64dc535e4216a268",
+    "titleAr": "جاي لينو يتسلم سيارة سينجر المصنوعة من ألياف الكربون الأخضر",
+    "titleOriginal": "Jay Leno Just Took Delivery Of This Green Carbon Fiber Czinger",
+    "summaryAr": "استلم الإعلامي الشهير جاي لينو نسخته الخاصة من سيارة سينجر 21C المصنوعة بالكامل من ألياف الكربون الأخضر.",
+    "aiSummaryAr": "تأكيد جديد على مدى إعجاب جاي لينو بأداء التقنيات الخارقة لسيارة سينجر 21C بعد أن ضمها إلى مرآبه الخاص.",
+    "whatsNewAr": [
+      "ما ماذا حدث؟ استلام جاي لينو لسيارته الجديدة سينجر 21C.",
+      "ما الجديد؟ نسخة مميزة بلمسات من ألياف الكربون الأخضر."
+    ],
+    "keyMetrics": [],
+    "categoryId": "supercars",
+    "reportType": "news",
+    "stage": "delivery",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/jay-leno-just-took-delivery-of-this-green-carbon-fiber-czinger/l-intro-1798582963.jpg",
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/jay-leno-just-took-delivery-of-this-green-carbon-fiber-czinger/l-intro-1798582963.jpg",
+      "https://www.carscoops.com/img/gallery/jay-leno-just-took-delivery-of-this-green-carbon-fiber-czinger/intro-1798582963.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2359537/jay-leno-czinger-21c/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-29T22:24:45+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.235969+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "939dfc835fd5e8d1",
+    "titleAr": "عودة تويوتا GR سيليكا برالي كار بقوة 300 حصان في طوكيو أوتو سالون",
+    "titleOriginal": "300-HP Toyota GR Celica Rally Car to Debut at Tokyo Auto Salon",
+    "summaryAr": "تستعد تويوتا لإحياء اسم سيليكا العريق عبر نسخة رالي مخصصة تنافس في موسم 2027 من بطولة العالم للراليات WRC.",
+    "aiSummaryAr": "تعود الأيقونة الرياضية تويوتا سيليكا إلى الساحة بقوة 300 حصان وتحت راية تويوتا ريسينغ للمنافسة في راليات WRC لعام 2027. يُعد هذا الخبر حدثاً كبيراً لعشاق رياضة المحركات والسيارات اليابانية الأسطورية.",
+    "whatsNewAr": [
+      "ماذا حدث؟ الكشف عن تويوتا GR سيليكا رالي كار بمعرض طوكيو أوتو سالون.",
+      "ما الجديد؟ عودة اسم سيليكا للمنافسة في بطولة العالم للراليات WRC موسم 2027."
+    ],
+    "keyMetrics": [
+      "300-HP",
+      "2027 WRC"
+    ],
+    "categoryId": "racing",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 9,
+    "priorityScore": 24,
+    "regionIds": [
+      "world",
+      "usa",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "toyota"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/e5b9755e-1505-4538-a632-fdc28298c0d7.jpg",
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/e5b9755e-1505-4538-a632-fdc28298c0d7.jpg",
+      "https://hips.hearstapps.com/hmg-prod/images/e5b9755e-1505-4538-a632-fdc28298c0d7.jpg?crop=1xw:0.75xh;0xw,0.146xh&resize=1200:*",
+      "https://hips.hearstapps.com/hmg-prod/images/e5b9755e-1505-4538-a632-fdc28298c0d7.jpg?crop=1xw:0.75xh;0xw,0.146xh&resize=640:*"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/news/a74813152/toyota-gr-celica-rally1-debut/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-29T22:00:36+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.234563+00:00",
+    "extraSources": []
+  },
+  {
     "id": "29f9dcaa23debb92",
     "titleAr": "مصير ألفا روميو ومازيراتي يعتمد على منصات جديدة كلياً",
     "titleOriginal": "Alfa Romeo and Maserati’s Futures Hinge on New Models with Divergent Platforms",
@@ -693,6 +1381,49 @@
     "extraSources": []
   },
   {
+    "id": "2d3d73777a391c71",
+    "titleAr": "هل ظهر تصميم تويوتا كورولا 2028 الجديدة كلياً عن طريق الخطأ؟",
+    "titleOriginal": "هل انكشف تصميم تويوتا كورولا 2028 الجديدة دون قصد؟ فيديو يثير التكهنات حول الجيل القادم",
+    "summaryAr": "ظهرت لقطات على قناة تويوتا الرسمية على يوتيوب تستعرض التصميم الإنتاجي المحتمل للجيل الثالث عشر القادم من تويوتا كورولا.",
+    "aiSummaryAr": "أثارت مسابقة تويوتا للتكريم تكهنات واسعة حول ملامح الجيل القادم من تويوتا كورولا مستوحاة من النسخة الاختبارية لمعرض اليابان للتنقل.",
+    "whatsNewAr": [
+      "ماذا حدث؟ ظهور لقطات محتملة لتصميم تويوتا كورولا القادمة.",
+      "ما الجديد؟ ربط التصميم بالنسخة الاختبارية لعام 2025."
+    ],
+    "keyMetrics": [
+      "2028"
+    ],
+    "categoryId": "leaks",
+    "reportType": "leak",
+    "stage": "leak",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 18,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "toyota"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": null,
+    "galleryUrls": [],
+    "sourceName": "المربع نت",
+    "sourceUrl": "https://www.almuraba.net/%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7-%d9%83%d9%88%d8%b1%d9%88%d9%84%d8%a7-2028/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-29T11:48:42+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.236615+00:00",
+    "extraSources": []
+  },
+  {
     "id": "ce1462b0c41c47a5",
     "titleAr": "فولكس فاجن تعيد إحياء اسم Up الشهير لسيارتها المدنية الكهربائية القادمة",
     "titleOriginal": "Volkswagen's new electric city car will revive Up name",
@@ -737,6 +1468,52 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-29T11:00:00+00:00",
     "fetchedAt": "2026-12-30T14:34:49.149379+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "f3dd83c8440f7eb3",
+    "titleAr": "تجربة نظام الشحن من تيسلا: بلا تطبيقات ولا بطاقات ولا طوابير",
+    "titleOriginal": "No apps, no cards, no queues: how Tesla quietly made refuelling better",
+    "summaryAr": "تثبت شبكة شواحن تيسلا فائقة السرعة تفوقها وسهولتها المطلقة مقارنة بالمنافسين خلال تجارب الاستخدام الطويلة.",
+    "aiSummaryAr": "يسلط المقال الضوء على التجربة السلسة والمبتكرة لمحطات تيسلا السريعة مقارنة بالبنية التحتية التقليدية لعمليات الشحن.",
+    "whatsNewAr": [
+      "ماذا حدث؟ تقييم تجربة الاستخدام اليومي لشواحن تيسلا السريعة.",
+      "ما الجديد؟ إبراز السهولة الفائقة والاعتمادية التي توفرها المنظومة مقارنة بالمنافسين."
+    ],
+    "keyMetrics": [],
+    "categoryId": "tech",
+    "reportType": "review",
+    "stage": "none",
+    "tier": "C",
+    "importanceScore": 4,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "europe",
+      "uk",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "tesla",
+      "tank"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "dodge-charger"
+    ],
+    "imageUrl": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/tesla-supercharger-charging-generics-2026-jh-4.jpg?itok=Ix4OrSjZ",
+    "galleryUrls": [
+      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/tesla-supercharger-charging-generics-2026-jh-4.jpg?itok=Ix4OrSjZ"
+    ],
+    "sourceName": "Autocar",
+    "sourceUrl": "https://www.autocar.co.uk/car-news/technology/no-apps-no-cards-no-queues-how-tesla-quietly-made-refuelling-better",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-29T08:37:12+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.236304+00:00",
     "extraSources": []
   },
   {
@@ -788,6 +1565,146 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-29T06:00:00+00:00",
     "fetchedAt": "2026-12-30T14:34:49.147063+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "b8cd5285c743784d",
+    "titleAr": "رينو تخطط لتقنية مدّ المدى في أوروبا وتستبعد طرازات 4 و5 وTwingo",
+    "titleOriginal": "Renault plans range-extender tech for Europe – but not in 4, 5 or Twingo",
+    "summaryAr": "تدرس رينو تقديم طرازات مزودة بمولدات بنزين لزيادة المدى الإجمالي لتتجاوز 620 ميلًا باستخدام محركات حصان من تحالفها مع جيلي.",
+    "aiSummaryAr": "تدرس رينو تطوير منظومة دفع بمدى موسع للسيارات الكهربائية لتجاوز 620 ميلًا، مع استثناء الطرازات الصغيرة مثل 4 و5 وTwingo من هذه التقنية الجديدة.",
+    "whatsNewAr": [
+      "ماذا حدث؟ رينو تدرس تقنية مد المدى لسياراتها الكهربائية المستقبلية.",
+      "ما الجديد؟ إمكانية تجاوز مدى 620 ميلًا باستخدام محركات بنزين مساعدة."
+    ],
+    "keyMetrics": [
+      "620 ميلًا",
+      "1.2-litre",
+      "1.5-litre"
+    ],
+    "categoryId": "tech",
+    "reportType": "news",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "europe",
+      "uk",
+      "france"
+    ],
+    "countryCode": "FR",
+    "countryAr": "فرنسا",
+    "brandIds": [
+      "renault",
+      "bmw",
+      "geely"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "dodge-charger"
+    ],
+    "imageUrl": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/renault-embleme.jpg?itok=eAkALOkY",
+    "galleryUrls": [
+      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/renault-embleme.jpg?itok=eAkALOkY",
+      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/renault-twingo-awards-2026-014.jpg?itok=PIOns4Yh"
+    ],
+    "sourceName": "Autocar",
+    "sourceUrl": "https://www.autocar.co.uk/car-news/new-cars/renault-plans-range-extender-tech-europe-%E2%80%93-not-4-5-or-twingo",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-29T06:00:00+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.233867+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "a943ece5da0c10b8",
+    "titleAr": "مرسيدس-بنز CLA هايبرد بنظام الدفع الكلي تصل في صيف 2027",
+    "titleOriginal": "The AWD Version of the New Mercedes-Benz CLA Hybrid Will Arrive in Mid-2027",
+    "summaryAr": "تستعد مرسيدس-بنز لإطلاق الجيل الثالث من CLA220 بنظام دفع كلي 4Matic خلال الصيف القادم، بجانب النسخة الأساسية العاملة بالدفع الأمامي.",
+    "aiSummaryAr": "تعتزم مرسيدس-بنز تعزيز عائلة CLA الهايبرد الجديدة عبر طرح نسخة دفع كلي 4Matic في صيف عام 2027 لتلبية تطلعات عشاق الأداء والثبات.",
+    "whatsNewAr": [
+      "ماذا حدث؟ الإعلان عن موعد وصول نسخة الدفع الكلي من مرسيدس-بنز CLA الهايبرد.",
+      "ما الجديد؟ إطلاق نسخة 4Matic في صيف 2027."
+    ],
+    "keyMetrics": [],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "mercedes-benz"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/2026-mercedes-benz-cla-class-hybrid-101-6931ce015317c.jpg",
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/2026-mercedes-benz-cla-class-hybrid-101-6931ce015317c.jpg",
+      "https://hips.hearstapps.com/hmg-prod/images/2026-mercedes-benz-cla-class-hybrid-101-6931ce015317c.jpg?crop=1xw:0.75xh;0xw,0.175xh&resize=1200:*",
+      "https://hips.hearstapps.com/hmg-prod/images/2026-mercedes-benz-cla-class-hybrid-101-6931ce015317c.jpg?crop=1xw:0.75xh;0xw,0.175xh&resize=640:*"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/news/a74805696/2027-mercedes-benz-cla-class-awd-4matic/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-28T21:52:09+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.233995+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "b28b18472855e68c",
+    "titleAr": "مازدا CX-3 الصغيرة تعود في عام 2027 بمحرك هايبرد وتصميم جديد",
+    "titleOriginal": "مازدا CX-3، أصغر SUV من العلامة، ستعود في 2027 بمحرك هايبرد ولغة تصميم جديدة كلياً",
+    "summaryAr": "تستعد مازدا لإحياء أصغر سيارة SUV لديها بجيل جديد كلياً يعتمد على محرك هايبرد ولغة تصميم حديثة في عام 2027.",
+    "aiSummaryAr": "تؤكد التقارير اليابانية رغبة مازدا في العودة بقوة لفئة الكروس أوفر الاقتصادية عبر مازدا CX-3 الجديدة كلياً والمزودة بتقنيات هايبرد متطورة.",
+    "whatsNewAr": [
+      "ماذا حدث؟ تقارير يابانية تؤكد عودة مازدا CX-3.",
+      "ما الجديد؟ تدشين الجيل القادم في 2027 مع محرك هايبرد وتصميم جديد."
+    ],
+    "keyMetrics": [
+      "2027"
+    ],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 5,
+    "priorityScore": 18,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "mazda"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": null,
+    "galleryUrls": [],
+    "sourceName": "المربع نت",
+    "sourceUrl": "https://www.almuraba.net/%d9%85%d8%a7%d8%b2%d8%af%d8%a7-cx-3/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-28T21:16:06+00:00",
+    "fetchedAt": "2026-12-30T15:43:02.236746+00:00",
     "extraSources": []
   },
   {
