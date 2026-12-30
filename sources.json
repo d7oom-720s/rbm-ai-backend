@@ -5,9 +5,8 @@
     "max_items_per_feed": 8,
     "gemini_batch_size": 6,
     "gemini_models": [
-      "gemini-2.5-flash",
-      "gemini-flash-latest",
-      "gemini-2.0-flash"
+      "gemini-3.8-flash",
+      "gemini-3.5-flash-lite"
     ],
     "gemini_delay_seconds": 12.5,
     "archive_soft_limit": 5000,
