@@ -166,7 +166,60 @@ def extract_rss_images(entry: Any) -> list[str]:
     return imgs[:4]
 
 
-def fetch_page_images(article_url: str) -> list[str]:
+NOISE_PATTERNS = (
+    "cookie", "privacy policy", "terms of service", "subscribe", "newsletter",
+    "sign up", "all rights reserved", "follow us on", "read more:", "also read",
+    "related articles", "getty images", "photo credit", "source:", "want more",
+    "click here", "join our", "advertisement", "sponsored", "we may earn",
+    "affiliate", "copyright", "motor1.com", "carscoops", "carbuzz",
+    "اشترك في", "جميع الحقوق محفوظة", "اقرأ أيضًا", "اقرأ ايضا", "تابعنا على",
+    "انضم إلى", "انضم الى", "مقالات ذات صلة", "سياسة الخصوصية", "ملفات تعريف الارتباط",
+    "قناة واتساب", "قناة تيليجرام", "تيليجرام", "واتساب", "النشرة البريدية",
+)
+
+
+def _extract_clean_paragraphs(container: Any, max_chars: int = 4800) -> str:
+    if container is None:
+        return ""
+    for tag in container.find_all(["script", "style", "nav", "header", "footer", "aside", "form", "noscript", "iframe", "button"]):
+        tag.decompose()
+    paras: list[str] = []
+    seen_p: set[str] = set()
+    total = 0
+    for p in container.find_all("p"):
+        txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).strip()
+        if len(txt) < 42:
+            continue
+        low = txt.lower()
+        if any(np in low for np in NOISE_PATTERNS):
+            continue
+        sig = low[:80]
+        if sig in seen_p:
+            continue
+        seen_p.add(sig)
+        paras.append(txt)
+        total += len(txt) + 2
+        if total >= max_chars or len(paras) >= 18:
+            break
+    return "\n\n".join(paras)[:max_chars]
+
+
+def extract_rss_body_text(entry: Any, max_chars: int = 4800) -> str:
+    raw_html = ""
+    if entry.get("content"):
+        raw_html = entry["content"][0].get("value", "") or ""
+    if not raw_html:
+        raw_html = entry.get("summary") or entry.get("description") or ""
+    if not raw_html:
+        return ""
+    soup = BeautifulSoup(raw_html, "html.parser")
+    text = _extract_clean_paragraphs(soup, max_chars=max_chars)
+    if len(text) >= 120:
+        return text
+    return strip_html(raw_html)[:max_chars]
+
+
+def fetch_page_images_and_text(article_url: str, max_chars: int = 4800) -> tuple[list[str], str]:
     imgs: list[str] = []
     def add(u: str | None) -> None:
         clean = normalize_image_url(u or "")
@@ -174,10 +227,12 @@ def fetch_page_images(article_url: str) -> list[str]:
             imgs.append(clean)
 
     try:
-        r = requests.get(article_url, headers=HEADERS, timeout=10)
+        r = requests.get(article_url, headers=HEADERS, timeout=14)
         if r.status_code != 200:
-            return []
-        soup = BeautifulSoup(r.text[:140000], "html.parser")
+            return [], ""
+        if not r.encoding or r.encoding.lower() in ("iso-8859-1", "latin-1"):
+            r.encoding = r.apparent_encoding or "utf-8"
+        soup = BeautifulSoup(r.text[:260000], "html.parser")
         for attr in (
             {"property": "og:image"},
             {"property": "og:image:secure_url"},
@@ -200,9 +255,38 @@ def fetch_page_images(article_url: str) -> list[str]:
                         add(src)
                 if len(imgs) >= 4:
                     break
+
+        # Extract full readable article body text from the same fetched HTML
+        body_text = ""
+        selectors = [
+            "article .m-rich-text",
+            ".post-body",
+            ".entry-content",
+            ".td-post-content",
+            ".post-content",
+            ".article-body",
+            ".article-content",
+            "article",
+            "main",
+        ]
+        for sel in selectors:
+            node = soup.select_one(sel)
+            if node is not None:
+                cand = _extract_clean_paragraphs(node, max_chars=max_chars)
+                if len(cand) > len(body_text):
+                    body_text = cand
+                if len(body_text) >= 650:
+                    break
+        if len(body_text) < 200:
+            body_text = _extract_clean_paragraphs(soup.find("body"), max_chars=max_chars)
+        return imgs[:4], body_text
     except Exception:
-        return []
-    return imgs[:4]
+        return [], ""
+
+
+def fetch_page_images(article_url: str) -> list[str]:
+    imgs, _ = fetch_page_images_and_text(article_url)
+    return imgs
 
 
 def match_entities(
@@ -234,6 +318,15 @@ def match_entities(
 def clean_stray_scripts(text: str) -> str:
     """Strips stray accidental tokens (e.g., Thai/Hangul/CJK glitches from fast LLM outputs)."""
     return re.sub(r"[\u0E00-\u0E7F\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF\u0400-\u04FF]+", "", text or "").strip()
+
+
+def clean_ar_text(text: str) -> str:
+    """Scrubs stray scripts and common LLM stutters (e.g. 'ما ماذا حدث؟')."""
+    s = clean_stray_scripts(text)
+    s = re.sub(r"\bما\s+ماذا\b", "ماذا", s)
+    s = re.sub(r"\bعن\s+حد\s+(\d)", r"عند حد \1", s)
+    s = re.sub(r"\s{2,}", " ", s).strip()
+    return s
 
 
 def is_excluded(text: str, profile: dict[str, Any]) -> bool:
@@ -329,74 +422,31 @@ def arabic_duplicate_match(
     return None
 
 
-def call_gemini_batch(
+def _invoke_gemini_json_list(
     api_key: str,
     models: list[str],
-    batch: list[dict[str, Any]],
+    prompt: str,
+    batch_len: int,
+    label: str = "batch",
 ) -> dict[str, dict[str, Any]]:
-    """Processes up to 6 articles in ONE Gemini API request to stay safely under free-tier RPM limits."""
-    if not api_key or not batch:
-        return {}
-    try:
-        from google import genai
-        from google.genai import types
-    except ImportError:
-        print("   [Gemini] google-genai package not installed.")
-        return {}
+    from google import genai
+    from google.genai import types
 
-    payload = [
-        {
-            "id": item["id"],
-            "source": item["sourceName"],
-            "lang": item["originalLanguage"],
-            "title": item["titleOriginal"],
-            "excerpt": item["excerpt"][:700],
-            "brands": item["brandIds"],
-            "tuners": item["tunerIds"],
-            "cars": item["carIds"],
-        }
-        for item in batch
-    ]
-
-    prompt = f"""أنت رئيس تحرير تطبيق أخبار سيارات عربي (RPM AI) مخصّص لعشاق السيارات.
-ذوق التطبيق: يركّز على الألماني (Mercedes/G-Class/AMG/Maybach، BMW M، Porsche GT/RS، Audi RS)، والفاخر والخارق والتعديل والمزادات، والسعودية والخليج (Ceer/Lucid/EVIQ/الوكلاء/SAR)، والتقنية الصينية (BYD/Yangwang/Xiaomi/NIO/MIIT)، والأمريكي الرياضي، وانتقاء الكبار من الياباني والكوري.
-يستبعد: السياسة والرسوم الجمركية، الاستدعاءات واختبارات التصادم، الشاحنات والحافلات التجارية، التأمين والتمويل.
-
-حلّل المقالات التالية وأعد **مصفوفة JSON فقط** (Array)، لكل عنصر فيها نفس قيمة "id" مع الحقول الدقيقة التالية (بدون أي اختراع لمواصفات غير مذكورة، مع **نقل جميع الأرقام كما وردت حرفيًا** مثل 9 ثوانٍ أو 626 حصانًا، وكتابة أسماء الشركات بعربية سليمة أو بالإنجليزية الكاملة مثل BYD بدون خلط أحرف مثل "بي واي D"):
-- "id": نفس المعرف
-- "shouldExclude": true فقط إذا كان المقال سياسة/استدعاء/تأمين/شاحنة تجارية/خبر ترويجي فارغ، وإلا false
-- "titleAr": عنوان عربي حاد وطبيعي بأسلوب صحافة السيارات
-- "summaryAr": ملخص عربي واضح ومباشر في جملتين
-- "aiSummaryAr": 2-3 جمل تشرح جوهر الخبر ولماذا يهم القارئ
-- "whatsNewAr": قائمة من 2-3 نقاط مختصرة جدًا ("ماذا حدث؟"، "ما الجديد؟")
-- "keyMetrics": قائمة من 0 إلى 3 شارات أرقام قصيرة فقط إذا وردت صراحة (مثل "1,001 hp" أو "2.5s" أو "800V" أو "SAR 420k")
-- "categoryId": واحد فقط من {ALLOWED_CATEGORIES}
-- "reportType": واحد فقط من {ALLOWED_REPORT_TYPES}
-- "stage": واحد فقط من {ALLOWED_STAGES} (مثل leak/spy/reveal/orders/pricing/production/delivery/dealer/none)
-- "tier": "A" للأحداث الكبرى فقط (كشف رسمي ضخم/هايبركار/ألماني مهم/سعودي بارز)، "B" للأخبار المهمة والتعديلات والتسريبات والمزادات، "C" للأخبار السريعة الصغيرة
-- "importanceScore": عدد صحيح من 1 إلى 10
-- "countryCode": رمز دولة بحرفين مثل DE, IT, JP, US, GB, FR, KR, CN, SA, AE أو WW
-- "countryAr": اسم الدولة بالعربية
-
-المقالات:
-{json.dumps(payload, ensure_ascii=False)}
-"""
-
-    http_opts = types.HttpOptions(timeout=45000)
+    http_opts = types.HttpOptions(timeout=75000)
     if hasattr(types, "HttpRetryOptions"):
         http_opts = types.HttpOptions(
-            timeout=45000,
+            timeout=75000,
             retry_options=types.HttpRetryOptions(attempts=2),
         )
     client = genai.Client(api_key=api_key, http_options=http_opts)
     for model_name in models:
         t0 = time.time()
-        print(f"   [Gemini:{model_name}] sending batch of {len(batch)} articles...", flush=True)
+        print(f"   [Gemini:{model_name}] sending {label} of {batch_len} articles...", flush=True)
         try:
-            # Prefer classic generate_content with low/fast latency config
             cfg = types.GenerateContentConfig(
                 response_mime_type="application/json",
                 temperature=0.2,
+                max_output_tokens=8192,
             )
             resp = client.models.generate_content(
                 model=model_name,
@@ -417,6 +467,106 @@ def call_gemini_batch(
             print(f"   [Gemini:{model_name}] failed after {time.time() - t0:.1f}s: {e}", flush=True)
             time.sleep(2)
     return {}
+
+
+def call_gemini_batch(
+    api_key: str,
+    models: list[str],
+    batch: list[dict[str, Any]],
+) -> dict[str, dict[str, Any]]:
+    """Translates and structures up to 3 full articles in one Gemini API request."""
+    if not api_key or not batch:
+        return {}
+    try:
+        from google import genai  # noqa: F401
+    except ImportError:
+        print("   [Gemini] google-genai package not installed.")
+        return {}
+
+    payload = [
+        {
+            "id": item["id"],
+            "source": item["sourceName"],
+            "lang": item["originalLanguage"],
+            "title": item["titleOriginal"],
+            "articleText": (item.get("fullText") or item["excerpt"])[:4200],
+            "brands": item["brandIds"],
+            "tuners": item["tunerIds"],
+            "cars": item["carIds"],
+        }
+        for item in batch
+    ]
+
+    prompt = f"""أنت رئيس تحرير تطبيق أخبار سيارات عربي (Apex) مخصّص لعشاق السيارات.
+هدفنا أن يقرأ المستخدم **التقرير كاملًا ومترجمًا بعربية احترافية داخل التطبيق** دون الحاجة لمغادرة التطبيق نحو الموقع الخارجي.
+ذوق التطبيق: يركّز على الألماني (Mercedes/G-Class/AMG/Maybach، BMW M، Porsche GT/RS، Audi RS)، والفاخر والخارق والتعديل والمزادات، والسعودية والخليج (Ceer/Lucid/EVIQ/الوكلاء/SAR)، والتقنية الصينية (BYD/Yangwang/Xiaomi/NIO/MIIT)، والأمريكي الرياضي، وانتقاء الكبار من الياباني والكوري.
+يستبعد: السياسة والرسوم الجمركية، الاستدعاءات واختبارات التصادم، الشاحنات والحافلات التجارية، التأمين والتمويل.
+
+حلّل وترجم المقالات التالية وأعد **مصفوفة JSON فقط** (Array)، لكل عنصر نفس قيمة "id" مع الحقول الدقيقة التالية:
+قواعد صارمة:
+- انقل جميع الأرقام والمواصفات والتصريحات كما وردت حرفيًا (لا تخترع أي مواصفة أو سعر غير مذكور في articleText).
+- اكتب أسماء الشركات بعربية سليمة أو بالإنجليزية الكاملة مثل BYD أو BMW بدون خلط أحرف مثل "بي واي D"، ولا تكتب أي أحرف تايلاندية أو صينية أو كورية.
+- لا تكتب عبارات مكررة مثل "ما ماذا حدث؟" ولا تقل للقارئ "اقرأ المزيد في الموقع".
+- لا تكرر نص aiSummaryAr داخل bodyParagraphsAr.
+
+الحقول المطلوبة:
+- "id": نفس المعرف
+- "shouldExclude": true فقط إذا كان المقال سياسة/استدعاء/تأمين/شاحنة تجارية/خبر ترويجي فارغ، وإلا false
+- "titleAr": عنوان عربي حاد وطبيعي بأسلوب صحافة السيارات
+- "summaryAr": ملخص موجز للبطاقة (جملة أو جملتان، حتى 28 كلمة)
+- "aiSummaryAr": خلاصة تنفيذية مختلفة الصياغة عن summaryAr توضح الزبدة ولماذا يهم الخبر (جملة أو جملتان فقط)
+- "bodyParagraphsAr": قائمة من **4 إلى 6 فقرات عربية غنية ومفصلة** تترجم وتغطي **كامل تفاصيل articleText** (الحقائق، التصريحات، الأرقام، المقارنات، السياق، التواريخ، الأسعار). إذا كان articleText قصيرًا جدًا (أقل من 350 حرفًا) فاكتب 2–3 فقرات صادقة تغطي المتوفر دون حشو أو اختراع.
+- "whatsNewAr": 2 إلى 3 نقاط مباشرة وقصيرة جدًا بدون بادئات "ماذا حدث؟" أو "ما الجديد؟"
+- "keyMetrics": 0 إلى 3 شارات أرقام قصيرة فقط إذا وردت صراحة (مثل "1,001 hp" أو "50 MPH" أو "2.5s" أو "800V" أو "SAR 420k")
+- "readTimeMinutes": عدد صحيح من 2 إلى 6
+- "categoryId": واحد فقط من {ALLOWED_CATEGORIES}
+- "reportType": واحد فقط من {ALLOWED_REPORT_TYPES}
+- "stage": واحد فقط من {ALLOWED_STAGES}
+- "tier": "A" للأحداث الكبرى فقط، "B" للمهمة والتعديلات والتسريبات والمزادات، "C" للصغيرة
+- "importanceScore": عدد صحيح من 1 إلى 10
+- "countryCode": رمز دولة بحرفين مثل DE, IT, JP, US, GB, FR, KR, CN, SA, AE أو WW
+- "countryAr": اسم الدولة بالعربية
+
+المقالات:
+{json.dumps(payload, ensure_ascii=False)}
+"""
+    return _invoke_gemini_json_list(api_key, models, prompt, len(batch), label="full-batch")
+
+
+def call_gemini_enrich_batch(
+    api_key: str,
+    models: list[str],
+    batch: list[dict[str, Any]],
+) -> dict[str, dict[str, Any]]:
+    """Backfills rich multi-paragraph Arabic bodyParagraphsAr for existing archived articles."""
+    if not api_key or not batch:
+        return {}
+    payload = [
+        {
+            "id": item["id"],
+            "source": item.get("sourceName", ""),
+            "lang": item.get("originalLanguage", "en"),
+            "titleAr": item.get("titleAr", ""),
+            "titleOriginal": item.get("titleOriginal", ""),
+            "articleText": item["_fullText"][:4200],
+        }
+        for item in batch
+    ]
+    prompt = f"""أنت محرر أخبار سيارات عربي محترف في تطبيق Apex.
+مهمتك ترجمة وصياغة **النص الكامل للمقال** باللغة العربية الغنية ليقرأه المستخدم داخل التطبيق دون مغادرته.
+أعد **مصفوفة JSON فقط** (Array)، لكل عنصر نفس قيمة "id":
+- "id": نفس المعرف
+- "summaryAr": ملخص موجز للبطاقة (جملة أو جملتان)
+- "aiSummaryAr": زبدة الخبر في جملة أو جملتين مختلفتين عن summaryAr وغير مكررتين داخل الفقرات
+- "bodyParagraphsAr": **4 إلى 6 فقرات عربية شاملة ومفصلة** تترجم وتغطي جميع الحقائق والتفاصيل والتصريحات والأرقام والسياق الموجود في articleText. لا تخترع أي معلومة غير مذكورة. لا تكتب أحرفًا غير عربية/إنجليزية ولا عبارة "ما ماذا حدث؟" ولا تحل القارئ إلى موقع خارجي.
+- "whatsNewAr": 2 إلى 3 نقاط مباشرة ومختصرة بدون بادئة "ماذا حدث؟" أو "ما ماذا".
+- "keyMetrics": 0 إلى 3 شارات أرقام قصيرة فقط إذا وردت صراحة في النص.
+- "readTimeMinutes": عدد صحيح من 2 إلى 6.
+
+المقالات:
+{json.dumps(payload, ensure_ascii=False)}
+"""
+    return _invoke_gemini_json_list(api_key, models, prompt, len(batch), label="enrich-batch")
 
 
 def _init_firebase_app(sa_raw: str) -> bool:
@@ -517,10 +667,147 @@ def build_region_ids(source_regions: list[str], country_code: str, text: str) ->
     return list(dict.fromkeys(regs))
 
 
+def write_archive_meta(
+    archive: list[dict[str, Any]],
+    *,
+    added_last_run: int = 0,
+    skipped_dupes: int = 0,
+    excluded_count: int = 0,
+    gemini_enabled: bool = False,
+) -> dict[str, Any]:
+    meta = {
+        "lastRunAt": datetime.now(timezone.utc).isoformat(),
+        "totalArchived": len(archive),
+        "addedLastRun": added_last_run,
+        "mergedDupesLastRun": skipped_dupes,
+        "excludedLastRun": excluded_count,
+        "withImagesCount": sum(1 for a in archive if a.get("imageUrl")),
+        "aiProcessedCount": sum(1 for a in archive if a.get("isAiProcessed")),
+        "fullReportsCount": sum(1 for a in archive if len(a.get("bodyParagraphsAr") or []) >= 3),
+        "leaksAndSpyCount": sum(1 for a in archive if a.get("reportType") in ("leak", "spy")),
+        "tuningCount": sum(1 for a in archive if a.get("reportType") == "tuning" or a.get("categoryId") == "tuning"),
+        "auctionCount": sum(1 for a in archive if a.get("reportType") == "auction"),
+        "geminiEnabled": gemini_enabled,
+    }
+    save_json(META_PATH, meta)
+    return meta
+
+
+def enrich_existing_archive(
+    *,
+    api_key: str,
+    models: list[str],
+    batch_size: int,
+    delay_sec: float,
+    latest_limit: int,
+    limit: int = 50,
+) -> None:
+    archive: list[dict[str, Any]] = load_json(ARTICLES_PATH, [])
+    if not archive:
+        print("Archive empty, nothing to enrich.", flush=True)
+        return
+
+    # Always scrub stray scripts and duplicate stutters across existing entries
+    cleaned_count = 0
+    for a in archive:
+        for fld in ("titleAr", "summaryAr", "aiSummaryAr"):
+            old = str(a.get(fld) or "")
+            new = clean_ar_text(old)
+            if old != new:
+                a[fld] = new
+                cleaned_count += 1
+        wn = a.get("whatsNewAr")
+        if isinstance(wn, list):
+            new_wn = [clean_ar_text(str(x)) for x in wn if str(x).strip()]
+            if new_wn != wn:
+                a["whatsNewAr"] = new_wn
+                cleaned_count += 1
+    if cleaned_count:
+        print(f"Scrubbed {cleaned_count} existing fields for typos/stray scripts.", flush=True)
+
+    targets = [a for a in archive if len(a.get("bodyParagraphsAr") or []) < 3][:limit]
+    print(f"Enrich targets: {len(targets)} / {len(archive)} | Gemini={'ON' if api_key else 'OFF'}", flush=True)
+    if not api_key or not targets:
+        save_json(ARTICLES_PATH, archive)
+        save_json(LATEST_PATH, archive[:latest_limit])
+        write_archive_meta(archive, gemini_enabled=bool(api_key))
+        return
+
+    ready: list[dict[str, Any]] = []
+    for idx, art in enumerate(targets, 1):
+        url = str(art.get("sourceUrl") or "").strip()
+        imgs, text = ([], "")
+        if url.startswith("http"):
+            imgs, text = fetch_page_images_and_text(url, max_chars=4800)
+        if imgs and not art.get("imageUrl"):
+            art["imageUrl"] = imgs[0]
+            art["galleryUrls"] = imgs[:4]
+        elif len(imgs) > len(art.get("galleryUrls") or []):
+            merged_imgs = list(dict.fromkeys([*(art.get("galleryUrls") or []), *imgs]))[:4]
+            art["galleryUrls"] = merged_imgs
+
+        if len(text) >= 180:
+            art["_fullText"] = text
+            ready.append(art)
+            print(f"  [{idx}/{len(targets)}] SCRAPED {len(text):4d} chars | {str(art.get('titleAr', ''))[:45]}", flush=True)
+        else:
+            print(f"  [{idx}/{len(targets)}] SKIP_SHORT ({len(text)} chars, 403/short) | {str(art.get('sourceName', ''))} | {str(art.get('titleAr', ''))[:38]}", flush=True)
+
+    enriched = 0
+    for i in range(0, len(ready), batch_size):
+        chunk = ready[i : i + batch_size]
+        ai_map = call_gemini_enrich_batch(api_key, models, chunk)
+        for art in chunk:
+            ai = ai_map.get(art["id"])
+            if not ai:
+                continue
+            body_raw = ai.get("bodyParagraphsAr")
+            if isinstance(body_raw, list):
+                body = [clean_ar_text(str(p)) for p in body_raw if str(p).strip() and len(str(p).strip()) >= 25]
+                if body:
+                    art["bodyParagraphsAr"] = body[:7]
+                    art["fullReportGenerated"] = True
+                    enriched += 1
+            if ai.get("summaryAr"):
+                art["summaryAr"] = clean_ar_text(str(ai["summaryAr"]))
+            if ai.get("aiSummaryAr"):
+                art["aiSummaryAr"] = clean_ar_text(str(ai["aiSummaryAr"]))
+            if isinstance(ai.get("whatsNewAr"), list):
+                wn = [clean_ar_text(str(x)) for x in ai["whatsNewAr"] if str(x).strip()]
+                if wn:
+                    art["whatsNewAr"] = wn[:4]
+            if isinstance(ai.get("keyMetrics"), list) and ai["keyMetrics"]:
+                art["keyMetrics"] = [str(x) for x in ai["keyMetrics"][:3]]
+            if isinstance(ai.get("readTimeMinutes"), int):
+                art["readTimeMinutes"] = max(1, min(10, ai["readTimeMinutes"]))
+            art["isAiProcessed"] = True
+            print(f"   ✓ enriched {len(art.get('bodyParagraphsAr') or [])} paras | {art.get('titleAr', '')[:50]}", flush=True)
+
+        # Persist cleanly after every batch (stripping private _fullText key)
+        for a in archive:
+            a.pop("_fullText", None)
+        save_json(ARTICLES_PATH, archive)
+        save_json(LATEST_PATH, archive[:latest_limit])
+        if i + batch_size < len(ready):
+            time.sleep(delay_sec)
+
+    for a in archive:
+        a.pop("_fullText", None)
+    save_json(ARTICLES_PATH, archive)
+    save_json(LATEST_PATH, archive[:latest_limit])
+    meta = write_archive_meta(archive, gemini_enabled=bool(api_key))
+    print(
+        f"\nENRICH DONE: +{enriched} full reports | totalFull={meta['fullReportsCount']}/{len(archive)}",
+        flush=True,
+    )
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="Fetch and rank feeds without calling Gemini or writing archive")
     ap.add_argument("--send-test-push", action="store_true", help="Send a single test FCM push notification using the latest archived article")
+    ap.add_argument("--enrich-existing", action="store_true", help="Backfill full translated Arabic reports for existing archive articles")
+    ap.add_argument("--enrich-limit", type=int, default=50, help="Max archived articles to inspect during --enrich-existing")
     args = ap.parse_args()
 
     if args.send_test_push:
@@ -538,6 +825,23 @@ def main() -> None:
     cfg = load_json(SOURCES_PATH, {})
     profile = load_json(PROFILE_PATH, {})
     settings = cfg.get("settings", {})
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    batch_size = int(settings.get("gemini_batch_size", 3))
+    delay_sec = float(settings.get("gemini_delay_seconds", 4.5))
+    models = settings.get("gemini_models", ["gemini-3.5-flash-lite", "gemini-3.8-flash"])
+    latest_limit = int(settings.get("latest_feed_limit", 80))
+
+    if args.enrich_existing:
+        enrich_existing_archive(
+            api_key=api_key,
+            models=models,
+            batch_size=batch_size,
+            delay_sec=delay_sec,
+            latest_limit=latest_limit,
+            limit=args.enrich_limit,
+        )
+        return
+
     sources = sorted(
         [s for s in cfg.get("sources", []) if s.get("enabled")],
         key=lambda s: s.get("priority", 9),
@@ -551,13 +855,9 @@ def main() -> None:
     seen_list: list[str] = load_json(SEEN_PATH, [])
     seen_set = set(seen_list)
 
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     max_new = int(settings.get("max_new_articles_per_run", 24))
     max_per_feed = int(settings.get("max_items_per_feed", 8))
-    batch_size = int(settings.get("gemini_batch_size", 6))
     ar_window_h = int(settings.get("arabic_first_window_hours", 48))
-    delay_sec = float(settings.get("gemini_delay_seconds", 12.5))
-    models = settings.get("gemini_models", ["gemini-2.5-flash", "gemini-flash-latest", "gemini-2.0-flash"])
 
     recent_arabic = [a for a in archive[:150] if a.get("originalLanguage") == "ar"]
     candidates: list[dict[str, Any]] = []
@@ -586,6 +886,7 @@ def main() -> None:
                 continue
 
             excerpt = strip_html(entry.get("summary") or entry.get("description") or "")
+            rss_body = extract_rss_body_text(entry, max_chars=4800)
             combined = f"{title} {excerpt}"
             if is_excluded(combined, profile):
                 seen_set.add(aid)
@@ -632,6 +933,7 @@ def main() -> None:
                 "id": aid,
                 "titleOriginal": title,
                 "excerpt": excerpt,
+                "rssBody": rss_body,
                 "combined": combined,
                 "brandIds": matched_brands,
                 "tunerIds": matched_tuners,
@@ -656,19 +958,24 @@ def main() -> None:
             print(f"  [P={c['priorityScore']}] [{c['originalLanguage'].upper()}] img={len(c['rssImages'])} | {c['titleOriginal'][:65]}")
         return
 
-    # Fetch og:image / gallery URLs only for selected winners
+    # Fetch og:image + full readable article body in ONE HTTP pass per winner!
     for c in selected:
         imgs = list(c["rssImages"])
-        if len(imgs) < 2:
-            for u in fetch_page_images(c["sourceUrl"]):
-                if u not in imgs:
-                    imgs.append(u)
-                if len(imgs) >= 4:
-                    break
+        page_imgs, page_text = fetch_page_images_and_text(c["sourceUrl"], max_chars=4800)
+        for u in page_imgs:
+            if u not in imgs:
+                imgs.append(u)
+            if len(imgs) >= 4:
+                break
         c["galleryUrls"] = imgs[:4]
         c["imageUrl"] = imgs[0] if imgs else None
+        # Prefer richer full scraped text, fall back to RSS content:encoded / excerpt
+        best_text = page_text if len(page_text) >= len(c["rssBody"]) else c["rssBody"]
+        if len(best_text) < len(c["excerpt"]):
+            best_text = c["excerpt"]
+        c["fullText"] = best_text
 
-    # Batched Gemini AI enrichment (6 articles per single API request!)
+    # Batched Gemini AI translation & full-report generation (3 full articles per request)
     ai_map: dict[str, dict[str, Any]] = {}
     if api_key and selected:
         for i in range(0, len(selected), batch_size):
@@ -706,15 +1013,23 @@ def main() -> None:
 
         country_code = str(ai.get("countryCode") or ("SA" if is_ar else "WW")).upper()[:2]
         country_ar = ai.get("countryAr") or ("السعودية" if is_ar else "عالمي")
-        title_ar = clean_stray_scripts(ai.get("titleAr") or c["titleOriginal"])
-        summary_ar = clean_stray_scripts(ai.get("summaryAr") or c["excerpt"][:240])
-        ai_summary_ar = clean_stray_scripts(
+        title_ar = clean_ar_text(ai.get("titleAr") or c["titleOriginal"])
+        summary_ar = clean_ar_text(ai.get("summaryAr") or c["excerpt"][:240])
+        ai_summary_ar = clean_ar_text(
             ai.get("aiSummaryAr")
             or (c["excerpt"][:300] if is_ar else f"ملخص أولي من {c['sourceName']}: {c['excerpt'][:220]}")
         )
+        body_raw = ai.get("bodyParagraphsAr") if isinstance(ai.get("bodyParagraphsAr"), list) else []
+        body_paras = [clean_ar_text(str(p)) for p in body_raw if str(p).strip() and len(str(p).strip()) >= 20]
+        if not body_paras and len(c["fullText"]) >= 120 and is_ar:
+            body_paras = [clean_ar_text(p) for p in c["fullText"].split("\n\n") if len(p.strip()) >= 35][:6]
+
         whats_new = ai.get("whatsNewAr") if isinstance(ai.get("whatsNewAr"), list) else []
-        whats_new = [clean_stray_scripts(str(x)) for x in whats_new if str(x).strip()]
+        whats_new = [clean_ar_text(str(x)) for x in whats_new if str(x).strip()]
         key_metrics = ai.get("keyMetrics") if isinstance(ai.get("keyMetrics"), list) else []
+        read_mins = ai.get("readTimeMinutes")
+        if not isinstance(read_mins, int):
+            read_mins = max(2, min(6, len(" ".join(body_paras)) // 500 + 1))
 
         importance = ai.get("importanceScore")
         if not isinstance(importance, int):
@@ -727,6 +1042,9 @@ def main() -> None:
             "titleOriginal": c["titleOriginal"],
             "summaryAr": summary_ar,
             "aiSummaryAr": ai_summary_ar,
+            "bodyParagraphsAr": body_paras[:7],
+            "fullReportGenerated": len(body_paras) >= 3,
+            "readTimeMinutes": read_mins,
             "whatsNewAr": [str(x) for x in whats_new[:4]],
             "keyMetrics": [str(x) for x in key_metrics[:3]],
             "categoryId": cat_id,
@@ -754,11 +1072,10 @@ def main() -> None:
         }
         new_articles.append(record)
         seen_set.add(aid)
-        print(f"   + [Tier {tier} | {report_type} | P={c['priorityScore']}] img={len(c['galleryUrls'])} ai={'Y' if ai else 'N'} | {title_ar[:55]}")
+        print(f"   + [Tier {tier} | {report_type} | P={c['priorityScore']}] img={len(c['galleryUrls'])} paras={len(body_paras)} ai={'Y' if ai else 'N'} | {title_ar[:50]}")
 
     if new_articles:
         archive.extend(new_articles)
-        # Deduplicate defensively by ID preserving newest record
         by_id: dict[str, dict[str, Any]] = {}
         for item in archive:
             by_id[item["id"]] = item
@@ -768,7 +1085,6 @@ def main() -> None:
         if len(archive) > soft_limit:
             archive = archive[:soft_limit]
 
-        latest_limit = int(settings.get("latest_feed_limit", 80))
         save_json(ARTICLES_PATH, archive)
         save_json(LATEST_PATH, archive[:latest_limit])
         save_json(SEEN_PATH, sorted(seen_set)[-12000:])
@@ -780,21 +1096,14 @@ def main() -> None:
         send_fcm_notifications(urgent, max_pushes=2)
         sync_to_firestore(new_articles)
 
-    meta = {
-        "lastRunAt": datetime.now(timezone.utc).isoformat(),
-        "totalArchived": len(archive),
-        "addedLastRun": len(new_articles),
-        "mergedDupesLastRun": skipped_dupes,
-        "excludedLastRun": excluded_count,
-        "withImagesCount": sum(1 for a in archive if a.get("imageUrl")),
-        "aiProcessedCount": sum(1 for a in archive if a.get("isAiProcessed")),
-        "leaksAndSpyCount": sum(1 for a in archive if a.get("reportType") in ("leak", "spy")),
-        "tuningCount": sum(1 for a in archive if a.get("reportType") == "tuning" or a.get("categoryId") == "tuning"),
-        "auctionCount": sum(1 for a in archive if a.get("reportType") == "auction"),
-        "geminiEnabled": bool(api_key),
-    }
-    save_json(META_PATH, meta)
-    print(f"\nDONE: +{len(new_articles)} new | total={len(archive)} | withImages={meta['withImagesCount']} | ai={meta['aiProcessedCount']}")
+    meta = write_archive_meta(
+        archive,
+        added_last_run=len(new_articles),
+        skipped_dupes=skipped_dupes,
+        excluded_count=excluded_count,
+        gemini_enabled=bool(api_key),
+    )
+    print(f"\nDONE: +{len(new_articles)} new | total={len(archive)} | full={meta['fullReportsCount']} | withImages={meta['withImagesCount']} | ai={meta['aiProcessedCount']}")
 
 
 if __name__ == "__main__":

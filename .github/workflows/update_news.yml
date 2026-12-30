@@ -11,6 +11,11 @@ on:
         required: false
         default: false
         type: boolean
+      enrich_existing:
+        description: "Backfill full translated Arabic reports for existing archived articles"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -22,7 +27,7 @@ concurrency:
 jobs:
   fetch-news:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
 
     steps:
       - name: Checkout repository
@@ -43,8 +48,15 @@ jobs:
           FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
         run: python scripts/fetch_and_process.py --send-test-push
 
-      - name: Fetch, rank, extract real images, process with Gemini & send FCM
-        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.test_push == true) }}
+      - name: Backfill full translated Arabic reports for existing archive
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.enrich_existing == true }}
+        env:
+          PYTHONUNBUFFERED: "1"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/fetch_and_process.py --enrich-existing --enrich-limit 50
+
+      - name: Fetch, rank, extract real images, translate full reports & send FCM
+        if: ${{ !(github.event_name == 'workflow_dispatch' && (inputs.test_push == true || inputs.enrich_existing == true)) }}
         env:
           PYTHONUNBUFFERED: "1"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
