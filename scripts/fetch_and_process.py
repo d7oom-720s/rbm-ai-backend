@@ -366,26 +366,40 @@ def call_gemini_batch(
 {json.dumps(payload, ensure_ascii=False)}
 """
 
-    client = genai.Client(api_key=api_key)
+    http_opts = types.HttpOptions(timeout=45000)
+    if hasattr(types, "HttpRetryOptions"):
+        http_opts = types.HttpOptions(
+            timeout=45000,
+            retry_options=types.HttpRetryOptions(attempts=2),
+        )
+    client = genai.Client(api_key=api_key, http_options=http_opts)
     for model_name in models:
+        t0 = time.time()
+        print(f"   [Gemini:{model_name}] sending batch of {len(batch)} articles...", flush=True)
         try:
+            # Prefer classic generate_content with low/fast latency config
+            cfg = types.GenerateContentConfig(
+                response_mime_type="application/json",
+                temperature=0.2,
+            )
             resp = client.models.generate_content(
                 model=model_name,
                 contents=prompt,
-                config=types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    temperature=0.2,
-                ),
+                config=cfg,
             )
             raw = (resp.text or "").strip()
             raw = re.sub(r"^```(?:json)?|```$", "", raw, flags=re.MULTILINE).strip()
             parsed = json.loads(raw)
             if isinstance(parsed, list):
-                print(f"   [Gemini:{model_name}] processed batch of {len(parsed)} articles.")
+                print(
+                    f"   [Gemini:{model_name}] OK: {len(parsed)} articles in {time.time() - t0:.1f}s.",
+                    flush=True,
+                )
                 return {str(x["id"]): x for x in parsed if isinstance(x, dict) and x.get("id")}
+            print(f"   [Gemini:{model_name}] unexpected JSON type: {type(parsed)}", flush=True)
         except Exception as e:
-            print(f"   [Gemini:{model_name}] fallback due to: {e}")
-            time.sleep(3)
+            print(f"   [Gemini:{model_name}] failed after {time.time() - t0:.1f}s: {e}", flush=True)
+            time.sleep(2)
     return {}
 
 

@@ -33,6 +33,7 @@ jobs:
 
       - name: Fetch, rank, extract real images & process with Gemini AI
         env:
+          PYTHONUNBUFFERED: "1"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
         run: python scripts/fetch_and_process.py
