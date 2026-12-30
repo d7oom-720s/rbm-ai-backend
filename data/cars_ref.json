@@ -1,0 +1,932 @@
+[
+  {
+    "id": "mb-g63",
+    "nameEn": "G63 AMG",
+    "nameAr": "مرسيدس G63 AMG",
+    "aliases": [
+      "مرسيدس G63 AMG",
+      "G63 AMG"
+    ],
+    "brandId": "mercedes-benz"
+  },
+  {
+    "id": "mb-c63",
+    "nameEn": "C63 AMG",
+    "nameAr": "مرسيدس C63 S E Performance",
+    "aliases": [
+      "مرسيدس C63 S E Performance",
+      "C63 AMG"
+    ],
+    "brandId": "mercedes-benz"
+  },
+  {
+    "id": "mb-e63",
+    "nameEn": "E63 AMG",
+    "nameAr": "مرسيدس E63 S AMG",
+    "aliases": [
+      "مرسيدس E63 S AMG",
+      "E63 AMG"
+    ],
+    "brandId": "mercedes-benz"
+  },
+  {
+    "id": "mb-s63",
+    "nameEn": "S63 AMG",
+    "nameAr": "مرسيدس S63 E Performance",
+    "aliases": [
+      "مرسيدس S63 E Performance",
+      "S63 AMG"
+    ],
+    "brandId": "mercedes-benz"
+  },
+  {
+    "id": "mb-amg-gt",
+    "nameEn": "AMG GT",
+    "nameAr": "مرسيدس AMG GT 63",
+    "aliases": [
+      "مرسيدس AMG GT 63",
+      "AMG GT"
+    ],
+    "brandId": "mercedes-benz"
+  },
+  {
+    "id": "mb-amg-one",
+    "nameEn": "AMG ONE",
+    "nameAr": "مرسيدس AMG ONE",
+    "aliases": [
+      "مرسيدس AMG ONE",
+      "AMG ONE"
+    ],
+    "brandId": "mercedes-benz"
+  },
+  {
+    "id": "mb-gle63",
+    "nameEn": "GLE 63",
+    "nameAr": "مرسيدس GLE 63 S AMG",
+    "aliases": [
+      "مرسيدس GLE 63 S AMG",
+      "GLE 63"
+    ],
+    "brandId": "mercedes-benz"
+  },
+  {
+    "id": "mb-gls63",
+    "nameEn": "GLS 63",
+    "nameAr": "مرسيدس GLS 63 AMG",
+    "aliases": [
+      "مرسيدس GLS 63 AMG",
+      "GLS 63"
+    ],
+    "brandId": "mercedes-benz"
+  },
+  {
+    "id": "mb-maybach-s",
+    "nameEn": "Maybach S-Class",
+    "nameAr": "مايباخ S680",
+    "aliases": [
+      "مايباخ S680",
+      "Maybach S-Class"
+    ],
+    "brandId": "mercedes-benz"
+  },
+  {
+    "id": "mb-maybach-gls",
+    "nameEn": "Maybach GLS",
+    "nameAr": "مايباخ GLS 600",
+    "aliases": [
+      "مايباخ GLS 600",
+      "Maybach GLS"
+    ],
+    "brandId": "mercedes-benz"
+  },
+  {
+    "id": "bmw-m2",
+    "nameEn": "M2",
+    "nameAr": "بي إم دبليو M2",
+    "aliases": [
+      "بي إم دبليو M2",
+      "M2"
+    ],
+    "brandId": "bmw"
+  },
+  {
+    "id": "bmw-m3",
+    "nameEn": "M3",
+    "nameAr": "بي إم دبليو M3 Competition",
+    "aliases": [
+      "بي إم دبليو M3 Competition",
+      "M3"
+    ],
+    "brandId": "bmw"
+  },
+  {
+    "id": "bmw-m4",
+    "nameEn": "M4",
+    "nameAr": "بي إم دبليو M4 Competition",
+    "aliases": [
+      "بي إم دبليو M4 Competition",
+      "M4"
+    ],
+    "brandId": "bmw"
+  },
+  {
+    "id": "bmw-m5",
+    "nameEn": "M5",
+    "nameAr": "بي إم دبليو M5",
+    "aliases": [
+      "بي إم دبليو M5",
+      "M5"
+    ],
+    "brandId": "bmw"
+  },
+  {
+    "id": "bmw-m8",
+    "nameEn": "M8",
+    "nameAr": "بي إم دبليو M8 Competition",
+    "aliases": [
+      "بي إم دبليو M8 Competition",
+      "M8"
+    ],
+    "brandId": "bmw"
+  },
+  {
+    "id": "bmw-x5m",
+    "nameEn": "X5 M",
+    "nameAr": "بي إم دبليو X5 M Competition",
+    "aliases": [
+      "بي إم دبليو X5 M Competition",
+      "X5 M"
+    ],
+    "brandId": "bmw"
+  },
+  {
+    "id": "bmw-x6m",
+    "nameEn": "X6 M",
+    "nameAr": "بي إم دبليو X6 M Competition",
+    "aliases": [
+      "بي إم دبليو X6 M Competition",
+      "X6 M"
+    ],
+    "brandId": "bmw"
+  },
+  {
+    "id": "bmw-xm",
+    "nameEn": "XM",
+    "nameAr": "بي إم دبليو XM Label",
+    "aliases": [
+      "بي إم دبليو XM Label",
+      "XM"
+    ],
+    "brandId": "bmw"
+  },
+  {
+    "id": "bmw-m4-csl",
+    "nameEn": "M4 CSL",
+    "nameAr": "بي إم دبليو M4 CSL",
+    "aliases": [
+      "بي إم دبليو M4 CSL",
+      "M4 CSL"
+    ],
+    "brandId": "bmw"
+  },
+  {
+    "id": "audi-rs3",
+    "nameEn": "RS3",
+    "nameAr": "أودي RS3",
+    "aliases": [
+      "أودي RS3",
+      "RS3"
+    ],
+    "brandId": "audi"
+  },
+  {
+    "id": "audi-rs5",
+    "nameEn": "RS5",
+    "nameAr": "أودي RS5 Sportback",
+    "aliases": [
+      "أودي RS5 Sportback",
+      "RS5"
+    ],
+    "brandId": "audi"
+  },
+  {
+    "id": "audi-rs6",
+    "nameEn": "RS6",
+    "nameAr": "أودي RS6 Avant Performance",
+    "aliases": [
+      "أودي RS6 Avant Performance",
+      "RS6"
+    ],
+    "brandId": "audi"
+  },
+  {
+    "id": "audi-rs7",
+    "nameEn": "RS7",
+    "nameAr": "أودي RS7 Performance",
+    "aliases": [
+      "أودي RS7 Performance",
+      "RS7"
+    ],
+    "brandId": "audi"
+  },
+  {
+    "id": "audi-rsq8",
+    "nameEn": "RS Q8",
+    "nameAr": "أودي RS Q8 Performance",
+    "aliases": [
+      "أودي RS Q8 Performance",
+      "RS Q8"
+    ],
+    "brandId": "audi"
+  },
+  {
+    "id": "audi-r8",
+    "nameEn": "R8",
+    "nameAr": "أودي R8 V10 Performance",
+    "aliases": [
+      "أودي R8 V10 Performance",
+      "R8"
+    ],
+    "brandId": "audi"
+  },
+  {
+    "id": "porsche-911-turbo-s",
+    "nameEn": "911 Turbo S",
+    "nameAr": "بورشه 911 تيربو S",
+    "aliases": [
+      "بورشه 911 تيربو S",
+      "911 Turbo S"
+    ],
+    "brandId": "porsche"
+  },
+  {
+    "id": "porsche-911-gt3",
+    "nameEn": "911 GT3",
+    "nameAr": "بورشه 911 GT3",
+    "aliases": [
+      "بورشه 911 GT3",
+      "911 GT3"
+    ],
+    "brandId": "porsche"
+  },
+  {
+    "id": "porsche-911-gt3rs",
+    "nameEn": "911 GT3 RS",
+    "nameAr": "بورشه 911 GT3 RS",
+    "aliases": [
+      "بورشه 911 GT3 RS",
+      "911 GT3 RS"
+    ],
+    "brandId": "porsche"
+  },
+  {
+    "id": "porsche-911-gt2rs",
+    "nameEn": "911 GT2 RS",
+    "nameAr": "بورشه 911 GT2 RS",
+    "aliases": [
+      "بورشه 911 GT2 RS",
+      "911 GT2 RS"
+    ],
+    "brandId": "porsche"
+  },
+  {
+    "id": "porsche-cayenne",
+    "nameEn": "Cayenne",
+    "nameAr": "بورشه كايين Turbo GT",
+    "aliases": [
+      "بورشه كايين Turbo GT",
+      "Cayenne"
+    ],
+    "brandId": "porsche"
+  },
+  {
+    "id": "porsche-panamera",
+    "nameEn": "Panamera",
+    "nameAr": "بورشه باناميرا Turbo E-Hybrid",
+    "aliases": [
+      "بورشه باناميرا Turbo E-Hybrid",
+      "Panamera"
+    ],
+    "brandId": "porsche"
+  },
+  {
+    "id": "porsche-taycan",
+    "nameEn": "Taycan",
+    "nameAr": "بورشه تايكان Turbo GT",
+    "aliases": [
+      "بورشه تايكان Turbo GT",
+      "Taycan"
+    ],
+    "brandId": "porsche"
+  },
+  {
+    "id": "porsche-918",
+    "nameEn": "918 Spyder",
+    "nameAr": "بورشه 918 سبايدر",
+    "aliases": [
+      "بورشه 918 سبايدر",
+      "918 Spyder"
+    ],
+    "brandId": "porsche"
+  },
+  {
+    "id": "lamborghini-revuelto",
+    "nameEn": "Revuelto",
+    "nameAr": "لامبورغيني ريفويلتو",
+    "aliases": [
+      "لامبورغيني ريفويلتو",
+      "Revuelto"
+    ],
+    "brandId": "lamborghini"
+  },
+  {
+    "id": "lamborghini-aventador",
+    "nameEn": "Aventador",
+    "nameAr": "لامبورغيني أفينتادور SVJ",
+    "aliases": [
+      "لامبورغيني أفينتادور SVJ",
+      "Aventador"
+    ],
+    "brandId": "lamborghini"
+  },
+  {
+    "id": "lamborghini-huracan",
+    "nameEn": "Huracán",
+    "nameAr": "لامبورغيني هوراكان Tecnica",
+    "aliases": [
+      "لامبورغيني هوراكان Tecnica",
+      "Huracán"
+    ],
+    "brandId": "lamborghini"
+  },
+  {
+    "id": "lamborghini-urus",
+    "nameEn": "Urus",
+    "nameAr": "لامبورغيني أوروس SE",
+    "aliases": [
+      "لامبورغيني أوروس SE",
+      "Urus"
+    ],
+    "brandId": "lamborghini"
+  },
+  {
+    "id": "lamborghini-temerario",
+    "nameEn": "Temerario",
+    "nameAr": "لامبورغيني تيميراريو",
+    "aliases": [
+      "لامبورغيني تيميراريو",
+      "Temerario"
+    ],
+    "brandId": "lamborghini"
+  },
+  {
+    "id": "lamborghini-sian",
+    "nameEn": "Sián",
+    "nameAr": "لامبورغيني سيان FKP 37",
+    "aliases": [
+      "لامبورغيني سيان FKP 37",
+      "Sián"
+    ],
+    "brandId": "lamborghini"
+  },
+  {
+    "id": "ferrari-sf90",
+    "nameEn": "SF90",
+    "nameAr": "فيراري SF90 Stradale",
+    "aliases": [
+      "فيراري SF90 Stradale",
+      "SF90"
+    ],
+    "brandId": "ferrari"
+  },
+  {
+    "id": "ferrari-f8",
+    "nameEn": "F8 Tributo",
+    "nameAr": "فيراري F8 Tributo",
+    "aliases": [
+      "فيراري F8 Tributo",
+      "F8 Tributo"
+    ],
+    "brandId": "ferrari"
+  },
+  {
+    "id": "ferrari-812",
+    "nameEn": "812 Superfast",
+    "nameAr": "فيراري 812 سوبرفاست",
+    "aliases": [
+      "فيراري 812 سوبرفاست",
+      "812 Superfast"
+    ],
+    "brandId": "ferrari"
+  },
+  {
+    "id": "ferrari-purosangue",
+    "nameEn": "Purosangue",
+    "nameAr": "فيراري بوروسانجوي",
+    "aliases": [
+      "فيراري بوروسانجوي",
+      "Purosangue"
+    ],
+    "brandId": "ferrari"
+  },
+  {
+    "id": "ferrari-296",
+    "nameEn": "296 GTB",
+    "nameAr": "فيراري 296 GTB",
+    "aliases": [
+      "فيراري 296 GTB",
+      "296 GTB"
+    ],
+    "brandId": "ferrari"
+  },
+  {
+    "id": "ferrari-laferrari",
+    "nameEn": "LaFerrari",
+    "nameAr": "فيراري لافيراري",
+    "aliases": [
+      "فيراري لافيراري",
+      "LaFerrari"
+    ],
+    "brandId": "ferrari"
+  },
+  {
+    "id": "ferrari-f80",
+    "nameEn": "F80",
+    "nameAr": "فيراري F80",
+    "aliases": [
+      "فيراري F80",
+      "F80"
+    ],
+    "brandId": "ferrari"
+  },
+  {
+    "id": "toyota-land-cruiser",
+    "nameEn": "Land Cruiser",
+    "nameAr": "تويوتا لاندكروزر 300",
+    "aliases": [
+      "تويوتا لاندكروزر 300",
+      "Land Cruiser"
+    ],
+    "brandId": "toyota"
+  },
+  {
+    "id": "toyota-prado",
+    "nameEn": "Land Cruiser Prado",
+    "nameAr": "تويوتا لاندكروزر برادو",
+    "aliases": [
+      "تويوتا لاندكروزر برادو",
+      "Land Cruiser Prado"
+    ],
+    "brandId": "toyota"
+  },
+  {
+    "id": "toyota-supra",
+    "nameEn": "Supra",
+    "nameAr": "تويوتا GR سوبرا",
+    "aliases": [
+      "تويوتا GR سوبرا",
+      "Supra"
+    ],
+    "brandId": "toyota"
+  },
+  {
+    "id": "toyota-gr86",
+    "nameEn": "GR86",
+    "nameAr": "تويوتا GR86",
+    "aliases": [
+      "تويوتا GR86",
+      "GR86"
+    ],
+    "brandId": "toyota"
+  },
+  {
+    "id": "toyota-gr-yaris",
+    "nameEn": "GR Yaris",
+    "nameAr": "تويوتا GR ياريس",
+    "aliases": [
+      "تويوتا GR ياريس",
+      "GR Yaris"
+    ],
+    "brandId": "toyota"
+  },
+  {
+    "id": "toyota-camry",
+    "nameEn": "Camry",
+    "nameAr": "تويوتا كامري هجينة",
+    "aliases": [
+      "تويوتا كامري هجينة",
+      "Camry"
+    ],
+    "brandId": "toyota"
+  },
+  {
+    "id": "toyota-hilux",
+    "nameEn": "Hilux",
+    "nameAr": "تويوتا هايلكس GR Sport",
+    "aliases": [
+      "تويوتا هايلكس GR Sport",
+      "Hilux"
+    ],
+    "brandId": "toyota"
+  },
+  {
+    "id": "toyota-tundra",
+    "nameEn": "Tundra",
+    "nameAr": "تويوتا تندرا TRD Pro",
+    "aliases": [
+      "تويوتا تندرا TRD Pro",
+      "Tundra"
+    ],
+    "brandId": "toyota"
+  },
+  {
+    "id": "nissan-gtr-r35",
+    "nameEn": "GT-R R35",
+    "nameAr": "نيسان GT-R R35",
+    "aliases": [
+      "نيسان GT-R R35",
+      "GT-R R35"
+    ],
+    "brandId": "nissan"
+  },
+  {
+    "id": "nissan-r34",
+    "nameEn": "Skyline GT-R R34",
+    "nameAr": "نيسان سكايلاين GT-R R34",
+    "aliases": [
+      "نيسان سكايلاين GT-R R34",
+      "Skyline GT-R R34"
+    ],
+    "brandId": "nissan"
+  },
+  {
+    "id": "nissan-patrol",
+    "nameEn": "Patrol",
+    "nameAr": "نيسان باترول Y63",
+    "aliases": [
+      "نيسان باترول Y63",
+      "Patrol"
+    ],
+    "brandId": "nissan"
+  },
+  {
+    "id": "nissan-patrol-nismo",
+    "nameEn": "Patrol Nismo",
+    "nameAr": "نيسان باترول نيسمو",
+    "aliases": [
+      "نيسان باترول نيسمو",
+      "Patrol Nismo"
+    ],
+    "brandId": "nissan"
+  },
+  {
+    "id": "nissan-z",
+    "nameEn": "Nissan Z",
+    "nameAr": "نيسان Z NISMO",
+    "aliases": [
+      "نيسان Z NISMO",
+      "Nissan Z"
+    ],
+    "brandId": "nissan"
+  },
+  {
+    "id": "nissan-370z",
+    "nameEn": "370Z",
+    "nameAr": "نيسان 370Z",
+    "aliases": [
+      "نيسان 370Z",
+      "370Z"
+    ],
+    "brandId": "nissan"
+  },
+  {
+    "id": "lexus-lx600",
+    "nameEn": "LX600",
+    "nameAr": "لكزس LX600",
+    "aliases": [
+      "لكزس LX600",
+      "LX600"
+    ],
+    "brandId": "lexus"
+  },
+  {
+    "id": "lexus-lx700h",
+    "nameEn": "LX700h",
+    "nameAr": "لكزس LX700h هجينة",
+    "aliases": [
+      "لكزس LX700h هجينة",
+      "LX700h"
+    ],
+    "brandId": "lexus"
+  },
+  {
+    "id": "lexus-lc500",
+    "nameEn": "LC500",
+    "nameAr": "لكزس LC500",
+    "aliases": [
+      "لكزس LC500",
+      "LC500"
+    ],
+    "brandId": "lexus"
+  },
+  {
+    "id": "lexus-lfa",
+    "nameEn": "LFA",
+    "nameAr": "لكزس LFA",
+    "aliases": [
+      "لكزس LFA",
+      "LFA"
+    ],
+    "brandId": "lexus"
+  },
+  {
+    "id": "lexus-is500",
+    "nameEn": "IS500",
+    "nameAr": "لكزس IS500 F Sport",
+    "aliases": [
+      "لكزس IS500 F Sport",
+      "IS500"
+    ],
+    "brandId": "lexus"
+  },
+  {
+    "id": "lexus-gx550",
+    "nameEn": "GX550",
+    "nameAr": "لكزس GX550",
+    "aliases": [
+      "لكزس GX550",
+      "GX550"
+    ],
+    "brandId": "lexus"
+  },
+  {
+    "id": "ford-mustang-gt",
+    "nameEn": "Mustang GT",
+    "nameAr": "فورد موستانج GT",
+    "aliases": [
+      "فورد موستانج GT",
+      "Mustang GT"
+    ],
+    "brandId": "ford"
+  },
+  {
+    "id": "ford-mustang-dh",
+    "nameEn": "Mustang Dark Horse",
+    "nameAr": "فورد موستانج Dark Horse",
+    "aliases": [
+      "فورد موستانج Dark Horse",
+      "Mustang Dark Horse"
+    ],
+    "brandId": "ford"
+  },
+  {
+    "id": "ford-mustang-gtd",
+    "nameEn": "Mustang GTD",
+    "nameAr": "فورد موستانج GTD",
+    "aliases": [
+      "فورد موستانج GTD",
+      "Mustang GTD"
+    ],
+    "brandId": "ford"
+  },
+  {
+    "id": "ford-f150-raptor",
+    "nameEn": "F-150 Raptor",
+    "nameAr": "فورد F-150 رابتر R",
+    "aliases": [
+      "فورد F-150 رابتر R",
+      "F-150 Raptor"
+    ],
+    "brandId": "ford"
+  },
+  {
+    "id": "ford-bronco-raptor",
+    "nameEn": "Bronco Raptor",
+    "nameAr": "فورد برونكو رابتر",
+    "aliases": [
+      "فورد برونكو رابتر",
+      "Bronco Raptor"
+    ],
+    "brandId": "ford"
+  },
+  {
+    "id": "ford-gt",
+    "nameEn": "Ford GT",
+    "nameAr": "فورد GT",
+    "aliases": [
+      "فورد GT",
+      "Ford GT"
+    ],
+    "brandId": "ford"
+  },
+  {
+    "id": "dodge-challenger-hc",
+    "nameEn": "Challenger Hellcat",
+    "nameAr": "دودج تشالنجر Hellcat",
+    "aliases": [
+      "دودج تشالنجر Hellcat",
+      "Challenger Hellcat"
+    ],
+    "brandId": "dodge"
+  },
+  {
+    "id": "dodge-demon-170",
+    "nameEn": "Challenger Demon 170",
+    "nameAr": "دودج تشالنجر Demon 170",
+    "aliases": [
+      "دودج تشالنجر Demon 170",
+      "Challenger Demon 170"
+    ],
+    "brandId": "dodge"
+  },
+  {
+    "id": "dodge-charger",
+    "nameEn": "Charger",
+    "nameAr": "دودج تشارجر",
+    "aliases": [
+      "دودج تشارجر",
+      "Charger"
+    ],
+    "brandId": "dodge"
+  },
+  {
+    "id": "dodge-durango-hc",
+    "nameEn": "Durango Hellcat",
+    "nameAr": "دودج دورانجو Hellcat",
+    "aliases": [
+      "دودج دورانجو Hellcat",
+      "Durango Hellcat"
+    ],
+    "brandId": "dodge"
+  },
+  {
+    "id": "dodge-viper",
+    "nameEn": "Viper",
+    "nameAr": "دودج فايبر ACR",
+    "aliases": [
+      "دودج فايبر ACR",
+      "Viper"
+    ],
+    "brandId": "dodge"
+  },
+  {
+    "id": "chevy-corvette-c8",
+    "nameEn": "Corvette C8",
+    "nameAr": "شيفروليه كورفيت C8 Stingray",
+    "aliases": [
+      "شيفروليه كورفيت C8 Stingray",
+      "Corvette C8"
+    ],
+    "brandId": "chevrolet"
+  },
+  {
+    "id": "chevy-corvette-z06",
+    "nameEn": "Corvette Z06",
+    "nameAr": "شيفروليه كورفيت Z06",
+    "aliases": [
+      "شيفروليه كورفيت Z06",
+      "Corvette Z06"
+    ],
+    "brandId": "chevrolet"
+  },
+  {
+    "id": "chevy-corvette-zr1",
+    "nameEn": "Corvette ZR1",
+    "nameAr": "شيفروليه كورفيت ZR1",
+    "aliases": [
+      "شيفروليه كورفيت ZR1",
+      "Corvette ZR1"
+    ],
+    "brandId": "chevrolet"
+  },
+  {
+    "id": "chevy-camaro-zl1",
+    "nameEn": "Camaro ZL1",
+    "nameAr": "شيفروليه كامارو ZL1",
+    "aliases": [
+      "شيفروليه كامارو ZL1",
+      "Camaro ZL1"
+    ],
+    "brandId": "chevrolet"
+  },
+  {
+    "id": "chevy-tahoe",
+    "nameEn": "Tahoe",
+    "nameAr": "شيفروليه تاهو High Country",
+    "aliases": [
+      "شيفروليه تاهو High Country",
+      "Tahoe"
+    ],
+    "brandId": "chevrolet"
+  },
+  {
+    "id": "chevy-silverado",
+    "nameEn": "Silverado",
+    "nameAr": "شيفروليه سلفرادو ZR2",
+    "aliases": [
+      "شيفروليه سلفرادو ZR2",
+      "Silverado"
+    ],
+    "brandId": "chevrolet"
+  },
+  {
+    "id": "bugatti-tourbillon",
+    "nameEn": "Tourbillon",
+    "nameAr": "بوجاتي توربيون",
+    "aliases": [
+      "بوجاتي توربيون",
+      "Tourbillon"
+    ],
+    "brandId": "bugatti"
+  },
+  {
+    "id": "rr-phantom",
+    "nameEn": "Phantom",
+    "nameAr": "رولز رويس فانتوم VIII",
+    "aliases": [
+      "رولز رويس فانتوم VIII",
+      "Phantom"
+    ],
+    "brandId": "rolls-royce"
+  },
+  {
+    "id": "bentley-continental",
+    "nameEn": "Continental GT",
+    "nameAr": "بنتلي كونتيننتال GT Speed",
+    "aliases": [
+      "بنتلي كونتيننتال GT Speed",
+      "Continental GT"
+    ],
+    "brandId": "bentley"
+  },
+  {
+    "id": "mclaren-750s",
+    "nameEn": "750S",
+    "nameAr": "ماكلارين 750S",
+    "aliases": [
+      "ماكلارين 750S",
+      "750S"
+    ],
+    "brandId": "mclaren"
+  },
+  {
+    "id": "byd-u9",
+    "nameEn": "Yangwang U9",
+    "nameAr": "BYD يانغ وانغ U9",
+    "aliases": [
+      "BYD يانغ وانغ U9",
+      "Yangwang U9"
+    ],
+    "brandId": "byd"
+  },
+  {
+    "id": "rimac-nevera",
+    "nameEn": "Nevera",
+    "nameAr": "ريماك نيفيرا",
+    "aliases": [
+      "ريماك نيفيرا",
+      "Nevera"
+    ],
+    "brandId": "rimac"
+  },
+  {
+    "id": "tesla-plaid",
+    "nameEn": "Model S Plaid",
+    "nameAr": "تسلا موديل S بلايد",
+    "aliases": [
+      "تسلا موديل S بلايد",
+      "Model S Plaid"
+    ],
+    "brandId": "tesla"
+  },
+  {
+    "id": "koenigsegg-jesko",
+    "nameEn": "Jesko",
+    "nameAr": "كوينيجسيج جيسكو Absolut",
+    "aliases": [
+      "كوينيجسيج جيسكو Absolut",
+      "Jesko"
+    ],
+    "brandId": "koenigsegg"
+  },
+  {
+    "id": "hyundai-ioniq5n",
+    "nameEn": "IONIQ 5 N",
+    "nameAr": "هيونداي أيونيك 5 N",
+    "aliases": [
+      "هيونداي أيونيك 5 N",
+      "IONIQ 5 N"
+    ],
+    "brandId": "hyundai"
+  },
+  {
+    "id": "lr-defender",
+    "nameEn": "Defender V8",
+    "nameAr": "لاند روفر ديفندر V8",
+    "aliases": [
+      "لاند روفر ديفندر V8",
+      "Defender V8"
+    ],
+    "brandId": "land-rover"
+  }
+]

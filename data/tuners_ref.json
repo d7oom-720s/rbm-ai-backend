@@ -1,0 +1,501 @@
+[
+  {
+    "id": "brabus",
+    "nameEn": "BRABUS",
+    "nameAr": "برابوس",
+    "aliases": [
+      "برابوس",
+      "brabus"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "mansory",
+    "nameEn": "MANSORY",
+    "nameAr": "منصوري",
+    "aliases": [
+      "منصوري",
+      "mansory"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "mercedes-amg",
+    "nameEn": "Mercedes-AMG",
+    "nameAr": "مرسيدس-AMG",
+    "aliases": [
+      "ام جي",
+      "amg",
+      "مرسيدس amg"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "bmw-m",
+    "nameEn": "BMW M",
+    "nameAr": "بي إم دبليو M",
+    "aliases": [
+      "ام باور",
+      "bmw m",
+      "بي ام ام"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "audi-sport",
+    "nameEn": "Audi Sport",
+    "nameAr": "أودي سبورت",
+    "aliases": [
+      "اودي سبورت",
+      "rs",
+      "audi sport"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "abt",
+    "nameEn": "ABT Sportsline",
+    "nameAr": "ABT سبورتسلاين",
+    "aliases": [
+      "اي بي تي",
+      "abt"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "hennessey-perf",
+    "nameEn": "Hennessey Performance",
+    "nameAr": "هينيسي بيرفورمانس",
+    "aliases": [
+      "هينيسي",
+      "هنسي",
+      "hennessey"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "novitec",
+    "nameEn": "NOVITEC",
+    "nameAr": "نوفيتيك",
+    "aliases": [
+      "نوفيتيك",
+      "novitec"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "techart",
+    "nameEn": "TECHART",
+    "nameAr": "تيك آرت",
+    "aliases": [
+      "تيك ارت",
+      "تيشارت",
+      "techart"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "g-power",
+    "nameEn": "G-POWER",
+    "nameAr": "جي باور",
+    "aliases": [
+      "جي باور",
+      "g power",
+      "g-power"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "ac-schnitzer",
+    "nameEn": "AC Schnitzer",
+    "nameAr": "إيه سي شنيتزر",
+    "aliases": [
+      "شنيتزر",
+      "ac schnitzer"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "liberty-walk",
+    "nameEn": "Liberty Walk",
+    "nameAr": "ليبرتي ووك",
+    "aliases": [
+      "ليبرتي ووك",
+      "لبيرتي ووك",
+      "lbwk",
+      "liberty walk"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "rocket-bunny",
+    "nameEn": "Rocket Bunny",
+    "nameAr": "روكيت باني",
+    "aliases": [
+      "روكيت باني",
+      "rocket bunny",
+      "pandem"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "prior-design",
+    "nameEn": "Prior Design",
+    "nameAr": "برايور ديزاين",
+    "aliases": [
+      "برايور",
+      "prior design"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "ruf",
+    "nameEn": "RUF",
+    "nameAr": "روف",
+    "aliases": [
+      "روف",
+      "ruf"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "alpina",
+    "nameEn": "ALPINA",
+    "nameAr": "ألبينا",
+    "aliases": [
+      "البينا",
+      "alpina"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "lorinser",
+    "nameEn": "Lorinser",
+    "nameAr": "لورينسر",
+    "aliases": [
+      "لورينسر",
+      "lorinser"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "carlsson",
+    "nameEn": "Carlsson",
+    "nameAr": "كارلسون",
+    "aliases": [
+      "كارلسون",
+      "carlsson"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "hamann",
+    "nameEn": "HAMANN",
+    "nameAr": "هامان",
+    "aliases": [
+      "هامان",
+      "hamann"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "wald",
+    "nameEn": "WALD International",
+    "nameAr": "والد إنترناشيونال",
+    "aliases": [
+      "والد",
+      "wald"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "kahn",
+    "nameEn": "Kahn Design",
+    "nameAr": "كان ديزاين",
+    "aliases": [
+      "كان ديزاين",
+      "kahn"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا"
+  },
+  {
+    "id": "urban",
+    "nameEn": "Urban Automotive",
+    "nameAr": "أوربان أوتوموتيف",
+    "aliases": [
+      "اوربان",
+      "urban automotive"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا"
+  },
+  {
+    "id": "lumma",
+    "nameEn": "Lumma Design",
+    "nameAr": "لوما ديزاين",
+    "aliases": [
+      "لوما",
+      "lumma"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "topcar",
+    "nameEn": "TopCar Design",
+    "nameAr": "توب كار ديزاين",
+    "aliases": [
+      "توب كار",
+      "topcar"
+    ],
+    "countryCode": "ES",
+    "countryAr": "إسبانيا"
+  },
+  {
+    "id": "weistec",
+    "nameEn": "Weistec Engineering",
+    "nameAr": "ويستيك إنجينيرينغ",
+    "aliases": [
+      "ويستيك",
+      "weistec"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "renntech",
+    "nameEn": "RENNtech",
+    "nameAr": "رينتيك",
+    "aliases": [
+      "رينتيك",
+      "renntech"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "shelby-american",
+    "nameEn": "Shelby American",
+    "nameAr": "شيلبي أمريكان",
+    "aliases": [
+      "شيلبي",
+      "shelby american"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "saleen",
+    "nameEn": "Saleen",
+    "nameAr": "سالين",
+    "aliases": [
+      "سالين",
+      "saleen"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "roush",
+    "nameEn": "ROUSH",
+    "nameAr": "راوش",
+    "aliases": [
+      "راوش",
+      "روش",
+      "roush"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "nismo",
+    "nameEn": "NISMO",
+    "nameAr": "نيسمو",
+    "aliases": [
+      "نيسمو",
+      "nismo"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "tgr",
+    "nameEn": "Toyota Gazoo Racing",
+    "nameAr": "تويوتا جازو ريسينغ",
+    "aliases": [
+      "جازو",
+      "gr",
+      "gazoo racing",
+      "tgr"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "trd",
+    "nameEn": "TRD",
+    "nameAr": "تي آر دي",
+    "aliases": [
+      "تي ار دي",
+      "trd"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "mugen",
+    "nameEn": "Mugen",
+    "nameAr": "موغن",
+    "aliases": [
+      "موغن",
+      "mugen"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "spoon",
+    "nameEn": "Spoon Sports",
+    "nameAr": "سبون سبورتس",
+    "aliases": [
+      "سبون",
+      "spoon sports"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "sti",
+    "nameEn": "STI",
+    "nameAr": "إس تي آي",
+    "aliases": [
+      "اس تي اي",
+      "sti"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "hks",
+    "nameEn": "HKS",
+    "nameAr": "إتش كيه إس",
+    "aliases": [
+      "اتش كي اس",
+      "hks"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "greddy",
+    "nameEn": "GReddy",
+    "nameAr": "غريدي",
+    "aliases": [
+      "غريدي",
+      "greddy"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "re-amemiya",
+    "nameEn": "RE Amemiya",
+    "nameAr": "آر إي أميميا",
+    "aliases": [
+      "اميميا",
+      "re amemiya"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "singer",
+    "nameEn": "Singer Vehicle Design",
+    "nameAr": "سينغر",
+    "aliases": [
+      "سينغر",
+      "سينجر",
+      "singer"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "rwb",
+    "nameEn": "RWB",
+    "nameAr": "راوه فيلت بيجريف",
+    "aliases": [
+      "rwb",
+      "راوه",
+      "ناكاي"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "vorsteiner",
+    "nameEn": "Vorsteiner",
+    "nameAr": "فورشتاينر",
+    "aliases": [
+      "فورشتاينر",
+      "vorsteiner"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "1016-industries",
+    "nameEn": "1016 Industries",
+    "nameAr": "1016 إندستريز",
+    "aliases": [
+      "1016",
+      "1016 industries"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "dmc",
+    "nameEn": "DMC",
+    "nameAr": "دي إم سي",
+    "aliases": [
+      "dmc",
+      "دي ام سي"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "akrapovic",
+    "nameEn": "Akrapovič",
+    "nameAr": "أكرابوفيتش",
+    "aliases": [
+      "اكرابوفيتش",
+      "أكرابوفيتش",
+      "akrapovic"
+    ],
+    "countryCode": "SI",
+    "countryAr": "سلوفينيا"
+  }
+]

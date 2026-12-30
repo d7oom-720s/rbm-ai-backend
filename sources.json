@@ -1,0 +1,107 @@
+{
+  "settings": {
+    "arabic_first_window_hours": 48,
+    "max_new_articles_per_run": 18,
+    "max_items_per_feed": 8,
+    "gemini_model_primary": "gemini-2.5-flash",
+    "gemini_model_fallback": "gemini-2.0-flash",
+    "gemini_delay_seconds": 4.2,
+    "archive_soft_limit": 5000
+  },
+  "sources": [
+    {
+      "id": "arabgt",
+      "name": "ArabGT",
+      "nameAr": "عرب جي تي",
+      "language": "ar",
+      "priority": 1,
+      "type": "media",
+      "rssUrl": "https://arabgt.com/feed/",
+      "defaultRegionIds": ["world", "gulf", "saudi", "uae"],
+      "enabled": true
+    },
+    {
+      "id": "almuraba",
+      "name": "Almuraba",
+      "nameAr": "المربع نت",
+      "language": "ar",
+      "priority": 1,
+      "type": "media",
+      "rssUrl": "https://www.almuraba.net/feed/",
+      "defaultRegionIds": ["world", "gulf", "saudi"],
+      "enabled": true
+    },
+    {
+      "id": "saudishift",
+      "name": "SaudiShift",
+      "nameAr": "سعودي شفت",
+      "language": "ar",
+      "priority": 1,
+      "type": "media",
+      "rssUrl": "https://saudishift.com/feed/",
+      "defaultRegionIds": ["world", "gulf", "saudi"],
+      "enabled": true
+    },
+    {
+      "id": "motor1",
+      "name": "Motor1",
+      "nameAr": "Motor1",
+      "language": "en",
+      "priority": 2,
+      "type": "media",
+      "rssUrl": "https://www.motor1.com/rss/news/all/",
+      "defaultRegionIds": ["world", "usa", "europe"],
+      "enabled": true
+    },
+    {
+      "id": "carscoops",
+      "name": "Carscoops",
+      "nameAr": "Carscoops",
+      "language": "en",
+      "priority": 2,
+      "type": "leak_and_media",
+      "rssUrl": "https://www.carscoops.com/feed/",
+      "defaultRegionIds": ["world", "europe", "usa"],
+      "enabled": true
+    },
+    {
+      "id": "autocar",
+      "name": "Autocar",
+      "nameAr": "Autocar",
+      "language": "en",
+      "priority": 2,
+      "type": "media",
+      "rssUrl": "https://www.autocar.co.uk/rss",
+      "defaultRegionIds": ["world", "europe", "uk"],
+      "enabled": true
+    },
+    {
+      "id": "caranddriver",
+      "name": "Car and Driver",
+      "nameAr": "Car and Driver",
+      "language": "en",
+      "priority": 2,
+      "type": "reviews_and_media",
+      "rssUrl": "https://www.caranddriver.com/rss/all.xml/",
+      "defaultRegionIds": ["world", "usa"],
+      "enabled": true
+    },
+    {
+      "id": "carbuzz",
+      "name": "CarBuzz",
+      "nameAr": "CarBuzz",
+      "language": "en",
+      "priority": 2,
+      "type": "leak_and_media",
+      "rssUrl": "https://carbuzz.com/feed/",
+      "defaultRegionIds": ["world", "usa", "europe"],
+      "enabled": true
+    }
+  ],
+  "future_youtube_channels": [
+    {
+      "note": "يمكنك لاحقًا إضافة أي قناة يوتيوب عبر channel_id باستخدام الرابط التالي: https://www.youtube.com/feeds/videos.xml?channel_id=CHANNEL_ID",
+      "enabled": false
+    }
+  ]
+}

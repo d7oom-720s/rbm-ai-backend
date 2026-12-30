@@ -1,0 +1,932 @@
+[
+  {
+    "id": "mercedes-benz",
+    "nameEn": "Mercedes-Benz",
+    "nameAr": "مرسيدس-بنز",
+    "aliases": [
+      "مرسيدس",
+      "بنز",
+      "mercedes",
+      "amg"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "bmw",
+    "nameEn": "BMW",
+    "nameAr": "بي إم دبليو",
+    "aliases": [
+      "بي ام",
+      "بي إم",
+      "بي ام دبليو",
+      "bmw",
+      "m power"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "audi",
+    "nameEn": "Audi",
+    "nameAr": "أودي",
+    "aliases": [
+      "اودي",
+      "أودي",
+      "audi",
+      "rs",
+      "quattro"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "porsche",
+    "nameEn": "Porsche",
+    "nameAr": "بورشه",
+    "aliases": [
+      "بورش",
+      "بورشه",
+      "porsche",
+      "911",
+      "gt3"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "volkswagen",
+    "nameEn": "Volkswagen",
+    "nameAr": "فولكس واجن",
+    "aliases": [
+      "فولكس",
+      "vw",
+      "golf"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "opel",
+    "nameEn": "Opel",
+    "nameAr": "أوبل",
+    "aliases": [
+      "اوبل",
+      "أوبل",
+      "opel"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "maybach",
+    "nameEn": "Maybach",
+    "nameAr": "مايباخ",
+    "aliases": [
+      "مايباخ",
+      "maybach"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا"
+  },
+  {
+    "id": "ferrari",
+    "nameEn": "Ferrari",
+    "nameAr": "فيراري",
+    "aliases": [
+      "فيراري",
+      "فراري",
+      "ferrari",
+      "sf90"
+    ],
+    "countryCode": "IT",
+    "countryAr": "إيطاليا"
+  },
+  {
+    "id": "lamborghini",
+    "nameEn": "Lamborghini",
+    "nameAr": "لامبورغيني",
+    "aliases": [
+      "لامبورغيني",
+      "لمبرجيني",
+      "لامبو",
+      "lamborghini",
+      "revuelto"
+    ],
+    "countryCode": "IT",
+    "countryAr": "إيطاليا"
+  },
+  {
+    "id": "maserati",
+    "nameEn": "Maserati",
+    "nameAr": "مازيراتي",
+    "aliases": [
+      "مازيراتي",
+      "maserati"
+    ],
+    "countryCode": "IT",
+    "countryAr": "إيطاليا"
+  },
+  {
+    "id": "alfa-romeo",
+    "nameEn": "Alfa Romeo",
+    "nameAr": "ألفا روميو",
+    "aliases": [
+      "الفا روميو",
+      "ألفا روميو",
+      "alfa"
+    ],
+    "countryCode": "IT",
+    "countryAr": "إيطاليا"
+  },
+  {
+    "id": "pagani",
+    "nameEn": "Pagani",
+    "nameAr": "باغاني",
+    "aliases": [
+      "باغاني",
+      "باجاني",
+      "pagani",
+      "utopia"
+    ],
+    "countryCode": "IT",
+    "countryAr": "إيطاليا"
+  },
+  {
+    "id": "fiat",
+    "nameEn": "Fiat",
+    "nameAr": "فيات",
+    "aliases": [
+      "فيات",
+      "fiat"
+    ],
+    "countryCode": "IT",
+    "countryAr": "إيطاليا"
+  },
+  {
+    "id": "abarth",
+    "nameEn": "Abarth",
+    "nameAr": "أبارث",
+    "aliases": [
+      "ابارث",
+      "أبارث",
+      "abarth"
+    ],
+    "countryCode": "IT",
+    "countryAr": "إيطاليا"
+  },
+  {
+    "id": "rolls-royce",
+    "nameEn": "Rolls-Royce",
+    "nameAr": "رولز رويس",
+    "aliases": [
+      "رولز",
+      "رولز رويس",
+      "روز",
+      "rolls royce"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا"
+  },
+  {
+    "id": "bentley",
+    "nameEn": "Bentley",
+    "nameAr": "بنتلي",
+    "aliases": [
+      "بنتلي",
+      "bentley",
+      "continental"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا"
+  },
+  {
+    "id": "aston-martin",
+    "nameEn": "Aston Martin",
+    "nameAr": "أستون مارتن",
+    "aliases": [
+      "استون مارتن",
+      "أستون مارتن",
+      "aston martin"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا"
+  },
+  {
+    "id": "mclaren",
+    "nameEn": "McLaren",
+    "nameAr": "ماكلارين",
+    "aliases": [
+      "ماكلارين",
+      "مكلارين",
+      "mclaren"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا"
+  },
+  {
+    "id": "land-rover",
+    "nameEn": "Land Rover",
+    "nameAr": "لاند روفر",
+    "aliases": [
+      "لاند روفر",
+      "land rover"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا"
+  },
+  {
+    "id": "range-rover",
+    "nameEn": "Range Rover",
+    "nameAr": "رينج روفر",
+    "aliases": [
+      "رينج روفر",
+      "رنج روفر",
+      "range rover"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا"
+  },
+  {
+    "id": "jaguar",
+    "nameEn": "Jaguar",
+    "nameAr": "جاكوار",
+    "aliases": [
+      "جاكوار",
+      "jaguar"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا"
+  },
+  {
+    "id": "lotus",
+    "nameEn": "Lotus",
+    "nameAr": "لوتس",
+    "aliases": [
+      "لوتس",
+      "lotus"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا"
+  },
+  {
+    "id": "mini",
+    "nameEn": "Mini",
+    "nameAr": "ميني",
+    "aliases": [
+      "ميني",
+      "mini"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا"
+  },
+  {
+    "id": "ford",
+    "nameEn": "Ford",
+    "nameAr": "فورد",
+    "aliases": [
+      "فورد",
+      "ford",
+      "mustang",
+      "موستانج",
+      "رابتر"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "chevrolet",
+    "nameEn": "Chevrolet",
+    "nameAr": "شيفروليه",
+    "aliases": [
+      "شيفروليه",
+      "شفروليه",
+      "شفر",
+      "chevrolet",
+      "corvette",
+      "كورفيت"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "dodge",
+    "nameEn": "Dodge",
+    "nameAr": "دودج",
+    "aliases": [
+      "دودج",
+      "dodge",
+      "hellcat",
+      "تشالنجر"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "jeep",
+    "nameEn": "Jeep",
+    "nameAr": "جيب",
+    "aliases": [
+      "جيب",
+      "jeep"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "cadillac",
+    "nameEn": "Cadillac",
+    "nameAr": "كاديلاك",
+    "aliases": [
+      "كاديلاك",
+      "cadillac"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "gmc",
+    "nameEn": "GMC",
+    "nameAr": "جي إم سي",
+    "aliases": [
+      "جي ام سي",
+      "جمس",
+      "gmc"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "tesla",
+    "nameEn": "Tesla",
+    "nameAr": "تسلا",
+    "aliases": [
+      "تسلا",
+      "تيسلا",
+      "tesla"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "lincoln",
+    "nameEn": "Lincoln",
+    "nameAr": "لينكولن",
+    "aliases": [
+      "لينكولن",
+      "lincoln"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "ram",
+    "nameEn": "RAM",
+    "nameAr": "رام",
+    "aliases": [
+      "رام",
+      "ram",
+      "trx"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "chrysler",
+    "nameEn": "Chrysler",
+    "nameAr": "كرايسلر",
+    "aliases": [
+      "كرايسلر",
+      "chrysler"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "rivian",
+    "nameEn": "Rivian",
+    "nameAr": "ريفيان",
+    "aliases": [
+      "ريفيان",
+      "rivian"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "lucid",
+    "nameEn": "Lucid",
+    "nameAr": "لوسيد",
+    "aliases": [
+      "لوسيد",
+      "lucid"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "shelby",
+    "nameEn": "Shelby",
+    "nameAr": "شيلبي",
+    "aliases": [
+      "شيلبي",
+      "شلبي",
+      "shelby"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "hennessey",
+    "nameEn": "Hennessey",
+    "nameAr": "هينيسي",
+    "aliases": [
+      "هينيسي",
+      "هنسي",
+      "hennessey"
+    ],
+    "countryCode": "US",
+    "countryAr": "أمريكا"
+  },
+  {
+    "id": "toyota",
+    "nameEn": "Toyota",
+    "nameAr": "تويوتا",
+    "aliases": [
+      "تويوتا",
+      "toyota",
+      "supra",
+      "لاندكروزر",
+      "سوبرا"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "lexus",
+    "nameEn": "Lexus",
+    "nameAr": "لكزس",
+    "aliases": [
+      "لكزس",
+      "lexus",
+      "lx600"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "nissan",
+    "nameEn": "Nissan",
+    "nameAr": "نيسان",
+    "aliases": [
+      "نيسان",
+      "nissan",
+      "gtr",
+      "باترول",
+      "patrol"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "infiniti",
+    "nameEn": "Infiniti",
+    "nameAr": "إنفينيتي",
+    "aliases": [
+      "انفينيتي",
+      "إنفينيتي",
+      "infiniti"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "honda",
+    "nameEn": "Honda",
+    "nameAr": "هوندا",
+    "aliases": [
+      "هوندا",
+      "honda",
+      "civic",
+      "nsx"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "acura",
+    "nameEn": "Acura",
+    "nameAr": "أكيورا",
+    "aliases": [
+      "اكيورا",
+      "أكيورا",
+      "acura"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "mazda",
+    "nameEn": "Mazda",
+    "nameAr": "مازدا",
+    "aliases": [
+      "مازدا",
+      "mazda"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "mitsubishi",
+    "nameEn": "Mitsubishi",
+    "nameAr": "ميتسوبيشي",
+    "aliases": [
+      "ميتسوبيشي",
+      "ميتسو",
+      "mitsubishi",
+      "evo"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "subaru",
+    "nameEn": "Subaru",
+    "nameAr": "سوبارو",
+    "aliases": [
+      "سوبارو",
+      "subaru",
+      "sti",
+      "wrx"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "suzuki",
+    "nameEn": "Suzuki",
+    "nameAr": "سوزوكي",
+    "aliases": [
+      "سوزوكي",
+      "suzuki"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "isuzu",
+    "nameEn": "Isuzu",
+    "nameAr": "إيسوزو",
+    "aliases": [
+      "ايسوزو",
+      "إيسوزو",
+      "isuzu"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان"
+  },
+  {
+    "id": "hyundai",
+    "nameEn": "Hyundai",
+    "nameAr": "هيونداي",
+    "aliases": [
+      "هيونداي",
+      "هونداي",
+      "hyundai",
+      "n"
+    ],
+    "countryCode": "KR",
+    "countryAr": "كوريا الجنوبية"
+  },
+  {
+    "id": "kia",
+    "nameEn": "Kia",
+    "nameAr": "كيا",
+    "aliases": [
+      "كيا",
+      "kia",
+      "ev6"
+    ],
+    "countryCode": "KR",
+    "countryAr": "كوريا الجنوبية"
+  },
+  {
+    "id": "genesis",
+    "nameEn": "Genesis",
+    "nameAr": "جينيسيس",
+    "aliases": [
+      "جينيسيس",
+      "جنسس",
+      "genesis"
+    ],
+    "countryCode": "KR",
+    "countryAr": "كوريا الجنوبية"
+  },
+  {
+    "id": "byd",
+    "nameEn": "BYD",
+    "nameAr": "بي واي دي",
+    "aliases": [
+      "بي واي دي",
+      "byd",
+      "yangwang"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين"
+  },
+  {
+    "id": "geely",
+    "nameEn": "Geely",
+    "nameAr": "جيلي",
+    "aliases": [
+      "جيلي",
+      "geely"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين"
+  },
+  {
+    "id": "chery",
+    "nameEn": "Chery",
+    "nameAr": "شيري",
+    "aliases": [
+      "شيري",
+      "chery"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين"
+  },
+  {
+    "id": "changan",
+    "nameEn": "Changan",
+    "nameAr": "شانجان",
+    "aliases": [
+      "شانجان",
+      "changan"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين"
+  },
+  {
+    "id": "haval",
+    "nameEn": "Haval",
+    "nameAr": "هافال",
+    "aliases": [
+      "هافال",
+      "haval"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين"
+  },
+  {
+    "id": "tank",
+    "nameEn": "Tank",
+    "nameAr": "تانك",
+    "aliases": [
+      "تانك",
+      "tank"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين"
+  },
+  {
+    "id": "zeekr",
+    "nameEn": "Zeekr",
+    "nameAr": "زيكر",
+    "aliases": [
+      "زيكر",
+      "zeekr"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين"
+  },
+  {
+    "id": "nio",
+    "nameEn": "NIO",
+    "nameAr": "نيو",
+    "aliases": [
+      "نيو",
+      "nio"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين"
+  },
+  {
+    "id": "xpeng",
+    "nameEn": "XPeng",
+    "nameAr": "إكسبنغ",
+    "aliases": [
+      "اكسبنغ",
+      "إكسبنغ",
+      "xpeng"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين"
+  },
+  {
+    "id": "hongqi",
+    "nameEn": "Hongqi",
+    "nameAr": "هونشي",
+    "aliases": [
+      "هونشي",
+      "hongqi"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين"
+  },
+  {
+    "id": "gac",
+    "nameEn": "GAC",
+    "nameAr": "جي إيه سي",
+    "aliases": [
+      "جي ايه سي",
+      "gac"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين"
+  },
+  {
+    "id": "jetour",
+    "nameEn": "Jetour",
+    "nameAr": "جيتور",
+    "aliases": [
+      "جيتور",
+      "jetour"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين"
+  },
+  {
+    "id": "great-wall",
+    "nameEn": "Great Wall",
+    "nameAr": "جريت وول",
+    "aliases": [
+      "جريت وول",
+      "great wall"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين"
+  },
+  {
+    "id": "bugatti",
+    "nameEn": "Bugatti",
+    "nameAr": "بوجاتي",
+    "aliases": [
+      "بوجاتي",
+      "بوغاتي",
+      "bugatti",
+      "tourbillon",
+      "توربيون"
+    ],
+    "countryCode": "FR",
+    "countryAr": "فرنسا"
+  },
+  {
+    "id": "renault",
+    "nameEn": "Renault",
+    "nameAr": "رينو",
+    "aliases": [
+      "رينو",
+      "renault"
+    ],
+    "countryCode": "FR",
+    "countryAr": "فرنسا"
+  },
+  {
+    "id": "peugeot",
+    "nameEn": "Peugeot",
+    "nameAr": "بيجو",
+    "aliases": [
+      "بيجو",
+      "peugeot"
+    ],
+    "countryCode": "FR",
+    "countryAr": "فرنسا"
+  },
+  {
+    "id": "citroen",
+    "nameEn": "Citroën",
+    "nameAr": "سيتروين",
+    "aliases": [
+      "سيتروين",
+      "ستروين",
+      "citroen"
+    ],
+    "countryCode": "FR",
+    "countryAr": "فرنسا"
+  },
+  {
+    "id": "alpine",
+    "nameEn": "Alpine",
+    "nameAr": "ألبين",
+    "aliases": [
+      "البين",
+      "ألبين",
+      "alpine"
+    ],
+    "countryCode": "FR",
+    "countryAr": "فرنسا"
+  },
+  {
+    "id": "koenigsegg",
+    "nameEn": "Koenigsegg",
+    "nameAr": "كوينيجسيج",
+    "aliases": [
+      "كوينيجسيج",
+      "كونيجسيج",
+      "koenigsegg",
+      "jesko"
+    ],
+    "countryCode": "SE",
+    "countryAr": "السويد"
+  },
+  {
+    "id": "volvo",
+    "nameEn": "Volvo",
+    "nameAr": "فولفو",
+    "aliases": [
+      "فولفو",
+      "volvo"
+    ],
+    "countryCode": "SE",
+    "countryAr": "السويد"
+  },
+  {
+    "id": "polestar",
+    "nameEn": "Polestar",
+    "nameAr": "بولستار",
+    "aliases": [
+      "بولستار",
+      "polestar"
+    ],
+    "countryCode": "SE",
+    "countryAr": "السويد"
+  },
+  {
+    "id": "rimac",
+    "nameEn": "Rimac",
+    "nameAr": "ريماك",
+    "aliases": [
+      "ريماك",
+      "rimac",
+      "nevera"
+    ],
+    "countryCode": "HR",
+    "countryAr": "كرواتيا"
+  },
+  {
+    "id": "seat",
+    "nameEn": "SEAT",
+    "nameAr": "سيات",
+    "aliases": [
+      "سيات",
+      "seat"
+    ],
+    "countryCode": "ES",
+    "countryAr": "إسبانيا"
+  },
+  {
+    "id": "cupra",
+    "nameEn": "Cupra",
+    "nameAr": "كوبرا",
+    "aliases": [
+      "كوبرا",
+      "cupra"
+    ],
+    "countryCode": "ES",
+    "countryAr": "إسبانيا"
+  },
+  {
+    "id": "skoda",
+    "nameEn": "Škoda",
+    "nameAr": "سكودا",
+    "aliases": [
+      "سكودا",
+      "skoda"
+    ],
+    "countryCode": "CZ",
+    "countryAr": "التشيك"
+  },
+  {
+    "id": "lancia",
+    "nameEn": "Lancia",
+    "nameAr": "لانسيا",
+    "aliases": [
+      "لانسيا",
+      "lancia"
+    ],
+    "countryCode": "IT",
+    "countryAr": "إيطاليا"
+  },
+  {
+    "id": "zenvo",
+    "nameEn": "Zenvo",
+    "nameAr": "زينفو",
+    "aliases": [
+      "زينفو",
+      "zenvo"
+    ],
+    "countryCode": "DK",
+    "countryAr": "الدنمارك"
+  }
+]
