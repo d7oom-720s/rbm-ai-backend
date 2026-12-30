@@ -1,12 +1,17 @@
 {
   "settings": {
     "arabic_first_window_hours": 48,
-    "max_new_articles_per_run": 18,
+    "max_new_articles_per_run": 24,
     "max_items_per_feed": 8,
-    "gemini_model_primary": "gemini-2.5-flash",
-    "gemini_model_fallback": "gemini-2.0-flash",
-    "gemini_delay_seconds": 4.2,
-    "archive_soft_limit": 5000
+    "gemini_batch_size": 6,
+    "gemini_models": [
+      "gemini-2.5-flash",
+      "gemini-flash-latest",
+      "gemini-2.0-flash"
+    ],
+    "gemini_delay_seconds": 12.5,
+    "archive_soft_limit": 5000,
+    "latest_feed_limit": 80
   },
   "sources": [
     {
@@ -100,7 +105,7 @@
   ],
   "future_youtube_channels": [
     {
-      "note": "يمكنك لاحقًا إضافة أي قناة يوتيوب عبر channel_id باستخدام الرابط التالي: https://www.youtube.com/feeds/videos.xml?channel_id=CHANNEL_ID",
+      "note": "يمكنك لاحقًا إضافة أي قناة يوتيوب عبر channel_id باستخدام الرابط: https://www.youtube.com/feeds/videos.xml?channel_id=CHANNEL_ID",
       "enabled": false
     }
   ]

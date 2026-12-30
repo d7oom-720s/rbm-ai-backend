@@ -1,0 +1,63 @@
+{
+  "version": "2.0",
+  "description": "App-native editorial priority weights and exclusion rules for RPM AI (inspired by user preferences, optimized for structured mobile feeds instead of single-chat newsletters).",
+  "tier_weights": {
+    "tier1_brands": [
+      "mercedes-benz", "maybach", "bmw", "porsche", "audi", "volkswagen", "opel",
+      "rolls-royce", "bentley", "ferrari", "lamborghini", "bugatti", "koenigsegg",
+      "pagani", "aston-martin", "mclaren", "range-rover", "land-rover", "rimac",
+      "maserati", "lotus", "zenvo"
+    ],
+    "tier1_boost": 28,
+    "tier1_tuners_boost": 26,
+    "tier1_ksa_gulf_keywords": [
+      "السعودية", "الرياض", "جدة", "الخليج", "الإمارات", "دبي", "أبوظبي", "قطر", "الكويت",
+      "ceer", "سير", "eviq", "hmmme", "amp-2", "الجفالي", "الناغي", "عبداللطيف جميل",
+      "الوعلان", "المجدوعي", "الجبر", "التوكيلات", "بترومين", "ريال", "sar", "saudi", "riyadh", "dubai"
+    ],
+    "tier1_ksa_gulf_boost": 28,
+    "tier1_luxury_auction_keywords": [
+      "auction", "sotheby", "gooding", "bonhams", "broad arrow", "pebble beach", "mecum",
+      "bespoke", "one-off", "coachbuild", "mulliner", "manufaktur", "sonderwunsch",
+      "tailor made", "ad personam", "sur mesure", "mso", "fuoriserie", "sv bespoke",
+      "restomod", "hypercar", "مزاد", "نادرة", "وحيدة", "هايبركار", "تعديل", "برابوس", "منصوري"
+    ],
+    "tier1_luxury_auction_boost": 24,
+    "tier2_brands": [
+      "ford", "lincoln", "cadillac", "chevrolet", "gmc", "dodge", "jeep", "ram",
+      "chrysler", "tesla", "lucid", "rivian", "shelby", "hennessey",
+      "byd", "zeekr", "nio", "xpeng", "hongqi", "tank", "chery", "jetour",
+      "geely", "changan", "haval", "gac", "great-wall"
+    ],
+    "tier2_keywords": [
+      "yangwang", "denza", "xiaomi", "su7", "maextro", "hima", "aito", "avatr",
+      "miit", "catl", "m-hero", "hyptec", "scout", "czinger", "ssc", "corvette", "zr1", "blackwing"
+    ],
+    "tier2_boost": 15,
+    "tier3_brands": [
+      "toyota", "lexus", "nissan", "infiniti", "honda", "acura", "mazda",
+      "subaru", "suzuki", "mitsubishi", "hyundai", "kia", "genesis"
+    ],
+    "tier3_highlight_keywords": [
+      "gt-r", "gtr", "gr ", "nismo", "patrol", "باترول", "land cruiser", "لاندكروزر",
+      "century", "supra", "سوبرا", "type r", "nsx", "magma", "ioniq 5 n", "stinger",
+      "lfa", "lc500", "lx600", "lx700h", "liberty walk", "wald", "mugen", "rwb"
+    ],
+    "tier3_boost": 8
+  },
+  "exclude_keywords": [
+    "tariff", "tariffs", "رسوم جمركية", "تعريفة جمركية", "جمرك",
+    "recall", "recalls", "استدعاء", "حملة استدعاء",
+    "crash test", "nhtsa", "euro ncap", "اختبار تصادم",
+    "semi truck", "bus", "commercial fleet", "حافلة", "شاحنة ثقيلة",
+    "car insurance", "auto loan", "تأمين سيارات", "تمويل سيارات", "أقساط"
+  ],
+  "leak_keywords": [
+    "spy shot", "spy shots", "spied", "camouflage", "camouflaged", "patent", "leaked",
+    "leak", "miit", "rumor", "prototype", "nurburgring", "nürburgring",
+    "تجسس", "تجسسية", "تسريب", "مسرب", "مموه", "مموّه", "براءة اختراع", "شائعة", "اختبار"
+  ],
+  "auction_keywords": [
+    "auction", "sotheby", "gooding", "bonhams", "broad arrow", "mecum", "pebble beach", "مزاد"
+  ]
+}

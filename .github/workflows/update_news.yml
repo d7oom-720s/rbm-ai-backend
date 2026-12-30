@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: rpm-ai-archive-update
+  cancel-in-progress: false
+
 jobs:
   fetch-news:
     runs-on: ubuntu-latest
@@ -27,7 +31,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Fetch, deduplicate, extract images & process with Gemini AI
+      - name: Fetch, rank, extract real images & process with Gemini AI
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
@@ -39,7 +43,7 @@ jobs:
             git config user.name "RPM AI Bot"
             git config user.email "bot@rpmai.local"
             git add archive/
-            git commit -m "chore(archive): update automotive news [skip ci]"
+            git commit -m "chore(archive): update live automotive news [skip ci]"
             git push
           else
             echo "No new archive changes to commit."
