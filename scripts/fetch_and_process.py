@@ -734,6 +734,7 @@ def enrich_existing_archive(
         return
 
     ready: list[dict[str, Any]] = []
+    full_text_map: dict[str, str] = {}
     for idx, art in enumerate(targets, 1):
         url = str(art.get("sourceUrl") or "").strip()
         imgs, text = ([], "")
@@ -747,7 +748,7 @@ def enrich_existing_archive(
             art["galleryUrls"] = merged_imgs
 
         if len(text) >= 180:
-            art["_fullText"] = text
+            full_text_map[art["id"]] = text
             ready.append(art)
             print(f"  [{idx}/{len(targets)}] SCRAPED {len(text):4d} chars | {str(art.get('titleAr', ''))[:45]}", flush=True)
         else:
@@ -756,7 +757,11 @@ def enrich_existing_archive(
     enriched = 0
     for i in range(0, len(ready), batch_size):
         chunk = ready[i : i + batch_size]
-        ai_map = call_gemini_enrich_batch(api_key, models, chunk)
+        payload_chunk = [
+            {**art, "_fullText": full_text_map[art["id"]]}
+            for art in chunk
+        ]
+        ai_map = call_gemini_enrich_batch(api_key, models, payload_chunk)
         for art in chunk:
             ai = ai_map.get(art["id"])
             if not ai:
@@ -783,16 +788,12 @@ def enrich_existing_archive(
             art["isAiProcessed"] = True
             print(f"   ✓ enriched {len(art.get('bodyParagraphsAr') or [])} paras | {art.get('titleAr', '')[:50]}", flush=True)
 
-        # Persist cleanly after every batch (stripping private _fullText key)
-        for a in archive:
-            a.pop("_fullText", None)
+        # Persist cleanly after every batch
         save_json(ARTICLES_PATH, archive)
         save_json(LATEST_PATH, archive[:latest_limit])
         if i + batch_size < len(ready):
             time.sleep(delay_sec)
 
-    for a in archive:
-        a.pop("_fullText", None)
     save_json(ARTICLES_PATH, archive)
     save_json(LATEST_PATH, archive[:latest_limit])
     meta = write_archive_meta(archive, gemini_enabled=bool(api_key))
