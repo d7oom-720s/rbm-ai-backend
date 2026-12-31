@@ -1,5 +1,176 @@
 [
   {
+    "id": "94a59fb7f73bf0a0",
+    "titleAr": "أودي S7: تحليل الأداء، الأسعار المستعملة واعتمادية محرك V8 وV6",
+    "titleOriginal": "Audi S7 0-60 Time, Used Pricing, And Reliability: A Performance Bargain",
+    "summaryAr": "نظرة تفصيلية على أداء واعتمادية سيارة أودي S7 Sportback الرياضية، ومقارنة شاملة بين محرك V8 ثنائي التيربو التاريخي ومحرك V6 الهجين الحديث.",
+    "aiSummaryAr": "يستعرض هذا التقرير تطور أودي S7 عبر جيلين، مقارناً بين أداء محرك V8 الساببق وتكنولوجيا محرك V6 الهجين، مع تسليط الضوء على قيمتها الحالية في سوق المستعمل.",
+    "bodyParagraphsAr": [
+      "تعتبر أودي S7 Sportback سيارة سيدان رياضية تجمع بين الفخامة وعملية الأبواب الخمسة. مرّت السيارة بقصة مثيرة تضمنت تحولاً جيلياً من محرك V8 ثنائي التيربو إلى محرك V6 يركز أكثر على التقنية، حيث أظهرت أرقام التسارع من صفر إلى 60 ميلاً في الساعة أن السيارة الجديدة لم تكن بالضرورة أسرع بشكل ملحوظ.",
+      "عند إطلاق الجيل الأول لطراز عام 2013، قدمت S7 أداءً قوياً دون إعلانات صاخبة، مزودة بمحرك V8 سعة 4.0 لترات بتصميم هندسي فريد يُعرف بـ \"hot V\"، حيث وضعت التيربو داخل زاوية حرف V لتقصير مسافة غازات العادم. وقد أنتج هذا المحرك في البداية 420 حصاناً، وارتفع إلى 450 حصاناً بعد تحديث عام 2016 مع عزم دوران ثابت بلغ 406 رطل-قدم، إضافة إلى تقنية إيقاف الأسطوانات لتقليل استهلاك الوقود.",
+      "سجل اختبار طويل الأمد في عام 2013 تسارعاً من صفر إلى 60 ميلاً في الساعة خلال 4.3 ثوانٍ، وتحسن الزمن إلى 3.8 ثوانٍ في نهاية اختبار امتد لـ 40,000 ميل. وفي الجيل الثاني الذي ظهر عام 2020، استبدلت أودي محرك الـ V8 بآخر سعة 2.9 لتر ثنائي التيربو مكون من 6 أسطوانات، ومدعم بناقل حركة كهربائي وكهرباء هجينة خفيفة بجهد 48 فولت.",
+      "على صعيد الأرقام، أنتج محرك V6 الجديد طاقة تقل بستة أحصنة عن محرك V8 السابق، لكنه وفر عزم دوران إضافياً قدره 37 رطل-قدم. ورغم افتقاد عشاق السيارات للصوت المميز لمحرك الثماني أسطوانات، إلا أن ناقل الحركة المزدوج ذي السرعات السبع في الجيل الأول استُبدل بناقل حركة أوتوماتيكي تقليدي من 8 سرعات في الجيل الثاني لتوفير سلاسة أكبر في القيادة اليومية."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "التحول من محرك V8 ثنائي التيربو إلى محرك V6 سعة 2.9 لتر هجين خفيف في الجيل الثاني.",
+      "تعديلات القوة لتصل إلى 450 حصاناً في طرازات التحديث قبل الانتقال للجيل الجديد.",
+      "استبدال ناقل الحركة ثنائي القابض بناقل أوتوماتيكي تقليدي بـ 8 سرعات لتعزيز سلاسة القيادة."
+    ],
+    "keyMetrics": [
+      "420 hp",
+      "450 hp",
+      "3.8s"
+    ],
+    "specsTable": [
+      {
+        "label": "Specifications",
+        "value": "2013 Audi S7"
+      },
+      {
+        "label": "Engine",
+        "value": "4.0-liter Twin-turbo V8"
+      },
+      {
+        "label": "Transmission",
+        "value": "Seven-speed DCT"
+      },
+      {
+        "label": "Drivetrain",
+        "value": "quattro All-wheel Drive"
+      },
+      {
+        "label": "Power (hp)",
+        "value": "420"
+      },
+      {
+        "label": "Torque (lb-ft)",
+        "value": "406"
+      },
+      {
+        "label": "0-60 mph (secs)",
+        "value": "3.8"
+      },
+      {
+        "label": "Quarter-mile (secs)",
+        "value": "12.3"
+      }
+    ],
+    "categoryId": "reviews",
+    "reportType": "review",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "audi"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-02a937c7414e1daa17ed16f63226d4ebc7-1.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-54e1c55790df429699beaa14e068cf9a92-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2013-audi-s7-audi-s7-3-9b53182ab79343c0524df1883f807ca5jpg.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2013-audi-s7-audi-s7-131-24de920dfedc83a7b71b789066b17504jpg.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/lxwul.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/37o5lpwv-3osthqy1ys-edit.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-e83bdfb6385acb9d8f5da9377493b87c10-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-02a937c7414e1daa17ed16f63226d4ebc7-1.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-54e1c55790df429699beaa14e068cf9a92-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2013-audi-s7-audi-s7-3-9b53182ab79343c0524df1883f807ca5jpg.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2013-audi-s7-audi-s7-131-24de920dfedc83a7b71b789066b17504jpg.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/lxwul.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/37o5lpwv-3osthqy1ys-edit.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-e83bdfb6385acb9d8f5da9377493b87c10-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/audi-s7-0-60-other-cool-facts/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T03:30:18+00:00",
+    "fetchedAt": "2026-12-31T03:45:38.641379+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "3615e1d4647066d9",
+    "titleAr": "معضلة السيارات المعرّفة بالبرمجيات: هل ينتهي عمر الأكواد الرقمية قبل الميكانيكا؟",
+    "titleOriginal": "The Software-Defined Car: Will Your Next Vehicle Outlive Its Code?",
+    "summaryAr": "تواجه السيارات الحديثة تحدي التقادم التقني وسقوط ميزات الأمان عند إيقاف شبكات الاتصال، رغم بقاء محركاتها ومكوناتها الميكانيكية صالحة للخدمة لسنوات طويلة.",
+    "aiSummaryAr": "تحليل تقني يستعرض مخاطر الفجوة بين متوسط عمر السيارات الميكانيكي الطويل الذي يتجاوز 14 عاماً، وقصر عمر البرمجيات والشبكات السحابية المعرضة للإيقاف والتقادم.",
+    "bodyParagraphsAr": [
+      "في مطلع يناير 2026، واجه مالك سيارة Mini عمرها سبع سنوات في سويسرا مفاجأة غير سارة بتوقف نظام مكالمات الطوارئ eCall عن العمل نتيجة إيقاف شبكة الجيل الثالث (3G) في البلاد، ما أفقد سيارة حديثة نسبياً إحدى أهم ميزات السلامة. وتكرر السيناريو ذاته مع مالك سيارة بورش كايين موديل 2020 فقدت ميزة الطوارئ نهائياً للسبب عينه وعمرها ست سنوات فقط، الأمر الذي يطرح تساؤلاً جوهرياً حول مستقبل السيارات المعرّفة بالبرمجيات (SDVs) عندما تختفي تجهيزاتها الحيوية بينما تظل ميكانيكياً في أفضل حال.",
+      "أصبحت المركبات المعاصرة أشبه بأجهزة حاسوب تسير على عجلات، وتعتمد على برمجيات بالغة التعقيد لإدارة كل شيء، من الملاحة والترفيه إلى أنظمة القيادة الأساسية. وتكمن المفارقة في أن المكونات الميكانيكية للسيارة تعيش عمراً أطول بكثير من البرمجيات؛ حيث تشير بيانات وكالة S&P Global Mobility إلى أن متوسط عمر المركبات الخفيفة على الطرق الأمريكية بلغ 12.8 عاماً في 2025، ووصل لسيارات الركاب تحديداً إلى 14.5 عاماً، ما يعني استمرار حركتها في الشوارع لفترة طويلة بعد انتهاء ضمان المصنع.",
+      "تاريخياً، اعتمدت الهندسة الإلكترونية للسيارات على وحدات تحكم مخصصة وموزعة (ECUs)، في حين تتجه الطرازات الحديثة إلى منصات حوسبة مركزية تدير الوظائف المتعددة برمجياً. وتسعى جنرال موتورز (GM) عبر بنى كهربائية جديدة لاستبدال الوحدات التقليدية بمعالج مركزي يتيح إرسال التحسينات والتصحيحات عبر الهواء دون تغيير العتاد؛ ورغم فائدة هذا التوجه للصانع في تحديث السيارة وإضافة خصائص لم تكن موجودة عند خروجها من المصنع، فإنه يواجه ثلاثة تحديات معقدة.",
+      "تتمثل العقبة الأولى في العمر الافتراضي للعتاد الصلب كالشاشات والذواكر والمعالجات، والثانية في مدة التزام الصانع بتطوير وتوفير برمجيات متوافقة، والثالثة ترتبط بالبنية التحتية الخارجية مثل شبكات الاتصال والخدمات السحابية التي تقع خارج سيطرة صانع السيارات بالكامل. ورغم أن صانعي الرقائق مثل NXP يختبرون معالجاتهم تحت درجات حرارة ورطوبة قاسية لتصمد نحو 15 عاماً في بيئة السيارات الشاقة، إلا أن احتمالات التلف المبكر تظل قائمة.",
+      "يبرز في هذا السياق ما حدث عام 2021 عندما اضطرت تيسلا لاستدعاء طرازات من Model S وModel X بسبب تآكل شريحة ذاكرة eMMC بسعة 8 جيجابايت بعد استنفاد دورات الكتابة والمسح (نحو 3,000 دورة) خلال خمس إلى ست سنوات، ما عطّل وظائف حيوية كإزالة الضباب وكاميرا الرجوع. ورغم قدرة الشركات على معالجة أعطال العتاد عبر الاستبدال والصيانة، فإن المعضلة الحقيقية التي لا تملك لها حلاً هي توقف أبراج وشبكات الاتصال الخارجية التي تستند إليها السيارة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "فقدان وظائف eCall في طرازات ميني وبورش كايين بسويسرا إثر إيقاف شبكات 3G.",
+      "استهداف شركات الرقائق مثل NXP عمراً افتراضياً يبلغ 15 عاماً لمعالجات السيارات.",
+      "ارتفاع متوسط عمر سيارات الركاب إلى 14.5 عاماً يكشف فجوة استدامة التحديثات البرمجية."
+    ],
+    "keyMetrics": [
+      "14.5 Years",
+      "15 Years",
+      "8GB eMMC"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "WW",
+    "countryAr": "عالمي",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/tesla-model-s.png",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/j2fulmp4mqg_dnheu1l_2fc-zdojokxnrabsnwl11lffmoqeqkmhl104uxrs7uhercw_tsfao2qixiegh0qey6l6_kbshdrsewtepesjvzs2eursk4efz2l2xq7wlzta1l-licd-qgkcd3aprqwqt22yxgyhgioq01rbr00xbzjiwfknpqrofxq4sni8wsg5.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/bl-s32n-family-of-scalable-processors-op.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/p90092581-bmw-connecteddrive-intelligent-emergency-call-07-2013-2000px.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/zo-wordt-je-volvo-steeds-slimmer-1920x1280.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/1920x1440light_version-vin10102_infotain_breeze_-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/tesla-model-s.png",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/j2fulmp4mqg_dnheu1l_2fc-zdojokxnrabsnwl11lffmoqeqkmhl104uxrs7uhercw_tsfao2qixiegh0qey6l6_kbshdrsewtepesjvzs2eursk4efz2l2xq7wlzta1l-licd-qgkcd3aprqwqt22yxgyhgioq01rbr00xbzjiwfknpqrofxq4sni8wsg5.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/bl-s32n-family-of-scalable-processors-op.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/p90092581-bmw-connecteddrive-intelligent-emergency-call-07-2013-2000px.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/zo-wordt-je-volvo-steeds-slimmer-1920x1280.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/1920x1440light_version-vin10102_infotain_breeze_-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/dangers-and-consequences-of-aging-outdadted-software-tech/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T03:07:18+00:00",
+    "fetchedAt": "2026-12-31T03:45:38.642152+00:00",
+    "extraSources": []
+  },
+  {
     "id": "23027aedbba123f0",
     "titleAr": "هوندا بريلود تتفوق على سوبارو BRZ في مبيعات 2026",
     "titleOriginal": "Boxer Power Vs. Sensible Hybrid: Why The Honda Prelude Is On Target To Outsell The Subaru BRZ In 2026",
@@ -63,6 +234,174 @@
     "isBackfill": true,
     "publishedAt": "2026-12-31T02:01:18+00:00",
     "fetchedAt": "2026-12-31T02:45:59.513909+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "54b603002103efb0",
+    "titleAr": "هوندا بريلود تتفوق مبيعاتياً على سوبارو BRZ في عام 2026 بفضل منظومة الهجين",
+    "titleOriginal": "Boxer Power Vs. Sensible Hybrid: Why The Honda Prelude Is On Target To Outsell The Subaru BRZ In 2026",
+    "summaryAr": "تشير بيانات مبيعات عام 2026 إلى تفوق هوندا بريلود المجهزة بمحرك هجين على سوبارو BRZ الرياضية النقية في السوق الأمريكي.",
+    "aiSummaryAr": "تستعرض المقالة أسباب تفوق مبيعات هوندا بريلود الهجينة مقارنة بسوبارو BRZ التقليدية، مرجعة ذلك للكفاءة العالية وعملية المقصورة وسهولة الاستخدام اليومي.",
+    "bodyParagraphsAr": [
+      "تعتبر سيارات الرياضية ذات الميزانية المحدودة نادرة المبيع نظراً لافتقارها للتنوع العائلي، لكن المنافسة بينها تحتدم دائماً. ومع اقتراب نهاية عام 2026، تبدو هوندا بريلود في طريقها لتفوق كبير على منافستها سوبارو BRZ.",
+      "شهدت مبيعات بريلود نمواً ملحوظاً خلال العام، مسجلة 3,663 وحدة مبيعات إجمالية في الولايات المتحدة حتى نهاية نوفمبر 2026، متجاوزة أرقام سوبارو BRZ التي اكتفت بـ 2,623 وحدة في نفس الفترة متأثرة بانخفاض المبيعات الشهرية.",
+      "تعتمد هوندا بريلود على محرك هجين مكون من 4 أسطوانات سعة 2.0 لتر مقترن بناقل حركة متغير kontinously variable transmission (CVT)، مما يمنحها كفاءة وقود استثنائية تصل إلى 44 ميلاً لكل جالون، مقابل 22 ميلاً لكل جالون لسيارة سوبارو BRZ المزودة بمحرك سعة 2.4 لتر.",
+      "إلى جانب الكفاءة، توفر بريلود مساحة رحبة بفضل هيكلها الأطول بنحو تسع بوصات، وسقفها المرتفع الذي يعزز راحة الركاب ومساحة التخزين الخلفية التي تتجاوز سعة BRZ بثلاثة أضعاف تقريباً."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "هوندا بريلود تسجل مبيعات تفوق سوبارو BRZ بفارق كبير خلال عام 2026.",
+      "اعتماد بريلود على منظومة هجينة بسعة 2.0 لتر توفر كفاءة 44 ميلًا لكل جالون.",
+      "التفوق في المساحة الداخلية وعملية الاستخدام اليومي مقارنة بطراز سوبارو."
+    ],
+    "keyMetrics": [
+      "44 MPG",
+      "22 MPG",
+      "200 hp"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "delivery",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 12,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "honda",
+      "subaru"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/prelude-vs-brz-main.png",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026-honda-prelude-exterior-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/24my_brzts-sicily_3-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/01/2026-honda-prelude6-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/prelude-vs-brz-main.png",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026-honda-prelude-exterior-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/24my_brzts-sicily_3-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/01/2026-honda-prelude6-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/honda-prelude-versus-subaru-brz-2026-sales-competition/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T02:01:18+00:00",
+    "fetchedAt": "2026-12-31T03:45:38.641836+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "89b228c9892cbb75",
+    "titleAr": "مازدا CX-70 بمحركها سداسي الأسطوانات تتحدى عمالقة ألمانيا بأسعار تنافسية",
+    "titleOriginal": "Mazda's $40K Inline-Six Crossover Embarrasses Its Downsized BMW And Mercedes Rivals",
+    "summaryAr": "تتألق مازدا CX-70 بمحركها الـ 3.3 لتر ذي الست أسطوانات في خط مستقيم، متفوقة على منافسيها الألمان الصغار من بي إم دبليو ومرسيدس-بنز بسعر يبدأ من نحو 42,250 دولاراً.",
+    "aiSummaryAr": "تسلط هذه المقالة الضوء على استراتيجية مازدا للتحول نحو الفخامة عبر تقديم محرك سداسي الأسطوانات في CX-70 بقيمة تنافسية تفوق سيارات الفئات الأصغر من المنافسين الألمان.",
+    "bodyParagraphsAr": [
+      "تحولت مازدا من التركيز على السيارات الاقتصادية إلى دخول سوق الفخامة مستفيدة من لغة تصميم Kodo الجذابة ومحركاتها المبتكرة سداسية الأسطوانات، بهدف منافسة علامات مثل BMW ومرسيدس-بنز وبأسعار أقل لتصبح بطلة الجمهور.",
+      "في هندسة السيارات الفاخرة، يضمن عدد الأسطوانات الأكبر سلاسة أكبر في التشغيل، حيث تقل الفترات الفاصلة بين عمليات الاحتراق لتوليد عزم دوران أفضل على دورات محرك منخفضة وتقليل الاهتزازات. ولتحقيق هذه الغاية، قدمت مازدا محرك Skyactiv-G سعة 3.3 لترات في عام 2022 لتجهيز طرازات SUV، ووصل مؤخراً إلى CX-70 كاملة.",
+      "تقدم مازدا CX-70 طرازاً أساسياً بمحرك توربيني سعة 3.3 لترات يولد 280 حصاناً و332 رطل-قدم من عزم الدوران، بينما يولد طراز S المزود بشاحن توربيني معدل قوة 340 حصاناً و369 رطل-قدم من عزم الدوران.",
+      "يبدأ سعر طراز Preferred الأساسي من 42,250 دولاراً، وهو ما يضعها في منافسة مباشرة من حيث السعر مع سيارات أصغر حجماً مثل BMW X1 xDrive 28i ومرسيدس-بنز GLA 250 4MATIC التي تقتصر على محركات رباعية الأسطوانات وأقل قوة ورقي مقارنة بمحرك مازدا السداسي."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "إطلاق محرك Skyactiv-G سعة 3.3 لترات بست أسطوانات في خط مستقيم.",
+      "تقديم طراز CX-70 المخصص لمنافسة الفئات الفاخرة الألمانية.",
+      "تسعير تنافسي يبدأ من 42,250 دولاراً لطراز Preferred الأساسي."
+    ],
+    "keyMetrics": [
+      "3.3L",
+      "280 hp",
+      "340 hp"
+    ],
+    "specsTable": [
+      {
+        "label": "Engine",
+        "value": "3.3L turbocharged I6"
+      },
+      {
+        "label": "Transmission",
+        "value": "8-Speed Auto"
+      },
+      {
+        "label": "Power",
+        "value": "280-340 hp"
+      },
+      {
+        "label": "Torque",
+        "value": "332-369 lb-ft"
+      },
+      {
+        "label": "0-60 mph",
+        "value": "6.3-7.0 seconds"
+      },
+      {
+        "label": "Base MSRP",
+        "value": "$42,750"
+      },
+      {
+        "label": "Model",
+        "value": "2026 BMW X1 xDrive 28i"
+      }
+    ],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "pricing",
+    "tier": "B",
+    "importanceScore": 8,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "mercedes-benz",
+      "bmw",
+      "mazda"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026_cx-70_08-1.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/10/2026-mazda-cx-70.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/mazda-cx-90-inline-six-engine-bay.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/_34a2162-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2025-bmw-x1-m35i-action-4.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/cropped-cx70-4.JPG?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/cropped-2025_cx-70_16.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026_cx-70_08-1.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/10/2026-mazda-cx-70.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/mazda-cx-90-inline-six-engine-bay.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/_34a2162-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2025-bmw-x1-m35i-action-4.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/cropped-cx70-4.JPG?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/cropped-2025_cx-70_16.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/mazda-cx70-inline-six-embarrasses-downsized-bmw-mercedes-rivals/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T01:09:18+00:00",
+    "fetchedAt": "2026-12-31T03:45:38.641631+00:00",
     "extraSources": []
   },
   {
