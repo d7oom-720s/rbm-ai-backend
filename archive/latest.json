@@ -1,5 +1,71 @@
 [
   {
+    "id": "23027aedbba123f0",
+    "titleAr": "هوندا بريلود تتفوق على سوبارو BRZ في مبيعات 2026",
+    "titleOriginal": "Boxer Power Vs. Sensible Hybrid: Why The Honda Prelude Is On Target To Outsell The Subaru BRZ In 2026",
+    "summaryAr": "تسجل هوندا بريلود مبيعات قوية تتفوق بوضوح على سوبارو BRZ في السوق الأمريكي خلال عام 2026.",
+    "aiSummaryAr": "تتفوق هوندا بريلود المزودة بنظام هايبرد على سوبارو BRZ بفضل كفاءتها العالية ومقصورتها الأكثر رحابة.",
+    "bodyParagraphsAr": [
+      "تعتبر سيارات الرياضية ذات الميزانية المحدودة الموجهة للسائقين نضمن المبيعات الكبرى نظراً لافتقادها للمساحة الكافية لتبرير الإنفاق العائلي، ورغم ذلك تتنافس بقوة، حيث استهدفت هوندا بسيارتها الجديدة بريلود منافسة سوبارو BRZ بنجاح ملحوظ مع اقتراب نهاية عام 2026.",
+      "شهدت مبيعات هوندا بريلود ارتفاعاً تدريجياً طوال العام بعد تسجيل 216 سيارة في يناير وصولاً إلى تجاوز حاجز 400 سيارة في شهري سبتمبر وأكتوبر، ليبلغ إجمالي المبيعات الأمريكية حتى نهاية نوفمبر 3,663 وحدة، معتمدة على ناقل حركة CVT ومحرك هجين سعة 2.0 لتر.",
+      "في المقابل، شهدت سوبارو BRZ تراجعاً في المبيعات خلال نفس الفترة، حيث انخفضت الوحدات المباعة شهرياً من قرابة 280 سيارة إلى 152 سيارة فقط في نوفمبر، مسجلة انخفاضاً بنسبة 18.7% وإجمالي مبيعات بلغ 2,623 وحدة حتى نهاية نوفمبر 2026.",
+      "يعود تفوق بريلود إلى تركيزها كسيارة كوبيه عملية وأكثر كفاءة باستهلاك الوقود بمعدل يصل إلى 44 ميل لكل غالون مقارنة بـ 22 ميل لكل غالون في سوبارو BRZ، فضلاً عن تفوق هوندا في القوة الهجينة المجمعة البالغة 200 حصان مقابل 228 حصاناً للسيارة المنافسة، إلى جانب المساحة الأكبر للمقاعد الخلفية."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "هوندا بريلود تتجاوز سوبارو BRZ في إجمالي مبيعات عام 2026.",
+      "بريلود تسجل 3,663 وحدة مباعة مقابل 2,623 وحدة لـ BRZ حتى نوفمبر.",
+      "التفوق يعود لكفاءة استهلاك الوقود والمقصورة الأكثر عملية."
+    ],
+    "keyMetrics": [
+      "200 حصان",
+      "44 MPG",
+      "2.0 لتر"
+    ],
+    "specsTable": [],
+    "categoryId": "comparisons",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 14,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "honda",
+      "subaru"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/prelude-vs-brz-main.png",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026-honda-prelude-exterior-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/24my_brzts-sicily_3-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/01/2026-honda-prelude6-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/prelude-vs-brz-main.png",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026-honda-prelude-exterior-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/24my_brzts-sicily_3-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/01/2026-honda-prelude6-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/honda-prelude-versus-subaru-brz-2026-sales-competition/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2026-12-31T02:01:18+00:00",
+    "fetchedAt": "2026-12-31T02:45:59.513909+00:00",
+    "extraSources": []
+  },
+  {
     "id": "4266cb2f43f3bf4e",
     "titleAr": "تعديل السيارات في السعودية: متى ترفع قيمة مركبتك ومتى تخفض سعرها؟",
     "titleOriginal": "هل تستحق السيارة المعدلة سعرًا أعلى أم أقل عند إعادة بيعها؟",
@@ -3180,6 +3246,66 @@
     "extraSources": []
   },
   {
+    "id": "f15471af65c55eb5",
+    "titleAr": "جنرال موتورز تسجل براءة اختراع لنظام ذكي ينقل سارقو السيارات إلى قسم الشرطة",
+    "titleOriginal": "GM Wants Carjackers To Find Themselves Being Driven To A Police Station",
+    "summaryAr": "تسعى جنرال موتورز لتطوير تقنية متقدمة للتصدي لسرقة السيارات قادرة على التعامل مع اللصوص واتخاذ تدابير تصعيدية.",
+    "aiSummaryAr": "نظام براءة الاختراع الجديد يعتمد على الذكاء الاصطناعي والاستشعارات للتحقق من سرقة السيارة وتوجيهها ذاتياً نحو أقرب مركز شرطة.",
+    "bodyParagraphsAr": [
+      "سجلت شركة جنرال موتورز براءة اختراع لتكنولوجيا متطورة تحمل اسم نظام ومنهج مكافحة سرقة السيارات الذكي، والتي تهدف إلى التنبؤ بعمليات السرقة واكتشافها والتحقق منها بطرق غير تقليدية.",
+      "يعمل النظام على عدة مراحل تبدأ بتحذير السائق عند دخول مناطق ذات معدلات جريمة مرتفعة، مروراً باستخدام الكاميرات والليدار ومستشعرات الأشعة تحت الحمراء للتعرف على الأجسام الخطرة والسلوكيات المريبة.",
+      "تعتمد التكنولوجيا على شبكة عصبية اصطناعية لتقييم الموقف، وفي حال تمكن اللص من دخول السيارة وبدء تشغيلها، يستعان بالتعرف على الوجه والصوت وأنماط القيادة لتأكيد السرقة وإطلاق إجراءات تدخل صارمة.",
+      "على الرغم من أن النظام مجرد براءة اختراع حالياً، إلا أنه يفتح الباب أمام مستقبل قد تصبح فيه السيارات قادرة على نقل لصوصها مباشرة إلى أقرب مركز للشرطة، مدعومة بتقنيات إبطاء حركة المركبات الحالية."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تسجيل براءة اختراع لنظام ذكي لمكافحة سرقة السيارات من جنرال موتورز.",
+      "الاستعانة بالذكاء الاصطناعي والمستشعرات للتعرف على اللصوص وتوجيه السيارة للشرطة."
+    ],
+    "keyMetrics": [
+      "3 إلى 5 ميل في الساعة"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "official",
+    "stage": "leak",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 6,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/l-intro-1798566410.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/intro-1798566410.jpg",
+      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/how-gms-system-senses-youre-in-danger-and-keeps-you-safe-1798566412.jpg",
+      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/patent-problems-to-address-before-production-1798566413.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/l-intro-1798566410.jpg",
+      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/intro-1798566410.jpg",
+      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/how-gms-system-senses-youre-in-danger-and-keeps-you-safe-1798566412.jpg",
+      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/patent-problems-to-address-before-production-1798566413.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2359448/gm-carjackers-driven-police-station/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2026-12-29T21:00:00+00:00",
+    "fetchedAt": "2026-12-31T02:51:11.372162+00:00",
+    "extraSources": []
+  },
+  {
     "id": "2a6f8b98c55119a7",
     "titleAr": "تيسلا تطلق نظام القيادة الذاتية الكاملة في السعودية باشتراك شهري 419 ريال",
     "titleOriginal": "تيسلا تستعد لطرح تقنية القيادة الذاتية الكاملة في السعودية باشتراك 419 ريال شهرياً",
@@ -3224,6 +3350,145 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-29T20:30:50+00:00",
     "fetchedAt": "2026-12-30T14:34:49.146054+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "72b302f9dc94e42e",
+    "titleAr": "شركة Jaos تستعرض تعديلات قوية لـ 5 سيارات دفع رباعي قبل معرض طوكيو 2027",
+    "titleOriginal": "Jaos Previews Custom Pajero, Patrol, Land Cruiser, And GX Ahead Of Tokyo Debut",
+    "summaryAr": "كشف المختص الياباني Jaos عن تعديلات مخصصة للطرق الوعرة تشمل ميتسوبيشي باجيرو ونيسان باترول ولاند كروزر.",
+    "aiSummaryAr": "تستعد Jaos لعرض تشكيلة معدلة بالكامل من سيارات الـ SUV الأيقونية في معرض طوكيو للسيارات.",
+    "bodyParagraphsAr": [
+      "يتجه المختص الياباني بالتعديلات Jaos إلى معرض طوكيو للسيارات 2027 بتشكيلة تضم خمس سيارات دفع رباعي معدلة خصيصاً لعشاق المغامرات، وتتضمن الجيل الجديد من ميتسوبيشي باجيرو، وتويوتا لاند كروزر، ونيسان باترول، ولكسوس GX، ولاند كروزر FJ المدمجة.",
+      "تتضمن تعديلات ميتسوبيشي باجيرو المستندة إلى فئة Exceed قضيب حماية أمامي، وحماية سفلية بشعار Jaos، ورف سقف، وعجلات متعددة الأضلع، مع اعتماد محرك ديزل رباعي الأسطوانات سعة 2.4 لتر بقوة 201 حصان وعزم دوران يبلغ 480 نيوتن متر.",
+      "تحصل نيسان باترول على إضافات تشمل توسيعات العرف، وعتبات جانبية أنبوبية، ولوحة حماية معدلة، وعجلات ذهبية اللون، استعداداً لإطلاق الجيل Y63 في السوق الياباني، بينما تنال تويوتا لاند كروزر 300 GR Sport تجهيزات قوية تشمل رف سقف وقضيب حماية مع إضاءات LED.",
+      "تختتم التشكيلة بطراز لاند كروزر FJ المدمج وتعديلات لكسوس GX550h Overtrail المجهزة لراليات الصحراء بعجلات من إنكي وإطارات تويو وقيادة معززة بنابضات سباقية ونظام تعليق متطور."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تعديلات شاملة لخمس سيارات دفع رباعي أيقونية من Jaos.",
+      "الظهور الأول لتعديلات الجيل الجديد من ميتسوبيشي باجيرو ونيسان باترول.",
+      "تجهيزات مخصصة لراليات الصحراء تطبق على لكسوس GX550h."
+    ],
+    "keyMetrics": [
+      "201 hp",
+      "425 hp",
+      "451 hp"
+    ],
+    "specsTable": [],
+    "categoryId": "tuning",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 14,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "nissan"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "toyota-land-cruiser",
+      "nissan-patrol"
+    ],
+    "imageUrl": "https://www.carscoops.com/img/gallery/jaos-previews-custom-pajero-patrol-land-cruiser-and-gx-ahead-of-tokyo-debut/l-intro-1798573405.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/jaos-previews-custom-pajero-patrol-land-cruiser-and-gx-ahead-of-tokyo-debut/intro-1798573405.jpg",
+      "https://www.carscoops.com/img/gallery/jaos-previews-custom-pajero-patrol-land-cruiser-and-gx-ahead-of-tokyo-debut/a-pair-of-toyotas-and-a-lexus-desert-racer-1798573407.jpg",
+      "https://www.carscoops.com/img/uploads/embed/it-n8pEbw-1798520297.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/jaos-previews-custom-pajero-patrol-land-cruiser-and-gx-ahead-of-tokyo-debut/l-intro-1798573405.jpg",
+      "https://www.carscoops.com/img/gallery/jaos-previews-custom-pajero-patrol-land-cruiser-and-gx-ahead-of-tokyo-debut/intro-1798573405.jpg",
+      "https://www.carscoops.com/img/gallery/jaos-previews-custom-pajero-patrol-land-cruiser-and-gx-ahead-of-tokyo-debut/a-pair-of-toyotas-and-a-lexus-desert-racer-1798573407.jpg",
+      "https://www.carscoops.com/img/uploads/embed/it-n8pEbw-1798520297.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2359338/custom-pajero-patrol-land-cruiser-gx-tokyo/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2026-12-29T19:49:28+00:00",
+    "fetchedAt": "2026-12-31T02:46:14.839736+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "9f8ff2b958676708",
+    "titleAr": "تجربة كاديلاك إسكاليد ESV 2026: فخامة الطائرات الخاصة على أربع عجلات",
+    "titleOriginal": "2026 Cadillac Escalade ESV Is A Bombardier For The Ground",
+    "summaryAr": "تقدم كاديلاك إسكاليد ESV مساحات داخلية شاسعة وتجهيزات فاخرة تنافس طائرات رجال الأعمال الخاصة.",
+    "aiSummaryAr": "تأتي إسكاليد ESV بمحرك V8 قوي ومقصورة فاخرة تضم شاشة منحنية ونظام صوتي متطور مع تقنية القيادة اليدوية Super Cruise.",
+    "bodyParagraphsAr": [
+      "تُشبه كاديلاك إسكاليد ESV في رحابتها وتجهيزاتها الفاخرة طائرات رجال الأعمال الخاصة، حيث توفر مساحة شاسعة خلف صف المقاعد الثالث تبلغ 41.5 قدم مكعبة، وهي زيادة ملحوظة تتيح استيعاب حقائب كافة الركاب براحة تامة.",
+      "تستمد السيارة قوتها من محرك V8 سعة 6.2 لتر يولد 420 حصاناً و460 رطلاً قدم من عزم الدوران، وهو ما يضمن أداءً سلساً على الطرق السريعة مع إصدار صوت محرك منضبط يلائم الطابع الفاخر للسيارة.",
+      "يبدأ سعر النسخة التجريبية بلاتينيوم سبورت من 126,400 دولار قبل احتساب رسوم التوصيل والخيارات الإضافية مثل العجلات قياس 24 بوصة والطلاء الخاص والثلاجة الداخلية ليصل الإجمالي إلى 133,120 دولاراً.",
+      "تزخر المقصورة بأحدث التقنيات تشمل شاشة منحنية ضخمة قياس 55 بوصة، ونظاماً صوتياً من نوع AKG يضم 38 سماعة، فضلاً عن أبواب كهربائية ونظام تعليق هوائي متكيف يضمن جودة ركوب عالية.",
+      "تنفرد السيارة بنظام القيادة الذاتية Super Cruise المطور الذي يدعم القيادة بدون استخدام اليدين على ملايين الأميال من الطرق المخصصة، مما يمنح السائق ثقة كبيرة حتى أثناء قطر المقطورات."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "مساحة شاسعة خلف المقاعد الخلفية تبلغ 41.5 قدم مكعبة",
+      "شاشة منحنية متطورة قياس 55 بوصة ونظام صوتي بـ 38 سماعة",
+      "نسخة مطورة من نظام القيادة الذاتية Super Cruise للقيادة بدون استخدام اليدين"
+    ],
+    "keyMetrics": [
+      "420 hp",
+      "6.2-liter",
+      "55-inch"
+    ],
+    "specsTable": [],
+    "categoryId": "reviews",
+    "reportType": "review",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 21,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "cadillac"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/l-intro-1798565321.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/intro-1798565321.jpg",
+      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/not-quite-jet-propulsion-1798565322.jpg",
+      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/more-starship-than-cockpit-1798565324.jpg",
+      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/super-cruise-is-still-one-of-the-best-1798565331.jpg",
+      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/cleared-for-departure-1798565333.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/l-intro-1798565321.jpg",
+      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/intro-1798565321.jpg",
+      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/not-quite-jet-propulsion-1798565322.jpg",
+      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/more-starship-than-cockpit-1798565324.jpg",
+      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/super-cruise-is-still-one-of-the-best-1798565331.jpg",
+      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/cleared-for-departure-1798565333.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2359071/2026-cadillac-escalde-esv-review/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2026-12-29T17:30:02+00:00",
+    "fetchedAt": "2026-12-31T02:45:01.064923+00:00",
     "extraSources": []
   },
   {
@@ -3703,6 +3968,193 @@
     "extraSources": []
   },
   {
+    "id": "1f79fa34fe91ed4b",
+    "titleAr": "فيات تشوق لسيارة صغيرة جديدة كلياً بمعرض بروكسل",
+    "titleOriginal": "Fiat Teases Yet Another Small Car For Brussels Debut",
+    "summaryAr": "تستعد شركة فيات لكشف النقاب عن سيارة سرية جديدة كلياً خلال معرض بروكسل للسيارات في 8 يناير.",
+    "aiSummaryAr": "فيات تكشف عن تفاصيل تشويقية لسيارة مدنية كهربائية جديدة مرتقبة قد تستلهم روح سيتروين 2CV وتعتمد على منصة ستيلانتس.",
+    "bodyParagraphsAr": [
+      "تستعد مجموعة ستيلانتس لكشف اللثام عن سيارة جديدة تحمل العلامة التجارية فيات خلال فعاليات معرض بروكسل للسيارات في بلجيكا يوم 8 يناير القادم، وذلك بعد استعراضها عبر مقطع تشويقي مقتضب يجسد هوية العلامة الإيطالية المميزة.",
+      "أظهر مقطع الفيديو نموذجاً ثلاثي الأبعاد لجناح فيات في المعرض يضم طرازات الإنتاج الحالية مثل توبولينو، ترتيس، 500، 600، غراند باندا، وموديلات أخرى، إلى جانب نموذج رئيسي مغطى بقطعة قماش داخل منصة تشبه المبنى المستقل.",
+      "يُظهر التصميم الخارجي للسيارة الغامضة هيكلاً هاتشباك حضرياً بحجم قريب من طراز فيات 500 الحالي، مع تفاصيل تصميمية دائرية في المقدمة والمؤخرة تتناقض مع الخطوط الحادة لطراز غراند باندا.",
+      "على الرغم من إبقاء ستيلانتس تفاصيل اسم السيارة والهدف منها قيد الكتمان، إلا ترجيحات تشير إلى كونها الشقيقة الإيطالية لسيارة سيتروين 2CV القادمة، وسط توقعات بإطلاق طراز مدني كهربائي يحمل اسم كوالا بسعر مقدر بحوالي 15,000 يورو."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "الكشف المرتقب عن سيارة فيات السرية في 8 يناير بمعرض بروكسل.",
+      "هيكل هاتشباك حضري بتصميم فقاعي مميز.",
+      "احتمالية ارتباطها بمنصة السيارات الكهربائية الصغيرة لستيلانتس."
+    ],
+    "keyMetrics": [
+      "15,000 يورو"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 6,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa"
+    ],
+    "countryCode": "BE",
+    "countryAr": "بلجيكا",
+    "brandIds": [
+      "fiat"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/fiat-teases-yet-another-small-car-for-brussels-debut/l-intro-1798522576.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/fiat-teases-yet-another-small-car-for-brussels-debut/intro-1798522576.jpg",
+      "https://www.carscoops.com/img/gallery/fiat-teases-yet-another-small-car-for-brussels-debut/what-lies-under-the-cover-1798522577.jpg",
+      "https://www.carscoops.com/img/uploads/embed/it-tQ4cBB-1798513065.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/fiat-teases-yet-another-small-car-for-brussels-debut/l-intro-1798522576.jpg",
+      "https://www.carscoops.com/img/gallery/fiat-teases-yet-another-small-car-for-brussels-debut/intro-1798522576.jpg",
+      "https://www.carscoops.com/img/gallery/fiat-teases-yet-another-small-car-for-brussels-debut/what-lies-under-the-cover-1798522577.jpg",
+      "https://www.carscoops.com/img/uploads/embed/it-tQ4cBB-1798513065.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2358553/fiat-teases-small-car-brussels-motor-show-2027/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2026-12-29T05:59:31+00:00",
+    "fetchedAt": "2026-12-31T02:51:27.736997+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "e01d700b3f6355b6",
+    "titleAr": "تعاون مرتقب بين تويوتا ونيسان لتعزيز قطاع الهجينة",
+    "titleOriginal": "Toyota Could Supply Long-Time Rival Nissan With Its Hybrids: Report",
+    "summaryAr": "تشير تقارير إلى احتمالية تزويد تويوتا لمنافستها نيسان بأنظمة دفع هجينة رائدة، في خطوة قد تعيد رسم ملامح صناعة السيارات اليابانية.",
+    "aiSummaryAr": "تدرس تويوتا توريد منظوماتها الهجينة لنيسان لتقليل التكاليف، بينما نفت تويوتا حالياً فكرة الاستحواذ على حصة في الشركة.",
+    "bodyParagraphsAr": [
+      "تدرس اثنتان من أكبر وأهم شركات تصنيع السيارات في اليابان توحيد جهودهما، حيث تشير تقارير حديثة صادرة عن \"نيكي آسيا\" إلى أن تويوتا قد تبدأ في تزويد نيسان بأنظمة الدفع الهجينة الرائدة لديها، بل وربما الاستحواذ على حصة في الشركة. ومع ذلك، صرح متحدث باسم تويوتا لوكالة رويترز بأن الشركة لا تنظر حالياً في الاستحواذ على حصة في نيسان.",
+      "يوضح التقرير أن إحدى الشركات التابعة لتويوتا قد تضمن توريد هذه الأنظمة الهجينة لنيسان. ولا يعني ذلك أن نيسان غير قادرة على تطوير تقنياتها الخاصة، حيث تمتلك نظام e-Power الهجينة الممتاز الذي وصل مؤخراً إلى السوق الأمريكي عبر طراز روج هايبرد 2027.",
+      "رغم كفاءة أنظمة نيسان، تظل تويوتا المعيار الأبرز في التكنولوجيا الهجينة منذ إطلاقها التاريخي لسيارة بريوس. سيساعد هذا التعاون نيسان على خفض تكاليف التطوير بينما يوفر لتويوتا مصدراً قيماً للإيرادات، شأنها في ذلك شأن شركة مازدا التي تعتمد مسبقاً على تويوتا في هذه التقنية.",
+      "يأتي هذا التقارب المحتمل في وقت مرت فيه نيسان بسنوات مضطربة شهدت مباحثات دمج مع هوندا في أواخر 2024 قبل إلغائها في أوائل 2025. ورغم إلغاء الاندماج، واصلت الشركتان التعاون في تطوير وحدات التحكم الإلكتروني وأنظمة التشغيل للمركبات المستقبلية، مما يعكس مرونة القيادة الحالية لنيسان في العمل مع المنافسين.",
+      "وفي إطار خطة التعافي Re:Nissan، تسعى الشركة لتحقيق توفير في التكاليف بقيمة 500 مليار ين (3.1 مليار دولار) مقارنة بعام 2024، ويشمل ذلك إغلاق سبعة مصانع ورفع معدلات الاستغلالم لتصل إلى نحو 80% بن نهاية عام 2026 و100% في السنة المالية 2027، إلى جانب إطلاق تقنية e-Power في أمريكا الشمالية وطرازات جديدة كلياً مثل فورد وكسيترا وباثفايندر."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "مفاوضات محتملة لتزويد نيسان بأنظمة تويوتا الهجينة.",
+      "تويوتا تنفي حالياً خطط الاستحواذ على حصة مالية في نيسان.",
+      "جهود نيسان المستمرة لخفض التكاليف عبر خطة التعافي Re:Nissan."
+    ],
+    "keyMetrics": [
+      "500 مليار ين",
+      "3.1 مليار دولار"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 14,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "toyota",
+      "nissan"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/toyota-could-supply-long-time-rival-nissan-with-its-hybrids-report/l-intro-1798520665.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/toyota-could-supply-long-time-rival-nissan-with-its-hybrids-report/intro-1798520665.jpg",
+      "https://www.carscoops.com/img/gallery/toyota-could-supply-long-time-rival-nissan-with-its-hybrids-report/nissan-is-embarking-on-a-significant-turnaround-1798520667.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/toyota-could-supply-long-time-rival-nissan-with-its-hybrids-report/l-intro-1798520665.jpg",
+      "https://www.carscoops.com/img/gallery/toyota-could-supply-long-time-rival-nissan-with-its-hybrids-report/intro-1798520665.jpg",
+      "https://www.carscoops.com/img/gallery/toyota-could-supply-long-time-rival-nissan-with-its-hybrids-report/nissan-is-embarking-on-a-significant-turnaround-1798520667.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2358541/toyota-could-supply-nissan-hybrids/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2026-12-29T05:06:22+00:00",
+    "fetchedAt": "2026-12-31T02:46:32.565784+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "f08e009d11a63932",
+    "titleAr": "تويوتا تستعد لإنتاج بطاريات الحالة الصلبة بحلول عام 2027",
+    "titleOriginal": "Toyota Plans to Start Producing Solid-State Batteries as Soon as 2027",
+    "summaryAr": "تعتزم تويوتا ريادة الجيل القادم من طاقة السيارات الكهربائية عبر البدء في إنتاج بطاريات الحالة الصلبة بحلول عام 2027 أو 2028.",
+    "aiSummaryAr": "تويوتا ماضية قدمًا في مشروع بطاريات الحالة الصلبة لتقديم مدى أطول وشحن أسرع مقارنة ببطاريات LFP التقليدية.",
+    "bodyParagraphsAr": [
+      "بينما تأخرت تويوتا نسبياً في دخول عالم السيارات الكهربائية بالكامل، تشير التقارير إلى استعدادها لتولي زمام القيادة في الجيل القادم من تكنولوجيا الطاقة الكهربائية. أعلنت تويوتا أنها تسير على الطريق الصحيح لبدء إنتاج بطاريات الحالة الصلبة في عام 2027 أو 2028، وفقاً لما ورد في تقرير لـ InsideEVs.",
+      "في حين خفضت العديد من الشركات الاستثمار في السيارات الكهربائية وسط تحول تفضيلات المشترين نحو السيارات الهجينة، حافظت تويوتا على إيمانها بالمستقبل الكهربائي. وخلال فعالية يوم تكنولوجيا تويوتا 2026، أكدت الشركة أن مشروع بطاريات الحالة الصلبة الذي أُعلن عنه لأول مرة في 2023 يقترب من خطوط الإنتاج.",
+      "تعتمد معظم السيارات الكهربائية حالياً على بطاريات فوسفات حديد الليثيوم (LFP) التي شهدت تحولات جذرية لتحسين الشحن والمدى. ومع ذلك، تستهدف بطاريات الحالة الصلبة التفوق على هذه التقنية بتقديم مدى يتجاوز 621 ميلاً للجيل الأول، مع قدرة شحن من 10% إلى 80% في غضون 10 دقائق فقط، فضلاً عن كونها أخف وزناً وأكثر كفاءة في درجات الحرارة المتطرفة.",
+      "من المخطط أن يقدم الجيل الثاني من هذه البطاريات مدى يتجاوز 745 ميلاً بعد عام 2028. إذا تمكنت تويوتا من الالتزام بهذا الجدول الزمني، فقد تصبح أول صانع سيارات يطرح بطاريات الحالة الصلبة تجارياً في خطوط الإنتاج، متجاوزة بذلك المنافسة المحتدمة في السوق الصيني.",
+      "على الرغم من الطموحات الكبيرة، يظل هناك غموض بشأن ما إذا كانت بطاريات الحالة الصلبة ستصبح المعيار الجديد نظراً للتحسينات الكبيرة التي تطرأ باستمرار على بطاريات LFP الحالية، مما يجعل بعض الشركات تفضل البنية التحتية القائمة بدיל المغامرة في التقنية الجديدة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تأكيد تويوتا لبدء إنتاج بطاريات الحالة الصلبة في 2027 أو 2028.",
+      "الجيل الأول يستهدف مدى يتجاوز 621 ميلاً وشحن سريع خلال 10 دقائق.",
+      "الجيل الثاني المخطط له بعد 2028 يعد بمدى يتجاوز 745 ميلاً."
+    ],
+    "keyMetrics": [
+      "621 ميلاً",
+      "10 دقائق",
+      "745 ميلاً"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "official",
+    "stage": "production",
+    "tier": "A",
+    "importanceScore": 9,
+    "priorityScore": 14,
+    "regionIds": [
+      "world",
+      "usa",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "toyota"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/3980ae79-bc0e-4760-a33a-fdbf9e70f576.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/3980ae79-bc0e-4760-a33a-fdbf9e70f576.jpg"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/news/a74805967/toyota-solid-state-batteries-on-track-2027-2028/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2026-12-28T23:08:57+00:00",
+    "fetchedAt": "2026-12-31T02:46:32.566062+00:00",
+    "extraSources": []
+  },
+  {
     "id": "39e8bac3ece0536c",
     "titleAr": "ثلاثي بورشه الخارق بلون برتقالي فريد يتجه إلى المزادات",
     "titleOriginal": "This Trio Of Porsche Halo Cars Are A Little Late For Halloween",
@@ -3955,6 +4407,167 @@
     "extraSources": []
   },
   {
+    "id": "f243cd5a330dd99a",
+    "titleAr": "تقرير يفيد بعدم حصول شيفروليه بلايزر الكهربائية على جيل ثانٍ",
+    "titleOriginal": "Report: The Chevy Blazer EV Looks Like It Won’t Get a Second Generation",
+    "summaryAr": "تشير التقارير إلى أن شيفروليه تخطط للاكتفاء بجيل واحد من بلايزر الكهربائية بسبب تراجع المبيعات وإلغاء الإعفاء الضريبي.",
+    "aiSummaryAr": "شيفروليه تتجه لإلغاء تطوير جيل ثانٍ من بلايزر الكهربائية والتركيز على طراز إكوينوكس الكهربائي الأرخص ثمناً.",
+    "bodyParagraphsAr": [
+      "أطلقت شيفروليه هجوم واسع النطاق في قطاع السيارات الكهربائية لموديل العام 2024، حيث قدمت شاحنة سيلفرادو الكهربائية إلى جانب سيارتي الدفع الرباعي إكوينوكس وبلايزر. ومع تراجع مبيعات السيارات الكهربائية في أعقاب إلغاء الإعفاء الضريبي الفدرالي، بدأت شيفروليه في إعادة التفكير في استراتيجيتها للكهربة.",
+      "وفقاً لتقرير صادر عن موقع \"جي إم أثوريتي\"، تشير التوقعات إلى أن بلايزر الكهربائية ستكتفي بجيل واحد فقط، بينما ستعطي شيفروليه الأولوية لطراز إكوينوكس الكهربائي الأصغر حجماً والأقل تكلفة والذي سيحصل على جيل ثانٍ مرتقب.",
+      "سجلت بلايزر الكهربائية مبيعات جيدة في البداية بلغت 23,115 وحدة في 2024 ثم 22,637 وحدة في 2025، لكنها واجهت تراجعاً حاداً بنسبة 79 بالمئة خلال اللاثي الأخير وسط ظروف السوق الصعبة وغياب الدعم الضريبي.",
+      "في المقابل، أثبتت إكوينوكس الكهربائية تفوقاً ملحوظاً بفضل سعرها البدائي الذي يبدأ من 37,195 دولاراً، وهو ما يقل بأكثر من 10,000 دولار عن سعر بلايزر، مما جعلها الخيار الأفضل مبيعاً للشركة في هذه الفئة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تقارير عن الاكتفاء بجيل واحد من شيفروليه بلايزر الكهربائية.",
+      "تركيز شيفروليه على تطوير الجيل الثاني من إكوينوكس الكهربائية.",
+      "تراجع مبيعات بلايزر بنسبة 79 بالمئة خلال العام الحالي."
+    ],
+    "keyMetrics": [
+      "$37,195",
+      "23,115 وحدة"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 6,
+    "regionIds": [
+      "world",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/2024-chevrolet-blazer-ev-rs-awd-269-672cd5a1bad1b.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/2024-chevrolet-blazer-ev-rs-awd-269-672cd5a1bad1b.jpg"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/news/a74805278/chevy-blazer-ev-not-getting-second-generation/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2026-12-28T19:53:55+00:00",
+    "fetchedAt": "2026-12-31T02:51:27.737207+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "0ec6b98bc598a256",
+    "titleAr": "قائمة القراءة الشتوية لعشاق السيارات: كتب ومذكرات ملهمة",
+    "titleOriginal": "What Car Books We’re Reading Over the Holidays",
+    "summaryAr": "نستعرض أبرز كتب ومذكرات السيارات التي تجمع بين تاريخ السباقات، الثقافة العريضة، وسير الشخصيات الملهمة ليقضي عشاق السيارات أوقاتاً ممتعة بعيداً عن الطرقات الباردة.",
+    "aiSummaryAr": "تتنوع ترشيحات القراءة الشتوية لفريق محرري السيارات بين مذكرات السائقة سوزي وولف، وتاريخ السباقات الخطير في ستينيات القرن الماضي، وموسوعة سيارات جنوب كاليفورنيا.",
+    "bodyParagraphsAr": [
+      "بينما يفضل البعض التزلج في هذه الأوقات من العام، يختار عشاق السيارات قضاء عطلاتهم على الأريكة برفقة كتاب سيصطحبهم في رحلة ممتعة وآمنة. يستعرض فريق التحرير قائمة قراءاتهم الشتوية المفضلة المليئة بالقصص والذكريات ذات الصلة الوثيقة بعالم المحركات.",
+      "تتضمن القائمة مذكرات سوزي وولف لعام 2026 التي تستعرض طفولتها كمتسابقة كارتing، والحادث الذي كاد أن ينهي مسيرتها في سيارات العجلات المفتوحة، وصولاً إلى تعافيها وعودتها للمضمار كمتسابقة مصنع وتوليها إدارة F1 Academy لتسليط الضوء على المواهب النسائية.",
+      "يتناول الكتاب الآخر الحقبة الخطيرة والمليئة بالتحديات لسباقات السيارات بين عامي 1964 و1974، والتي شهدت تطوراً هائلاً في السرعات ووقوع حوادث مميتة، مستعرضاً الشهادات الحية والتقنية التي ساهمت في جعل الرياضة أكثر أماناً.",
+      "كما تضم الترشيحات موسوعة شاملة لسيارات جنوب كاليفورنيا من عام 1896 وحتى 2026، إلى جانب كتاب يوثق تاريخ وكالة غالفورد فورد في لوس أنجلوس، وقصصاً ملهمة موجهة للأطفال مثل كتاب الفتاة الكرتونية وسائقة إندي كار كاثرين ليج.",
+      "تختتم القائمة بروايات رومانسية مستوحاة من أجواء السباقات مثل كتاب الرالي الذي يروي مغامرة عبر أوروبا، فضلاً عن كتب جماهيرية تستعرض أسرار سيارات سكايلاين المحظورة وأعمال الفنانةايلينا شير."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "مذكرات سوزي وولف لعام 2026 وتسليط الضوء على F1 Academy",
+      "موسوعة توثق تاريخ صناعة السيارات في جنوب كاليفورنيا حتى 2026",
+      "كتب وروايات جديدة مستوحاة من عالم سباقات السيارات والراليات"
+    ],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "C",
+    "importanceScore": 4,
+    "priorityScore": 6,
+    "regionIds": [
+      "world",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/4f45bb9a-a63b-4adc-97dc-edf61e9368bf.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/4f45bb9a-a63b-4adc-97dc-edf61e9368bf.jpg"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/features/a74764946/car-books-holiday-reading/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2026-12-28T18:00:00+00:00",
+    "fetchedAt": "2026-12-31T02:51:39.743442+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "b32369b555aca006",
+    "titleAr": "أبرز السيارات المستقبلية التي تستحق الانتظار حتى عام 2031",
+    "titleOriginal": "Future Cars Worth Waiting For: 2027–2031",
+    "summaryAr": "نظرة شاملة على أحدث سيارات المستقبل، من الجيل القادم لألفا روميو ستيلفيو وأودي الرياضية الكهربائية، وصولاً إلى عودة شيفروليه كامارو ومحركات هيمي V-8.",
+    "aiSummaryAr": "تستعد كبرى الشركات العالمية لطرازات منتظرة تشمل ألفا روميو ستيلفيو الهجين والكهربائي، وأودي الرياضية المستوحاة من Concept C، وعودة محركات V-8 لسيارات دودج وشيفروليه.",
+    "bodyParagraphsAr": [
+      "رغم تسارع وتيرة التقنية والتسليم الفوري، إلا أن بعض السيارات المميزة تستغرق وقتاً طويلاً لتصل إلى صالات العرض، وهي طرازات تستحق الانتظار نظراً لقيمتها الكبيرة في عالم صناعة السيارات.",
+      "يخضع الجيل الثاني من ألفا روميو ستيلفيو لإعادة تصميم شاملة لينتقل إلى منصة STLA Large مع خيارات محركات هجين أو كهربائية بالكامل، إضافة إلى نسخة كوادريفوليو المحتملة المزودة بمحرك هوريكان المزدوج التوربو.",
+      "تخطط أودي لإطلاق سيارة رياضية كهربائية جديدة مستوحاة من النموذج المفهوم Concept C، لتكون خلفاً لـ TT و R8 بسعر يقترب من 100,000 دولار، بينما تستعد بي إم دبليو لتقديم النسخة الكهربائية i3 وإصدار M3 رباعي المحركات.",
+      "وفي مفارقة لافتة، تعود شيفروليه كامارو لطراز عام 2029 بخيارات ثنائية أو رباعية الأبواب ومحرك توربو رباعي أو V-8 بسعة 6.7 لتر وبقوة 535 حصاناً، إلى جانب عودة محركات هيمي V-8 تحت غطاء دودج تشارجر.",
+      "تستعد دودج أيضاً لإطلاق سيارتها الرياضية الرائدة الجديدة الكوبرهيد 'Copperhead' التي توصف بأنها سيارة 'هايبر-مسل كار' ذات تصميم دراماتيكي مستوحى من أوجه التعاون ضمن مجموعة ستيلانتس."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "تأجيل الجيل الجديد من ألفا روميو ستيلفيو لعام 2028 مع خيارات كهربائية",
+      "أودي تخطط لإطلاق سيارة رياضية كهربائية جديدة كبديلة لـ TT و R8",
+      "عودة شيفروليه كامارو لطراز 2029 ومحركات هيمي V-8 لدودج تشارجر"
+    ],
+    "keyMetrics": [
+      "535 hp",
+      "6.7-liter"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 9,
+    "priorityScore": 6,
+    "regionIds": [
+      "world",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/ad07bef7-118b-4619-a260-a2f9459d5194.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/ad07bef7-118b-4619-a260-a2f9459d5194.jpg"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/features/g28985154/future-cars/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2026-12-28T17:21:34+00:00",
+    "fetchedAt": "2026-12-31T02:51:39.743656+00:00",
+    "extraSources": []
+  },
+  {
     "id": "bf116e350a6cef52",
     "titleAr": "دشن الجبر التجارية كيا سبورتاج 2027 فيس ليفت في السعودية",
     "titleOriginal": "الجبر التجارية تدشن كيا سبورتاج 2027 فيس ليفت بتحديثات جديدة وخيارين للمحركات “صور ومواصفات وأسعار”",
@@ -4008,631 +4621,6 @@
     "isBackfill": true,
     "publishedAt": "2026-12-28T16:59:52+00:00",
     "fetchedAt": "2026-12-30T20:07:12.879118+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "b5346dab75259a82",
-    "titleAr": "ميتسوبيشي تدرس محركات 6 سلندر ونسخة هايبرد لباجيرو الجديدة",
-    "titleOriginal": "ميتسوبيشي باجيرو الجديدة قد تحصل على محركات 6 سلندر وهايبرد لتوسيع انتشارها العالمي",
-    "summaryAr": "تجاوزت طلبات ميتسوبيشي باجيرو الجديدة 13 ألف طلب عالمياً، وتدرس الشركة إضافة محركات هايبرد وبنزين سداسية الأسطوانات لتوسيع انتشارها.",
-    "aiSummaryAr": "تخطت ميتسوبيشي مستهدفات مبيعات باجيرو وتدرس تقديم خيارات دفع هجينة ومحركات بنزين لتجاوز قيود محركات الديزل في الأسواق العالمية.",
-    "bodyParagraphsAr": [
-      "تجاوزت شركة ميتسوبيشي مستهدفاتها الأولية لمبيعات الجيل الجديد من باجيرو، مسجلة أكثر من 13 ألف طلب شراء عالمياً مقارنة بالهدف البالغ 10 ألف طلب بحلول نهاية العام المالي في 31 مارس 2027، وسط إشادة بالفخامة والقدرات العالية على الطرق الوعرة.",
-      "اقتصار خيارات باجيرو الحالية على محرك ديزل تيربو سعة 2.4 لتر بقوة 201 حصان وعزم 480 نيوتن متر يحد من فرص انتشارها في الولايات المتحدة وأوروبا، مما دفع الشركة لدراسة محركات بديلة تلبي متطلبات تلك الأسواق التنظيمية وتفضيلات العملاء.",
-      "كشف كاورو ساواسي، كبار مهندسي ميتسوبيشي، عن دراسة تطوير نسخة هايبرد قابلة للشحن مع الحفاظ على نظام الدفع الرباعي الميكانيكي التقليدي، لضمان استمرار الأداء الموثوق تحت ظروف التضاريس الوعرة والأحمال المرتفعة دون تراجع في قوة المحركات.",
-      "تدرس الشركة إمكانية توفير محرك بنزين سداسي الأسطوانات لتعزيز جاذبية السيارة في الأسواق الخليجية وفتح الباب لعودتها للسوق الأمريكي باسم مونتيرو، مع احتمالية التعاون مع نيسان للاستفادة من محرك V6 سعة 3.8 لتر بقوة 316 حصاناً."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "تخطيز طلبات باجيرو الجديدة حاجز 13 ألف طلب عالمياً.",
-      "دراسة تقديم نسخة هايبرد ومحرك بنزين V6 لتوسيع الانتشار العالمي.",
-      "التمسك بنظام الدفع الرباعي الميكانيكي لضمان الاعتمادية في الطرق الوعرة."
-    ],
-    "keyMetrics": [
-      "13,000 طلب",
-      "2.4 لتر",
-      "201 حصان"
-    ],
-    "specsTable": [],
-    "categoryId": "new_cars",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 54,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "mitsubishi"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/2027-mitsubishi-montero-pajero-e-1.jpg",
-    "galleryImages": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/mitsubishi-pajero.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/2027-mitsubishi-montero-pajero-i.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/2027-mitsubishi-pajero.jpg"
-    ],
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/2027-mitsubishi-montero-pajero-e-1.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/mitsubishi-pajero.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/2027-mitsubishi-montero-pajero-i.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/2027-mitsubishi-pajero.jpg"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d9%85%d9%8a%d8%aa%d8%b3%d9%88%d8%a8%d9%8a%d8%b4%d9%8a-%d8%a8%d8%a7%d8%ac%d9%8a%d8%b1%d9%88-6/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-28T15:52:50+00:00",
-    "fetchedAt": "2026-12-30T20:07:12.878925+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "27fd68518055c0b8",
-    "titleAr": "تجربة قيادة لاند روفر ديفندر أوكتا بقوة 626 حصاناً: توحش على الأسفلت والطرق الوعرة",
-    "titleOriginal": "626bhp, £145k, 18mpg: two months in the mad Defender Octa",
-    "summaryAr": "تجربة مطولة لسيارة لاند روفر ديفندر أوكتا الأقوى في التاريخ بقوة 626 حصاناً وسعر 145 ألف إسترليني. تستعرض التجربة تناقضات القيادة اليومية بين الأداء الخارق والتعامل مع حجم السيارة الضخم.",
-    "aiSummaryAr": "تعتبر ديفندر أوكتا أشرس نسخة أنتجتها لاند روفر حتى الآن، حيث تقدم أرقام أداء راديكالية بقوة 626 حصاناً. تكشف التجربة الحية عن مزيج فريد من القدرات الهائلة على الطرق الوعرة وشخصية رياضية مجنونة على الأسفلت.",
-    "whatsNewAr": [
-      "ماذا حدث؟ تقييم شامل بعد شهرين من قيادة ديفندر أوكتا الخارقة.",
-      "ما الجديد؟ تسليط الضوء على قدرات المحرك بقوة 626 حصاناً وتحديات الاستخدام اليومي."
-    ],
-    "keyMetrics": [
-      "626 bhp",
-      "£145k",
-      "18 mpg"
-    ],
-    "categoryId": "reviews",
-    "reportType": "review",
-    "stage": "none",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 58,
-    "regionIds": [
-      "world",
-      "europe",
-      "uk"
-    ],
-    "countryCode": "GB",
-    "countryAr": "المملكة المتحدة",
-    "brandIds": [
-      "land-rover"
-    ],
-    "tunerIds": [
-      "mercedes-amg"
-    ],
-    "carIds": [
-      "bmw-x5m",
-      "porsche-911-gt3",
-      "porsche-911-gt3rs"
-    ],
-    "imageUrl": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/octa-long-term-test-070_0.jpg?itok=VdwhOa4d",
-    "galleryUrls": [
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/octa-long-term-test-070_0.jpg?itok=VdwhOa4d",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/octa-long-term-test-046.jpg?itok=N6D9BJhK",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/octa-long-term-test-040.jpg?itok=m0HySGZS",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/octa-long-term-test-069.jpg?itok=G_NjqZHP"
-    ],
-    "sourceName": "Autocar",
-    "sourceUrl": "https://www.autocar.co.uk/car-news/features/626bhp-%C2%A3145k-18mpg-two-months-mad-defender-octa",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-28T10:00:00+00:00",
-    "fetchedAt": "2026-12-30T14:34:49.145619+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "61e9d0af1ee91f30",
-    "titleAr": "التفاصيل الصارمة لشراء سيارة بوغاتي توربيون الحصرية",
-    "titleOriginal": "Inside Bugatti Mayfair: why you can’t just buy a £3.8m Tourbillon",
-    "summaryAr": "شراء سيارة بوغاتي توربيون التي يبلغ سعرها 3.8 مليون جنيه استرليني ليس بالأمر السهل ويتطلب شروطاً صارمة.",
-    "aiSummaryAr": "تضع بوغاتي شروطاً صارمة واختبارات ولاء لعميل توربيون الجدد تشمل امتلاك سيارات سابقة.",
-    "bodyParagraphsAr": [
-      "يقع صالة عرض بوغاتي في حي مايفير بلندن خلف باب زجاجي غير لامع، وشهدت الصالة تجديداً شاملاً بالتزامن مع وصول طراز توربيون المزود بمحرك V16 سعة 8.4 لتر وسرعة قصوى تصل إلى 277 ميل في الساعة.",
-      "يؤكد أليكس بلوكس، رئيس قسم خدمات ما بعد البيع، أن الإنتاج يقتصر على 250 نسخة فقط من توربيون طوال فترة إنتاج السيارة التي تستغرق ثلاث سنوات، وذلك لحماية قيمتها المستقبلية وعدم زيادة حجم الإنتاج رغم الطلب الهائل.",
-      "يوضح جاك ميلار، مدير علامة بوغاتي في لندن، أن العملاء الجدد، وهم غالباً في أوائل إلى منتصف الثلاثينات من العمر، يتم تشجيعهم على تجربة العلامة التجارية أولاً عن طريق شراء طراز فيرون أو تشيرون مستعمل عبر شبكة الوكلاء.",
-      "تتطلب مشاريع بوغاتي الخاصة مثل سيارات Solitaire تعاوناً عميقاً وعلاقة طويلة الأمد مع العلامة التجارية، حيث لا يعتمد الأمر على توفر الأموال وحدها بل على الاندماج في تاريخ بوغاتي."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "إنتاج 250 نسخة فقط من طراز توربيون حصرياً.",
-      "اختبارات ولاء للمشترين الجدد تتضمن اقتناء موديلات سابقة.",
-      "فترة تسليم تستغرق عادة ثلاثة سنوات من تاريخ التخصيص."
-    ],
-    "keyMetrics": [
-      "£3.8m",
-      "277 mph",
-      "250 نسخة"
-    ],
-    "specsTable": [],
-    "categoryId": "supercars",
-    "reportType": "news",
-    "stage": "orders",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 92,
-    "regionIds": [
-      "world",
-      "europe",
-      "uk"
-    ],
-    "countryCode": "GB",
-    "countryAr": "بريطانيا",
-    "brandIds": [
-      "bugatti",
-      "porsche",
-      "ferrari"
-    ],
-    "tunerIds": [],
-    "carIds": [
-      "bugatti-tourbillon"
-    ],
-    "imageUrl": null,
-    "galleryImages": [],
-    "galleryUrls": [],
-    "sourceName": "Autocar",
-    "sourceUrl": "https://www.autocar.co.uk/car-news/features/inside-bugatti-mayfair-why-you-can%E2%80%99t-just-buy-%C2%A338m-tourbillon",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-28T07:00:00+00:00",
-    "fetchedAt": "2026-12-30T20:02:02.608137+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "fa2cc9a96cf001ed",
-    "titleAr": "أبرز سيارات عام 2026: تجارب القيادة الأكثر إثارة وفقاً لفريق أوتوكار",
-    "titleOriginal": "Autocar's star cars of 2026: The best machines we've driven this year",
-    "summaryAr": "نظرة على أبرز السيارات التي قادها فريق أوتوكار خلال العام، وتضم طرازات مميزة مثل ويلز فيرتيج وبورشه وكوبرا رافال ودودج تشارجر.",
-    "aiSummaryAr": "فريق أوتوكار يختار أبرز السيارات التي تم اختبارها في عام 2026، مسلطاً الضوء على متعة القيادة والتفرد الهندسي للطرازات الرياضية والكهربائية.",
-    "bodyParagraphsAr": [
-      "شهدت الأشهر الـ 12 الماضية العديد من المحطات البارزة في عالم السيارات، حيث قام فريق أوتوكار بتجربة مجموعة واسعة من السيارات لتحديد المفضلة لديهم.",
-      "تعتبر سيارات مثل ويلز فيرتيج بوري تجسيداً لشغف عشاق السيارات، حيث تم تطوير سيارة رياضية يقل وزنها عن 1000 كجم بمحرك مميز وناقل حركة يدوي، وهو إنجاز يستحق التقدير في ظل الظروف الصعبة الحالية.",
-      "من جهة أخرى، تمثل كوبرا رافال إنجازاً مهماً كسيارة كهربائية بالكامل تعيد إحياء فئة السيارات الصغيرة بروح رياضية وعملية وتصميم تقني متطور يمهد الطريق لعدة طرازات ضمن مجموعة فولكس فاجن.",
-      "وفي السياق ذاته، تقدم دودج تشارجر الجديدة مزيجاً فريداً من المتعة والإثارة النفسية، مع تصميم أنيق ومحرك بست أسطوانات مستقيمة، وقد أُعلن مؤخراً عن بدء الاستيراد الرسمي لها في المملكة المتحدة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "تسليط الضوء على سيارة ويلز فيرتيج بوري الخفيفة ذات الناقل اليدوي.",
-      "إبراز دور كوبرا رافال كسيارة كهربائية عملية تجمع بين الأداء والتقنية.",
-      "تأكيد وصول دودج تشارجر الجديدة إلى الأسواق البريطانية رسمياً."
-    ],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "reviews",
-    "reportType": "review",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 84,
-    "regionIds": [
-      "world",
-      "europe",
-      "uk"
-    ],
-    "countryCode": "GB",
-    "countryAr": "بريطانيا",
-    "brandIds": [
-      "mercedes-benz",
-      "bmw",
-      "porsche"
-    ],
-    "tunerIds": [
-      "bmw-m"
-    ],
-    "carIds": [
-      "dodge-charger"
-    ],
-    "imageUrl": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/wells-vertige-2026-bbdc-139.jpg?itok=02NBxAOM",
-    "galleryImages": [
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/cupra-raval-2026-148_10.jpg?itok=v9OOPq1E",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/bmw-m3-cs-touring-2026-bbdc-055_10.jpg?itok=02gwdiCb",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/ioniq_7.jpg?itok=Q2-aB2Fg",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/caterham-encore-fd-21.9.26-47_5.jpg?itok=l4bYHPJu",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/guntherwerks-f26-2026-jh-36_10.jpg?itok=ZcGy5XiC",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/alpine-a290-gt-rt-2026-me-27_8.jpg?itok=WPJkA4jP"
-    ],
-    "galleryUrls": [
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/wells-vertige-2026-bbdc-139.jpg?itok=02NBxAOM",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/cupra-raval-2026-148_10.jpg?itok=v9OOPq1E",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/bmw-m3-cs-touring-2026-bbdc-055_10.jpg?itok=02gwdiCb",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/ioniq_7.jpg?itok=Q2-aB2Fg",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/caterham-encore-fd-21.9.26-47_5.jpg?itok=l4bYHPJu",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/guntherwerks-f26-2026-jh-36_10.jpg?itok=ZcGy5XiC",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/alpine-a290-gt-rt-2026-me-27_8.jpg?itok=WPJkA4jP"
-    ],
-    "sourceName": "Autocar",
-    "sourceUrl": "https://www.autocar.co.uk/car-news/new-cars/autocars-star-cars-2026-best-machines-weve-driven-year",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-28T06:00:00+00:00",
-    "fetchedAt": "2026-12-30T20:02:31.280041+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "8ef40dc35a25c88b",
-    "titleAr": "هل انتهى عصر الاستقلال؟ لماذا يضطر عمالقة السيارات للتحالف من أجل البقاء؟",
-    "titleOriginal": "“تقارير المربع” هل انتهى عصر استقلال شركات السيارات؟ لماذا يضطر كبار المنافسين للتحالف من أجل البقاء؟",
-    "summaryAr": "تواجه صناعة السيارات العالمية تحولات جذرية تدفع كبار المصنعين للتحالف وتوسيع الشراكات لمواجهة ارتفاع تكاليف التطوير.",
-    "aiSummaryAr": "تغير المعادلة الاقتصادية يجبر شركات السيارات التقليدية على الاستعانة بالتقنيات والمنصات المشتركة.",
-    "bodyParagraphsAr": [
-      "قبل أعوام قليلة، كان من الصعب تصور أن تلجأ نيسان إلى تويوتا لتزويدها بالمحركات، أو أن تعتمد مازيراتي على شركات صينية لتطوير تقنياتها المستقبلية، ولكن هذه السيناريوهات أصبحت مطروحة بقوة اليوم، في ظل تغير المعادلة الاقتصادية التي تحكم صناعة السيارات العالمية.",
-      "فخلال الأسبوع الماضي، كشفت تقارير يابانية عن محادثات مرتقبة بين تويوتا ونيسان للتعاون في مجال المحركات الهجينة، بالتزامن مع تجدد مساعي هوندا لتعزيز شراكتها مع نيسان، فيما وافقت فولفو مؤخراً على التخلي عن السيطرة على مصنعها في بلجيكا لصالح شركتها الأم جيلي.",
-      "ولا يمكن النظر إلى هذه التحركات باعتبارها مجرد محاولات لتجاوز أزمات مالية مؤقتة، إذ تعكس تحولاً أعمق في صناعة السيارات، أصبحت معه القدرة على تطوير سيارة بالكامل بصورة مستقلة رفاهية يصعب على العديد من الشركات تحمل تكلفتها.",
-      "يتعين على المصنعين اليوم الاستثمار بالتوازي في تطوير محركات البنزين والهايبرد والسيارات الكهربائية، إلى جانب البطاريات وأنظمة القيادة الذاتية والبرمجيات والذكاء الاصطناعي وبنية السيارات الإلكترونية، مما يضاعف الأعباء المالية.",
-      "وفي ظل تسارع وتيرة التطوير لدى المنافسين الصينيين وتقليص الفترات الزمنية لطرح الموديلات الجديدة، تجد الشركات التقليدية نفسها مضطرة لإنفاق أموال طائلة في فترات زمنية أقصر لمواكبة السوق."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 5,
-    "whatsNewAr": [
-      "محادثات مرتقبة بين تويوتا ونيسان للتعاون في المحركات الهجينة",
-      "تزايد الاعتماد على الشراكات والتقنيات المشتركة لمواجهة المنافسة",
-      "ضغط التكاليف وارتفاع متطلبات البرمجيات والذكاء الاصطناعي"
-    ],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "tech",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 40,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi"
-    ],
-    "countryCode": "WW",
-    "countryAr": "عالمي",
-    "brandIds": [
-      "maserati",
-      "toyota",
-      "nissan"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/nissan-patrol-front-angle-low-vi-1.jpg",
-    "galleryImages": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/rb_XPENG-New-G6_1_102-1-scaled.webp",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/2026-toyota-rav4-limited-352-68f.jpg"
-    ],
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/nissan-patrol-front-angle-low-vi-1.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/rb_XPENG-New-G6_1_102-1-scaled.webp",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/2026-toyota-rav4-limited-352-68f.jpg"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-27T21:41:51+00:00",
-    "fetchedAt": "2026-12-30T20:08:21.088906+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "8dc9c15c369c41cd",
-    "titleAr": "كارلمان كينج هي أغلى SUV في العالم بسعر يصل إلى 14.25 مليون ريال",
-    "titleOriginal": "كارلمان كينج هي أغلى SUV في العالم بسعر يصل إلى 14.25 مليون ريال",
-    "summaryAr": "المربع نت – إذا كانت رولزرويس كولينان وبنتلي بنتايجا تمثلان قمة الفخامة في عالم سيارات SUV التقليدية، فإن سيارة كارلمان كينج تنتمي إلى فئة مختلفة تماماً، إذ يصل سعرها مع التجهيزات والتعديلات الخاصة إلى 3.8 مليون دولار (14.25 مليون ريال)، لت",
-    "aiSummaryAr": "المربع نت – إذا كانت رولزرويس كولينان وبنتلي بنتايجا تمثلان قمة الفخامة في عالم سيارات SUV التقليدية، فإن سيارة كارلمان كينج تنتمي إلى فئة مختلفة تماماً، إذ يصل سعرها مع التجهيزات والتعديلات الخاصة إلى 3.8 مليون دولار (14.25 مليون ريال)، لتتفوق سعرياً على العديد من السيارات الريا",
-    "bodyParagraphsAr": [
-      "المربع نت – إذا كانت رولزرويس كولينان وبنتلي بنتايجا تمثلان قمة الفخامة في عالم سيارات SUV التقليدية، فإن سيارة كارلمان كينج تنتمي إلى فئة مختلفة تماماً، إذ يصل سعرها مع التجهيزات والتعديلات الخاصة إلى 3.8 مليون دولار (14.25 مليون ريال)، لتتفوق سعرياً على العديد من السيارات الرياضية الخارقة محدودة الإنتاج.",
-      "وظهرت السيارة للمرة الأولى في 2016 بسعر أساسي يبلغ نحو 1.9 مليون دولار (7.12 مليون ريال)، مع إمكانية مضاعفة هذا السعر تقريباً وفقاً لمستويات التخصيص والتدريع والتجهيزات الفاخرة التي يطلبها العميل.",
-      "ورغم تصنيع السيارة يدوياً في إيطاليا وتطوير تصميمها على يد المصمم الإيطالي لوتشيانو دامبروزيو بالتعاون مع فريق أوروبي، فإن المشروع يقف خلفه اسم صيني، وهو شركة IAT Automobile Technology المتخصصة في تصميم وتطوير السيارات وتصنيع مكوناتها، ومقرها العاصمة الصينية بكين.",
-      "استلهم مصممو كارلمان كينج خطوطها الخارجية من الطائرات العسكرية الشبحية، وعلى رأسها طائرة F-117 Nighthawk الأمريكية، إذ حصلت السيارة على هيكل خارجي مصنوع من ألياف الكربون بزوايا هندسية حادة وأسطح متعددة الأوجه، بعيداً عن الخطوط الانسيابية المعتادة في السيارات الفاخرة.",
-      "ومن أغرب تفاصيل التصميم عدم تماثل جانبي السيارة، إذ تأتي ببابين على الجانب الأيمن وباب واحد فقط على الجانب الأيسر، كما يمكن للعملاء طلب نسخة مصفحة مزودة بتجهيزات خاصة للحماية من المقذوفات.",
-      "تستند كارلمان كينج إلى المنصة الهندسية لشاحنة فورد F-550 المخصصة للأعمال الشاقة، وتستعين بمحرك فورد Triton V10 سعة 6.8 لتر بقوة تقدر بنحو 420 حصان، متصل بناقل حركة أوتوماتيكي من 6 سرعات."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "latest",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 64,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi"
-    ],
-    "countryCode": "SA",
-    "countryAr": "السعودية",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/karlmann-king-1-1.jpg",
-    "galleryImages": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/article-52ff2b0b-75f7-4def-8f5c-2-1.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/article-52ff2b0b-75f7-4def-8f5c.jpg"
-    ],
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/karlmann-king-1-1.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/article-52ff2b0b-75f7-4def-8f5c-2-1.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/article-52ff2b0b-75f7-4def-8f5c.jpg"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d9%83%d8%a7%d8%b1%d9%84%d9%85%d8%a7%d9%86-%d9%83%d9%8a%d9%86%d8%ac/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": false,
-    "isBackfill": true,
-    "publishedAt": "2026-12-27T11:36:00+00:00",
-    "fetchedAt": "2026-12-30T20:05:57.926746+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "fc304dbc53ff4b0d",
-    "titleAr": "كاديلاك إسكاليد SXR المعدلة بقوة 1000 حصان من Specialty Vehicle Engineering",
-    "titleOriginal": "كاديلاك إسكاليد 2027 تحصل على تعديلات جديدة ترفع قوتها إلى 1000 حصان",
-    "summaryAr": "كشفت شركة التعديلات الأمريكية Specialty Vehicle Engineering عن حزمة SXR لموديل كاديلاك إسكاليد 2027، لترفع قوتها الميكانيكية حتى 1000 حصان بإنتاج يقتصر على 50 نسخة.",
-    "aiSummaryAr": "تأتي إسكاليد SXR بخيارين للمحركات يولد أولهما 800 حصان ويصل الثاني إلى 1000 حصان عبر تعديلات هندسية شاملة تشمل السوبرتشارجر.",
-    "bodyParagraphsAr": [
-      "كشفت شركة التعديلات الأمريكية Specialty Vehicle Engineering عن حزمة تعديلات ميكانيكية جديدة تحمل اسم SXR مخصصة لموديل كاديلاك إسكاليد 2027، بهدف رفع قوة محركها ثماني الأسطوانات إلى مستويات استثنائية.",
-      "تعتزم الشركة إنتاج 50 نسخة فقط من هذه النسخة المعدلة مع إتاحتها للشراء عبر وكلاء كاديلاك، وتوفيرها لموديلات إسكاليد القياسية وإسكاليد ESV طويلة قاعدة العجلات بخيارات الدفع الثنائي والرباعي.",
-      "تعتمد النسخة الأولى من التعديلات على محرك V8 سعة 6.2 لتر بالتنفس الطبيعي مع سوبرتشارجر عالي الأداء ومكابس وعمود مرفقي مطروقين لتوليد 800 حصان، بينما تحظى النسخة الأقوى بمحرك تمت زيادة سعته إلى 6.8 لتر لتصل قوته إلى 1000 حصان.",
-      "لم تقتصر التعديلات على زيادة القوة فحسب، بل شملت تحسين سلاسة الاستجابة في القيادة اليومية عبر نظام تحكم إلكتروني في ضغط الشحن، ونظام تشغيل مستقل للسوبرتشارجر بسير ذي مساحة تلامس أكبر بنسبة 33% للحد من الانزلاق.",
-      "تميزت المقصورة والجهة الخارجية بلمسات حصرية شملت جنوط خاصة وشعارات SXR مطرزة على مساند الرأس وفرش الأرضية، إلى جانب لوحة مرقمة على الطبلون ومفتاحين يحملان الرقم التسلسلي للسيارة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "حزمة تعديلات SXR ترفع قوة إسكاليد إلى 1000 حصان",
-      "إنتاج محدود يقتصر على 50 نسخة فقط لجميع الخيارات",
-      "توفر خيارين للمحركات بقوة 800 و1000 حصان"
-    ],
-    "keyMetrics": [
-      "1000 حصان",
-      "800 حصان",
-      "50 نسخة"
-    ],
-    "specsTable": [],
-    "categoryId": "tuning",
-    "reportType": "tuning",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 8,
-    "priorityScore": 85,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi",
-      "usa"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "cadillac"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/sve-2027-sxr-series-cadillac-esc-1-1.jpg",
-    "galleryImages": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/sve-2027-sxr-series-cadillac-esc-3.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/sve-2027-sxr-series-cadillac-esc-2.jpg"
-    ],
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/sve-2027-sxr-series-cadillac-esc-1-1.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/sve-2027-sxr-series-cadillac-esc-3.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/sve-2027-sxr-series-cadillac-esc-2.jpg"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d9%83%d8%a7%d8%af%d9%8a%d9%84%d8%a7%d9%83-%d8%a5%d8%b3%d9%83%d8%a7%d9%84%d9%8a%d8%af-3/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-27T10:33:00+00:00",
-    "fetchedAt": "2026-12-30T20:02:18.332573+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "bf2e85c6df603379",
-    "titleAr": "كييمي أنتونيلي يصدم عالم الفورمولا 1 ويحطم الأرقام القياسية",
-    "titleOriginal": "How Kimi Antonelli shocked the F1 world in 2026",
-    "summaryAr": "المراهق كييمي أنتونيلي يحقق إنجازاً تاريخياً ويهيمن مع مرسيدس في موسم 2026.",
-    "aiSummaryAr": "تتويج أنتونيلي كأصغر بطل في تاريخ فورمولا 1 وسط تغيرات تقنية واسعة ومنافسة شرسة.",
-    "bodyParagraphsAr": [
-      "لم يكن أحد يرى هذا القادم، فمع بداية التعديلات الكبيرة لللوائح التقنية هذا العام، كانت التوقعات تشير إلى عيادة مرسيدس-أيه إم جي وتصدر جورج راسل، لكن الشاب المراهق كييمي أنتونيلي وجد إيقاعه المذهل ليحقق فوزه الأول في الصين ثم أربعة انتصارات متتالية.",
-      "أصبح أنتونيلي أصغر بطل على الإطلاق عندما حسم اللقب باحتلال المركز الثالث في المكسيك وهو في العشرين من عمره فقط، محطماً الرقم القياسي السابق لسيباستيان فيتل بأكثر من ثلاث سنوات، ليثبت صحة رهان رئيس الفريق توتو وولف.",
-      "وفي المقابل، شهد الموسم عودة لويس هاميلتون بمنصة الترتيب وفوزه الأول باللون الأحمر مع فيراري في برشلونة مستفيداً من سيارة الأمان الافتراضية، بينما عانى ماكس فرستابن في البداية مع اللوائح الجديدة قبل أن يستعيد ريد بول إيقاعه بدعم من فورد.",
-      "ورغم الإثارة الكبيرة على حلبات السباق، واجهت السيارات الجديدة انتقادات حادة بسبب الانقسام بين الطاقة الكهربائية والاحتراق الداخلي، وهو ما يتوقع أن تعيد الفورمولا 1 النظر فيه خلال بقية العقد."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "تتويج كييمي أنتونيلي كأصغر بطل في تاريخ فورمولا 1",
-      "فوز لويس هاميلتون الأول مع فريق فيراري في برشلونة",
-      "عودة ريد بول للمنافسة بقوة بدعم محركات فورد"
-    ],
-    "keyMetrics": [
-      "20 عاماً"
-    ],
-    "specsTable": [],
-    "categoryId": "racing",
-    "reportType": "review",
-    "stage": "none",
-    "tier": "A",
-    "importanceScore": 9,
-    "priorityScore": 112,
-    "regionIds": [
-      "world",
-      "europe",
-      "uk"
-    ],
-    "countryCode": "WW",
-    "countryAr": "عالمي",
-    "brandIds": [
-      "mercedes-benz",
-      "bmw",
-      "porsche"
-    ],
-    "tunerIds": [
-      "mercedes-amg"
-    ],
-    "carIds": [],
-    "imageUrl": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/m647661_f1_mexico_city_grand_prix_2026_1.jpg?itok=Ce_4nA63",
-    "galleryImages": [
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/sutton-0h5a8173.jpg?itok=WlJqZa9y",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/85937-tjm2613ju376.jpg?itok=XhZmeUG1",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/m26_2119_a3_rgb.jpg?itok=A_BgEYbB",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/m26_0176_a3_rgb_1.jpg?itok=bP_iFiS3"
-    ],
-    "galleryUrls": [
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/m647661_f1_mexico_city_grand_prix_2026_1.jpg?itok=Ce_4nA63",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/sutton-0h5a8173.jpg?itok=WlJqZa9y",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/85937-tjm2613ju376.jpg?itok=XhZmeUG1",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/m26_2119_a3_rgb.jpg?itok=A_BgEYbB",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/m26_0176_a3_rgb_1.jpg?itok=bP_iFiS3"
-    ],
-    "sourceName": "Autocar",
-    "sourceUrl": "https://www.autocar.co.uk/car-news/motorsport/how-kimi-antonelli-shocked-f1-world-2026",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-27T07:00:00+00:00",
-    "fetchedAt": "2026-12-30T19:58:49.334814+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "6d0e3bcb813e2ec2",
-    "titleAr": "تعديلات جديدة من دايركت كనెكشن لمنح دودج تشارجر سكات باك صوتاً جهورياً",
-    "titleOriginal": "If You Think the Hurricane Is Too Quiet, Dodge’s Direct Connection Has a Solution",
-    "summaryAr": "كشفت شركة دودج عن حزمة تعديلات جديدة من قسم دايركت كనెكشن تتضمن نظام سحب هواء ونظام عادم رياضي لتعزيز صوت محرك هوريكان سداسي الأسطوانات.",
-    "aiSummaryAr": "تقديم نظام عادم ونظام سحب هواء جديدين لدودج تشارجر سكات باك لرفع حدة وقوة صوت محرك هوريكان المطور.",
-    "bodyParagraphsAr": [
-      "يأتي محرك هوريكان سداسي الأسطوانات سعة 3.0 لتر في دودج تشارجر سكات باك بأداء سلس وعزم دوران قوي وقوة حصانية تفوق محرك V-8 السابق سعة 6.4 لتر، إلا أن صوته الهادئ دفع قسم دايركت كనెكشن التابع لدودج لتقديم حلول تمنح السيارة صوتاً خارجياً أكثر صخباً.",
-      "تتضمن التعديلات نظام سحب هواء بارد يبلغ سعره 995 دولاراً ونظام عادم ثنائي الأنابيب كات-باك يبلغ سعره 3399 دولاراً، حيث صُمم نظام السحب ليكون أقل تقييداً بنسبة 18.5 بالمئة مقارنة بالنظام القياسي، بينما يضيف العادم 20 حصاناً و26 رطلاً قدمًا من عزم الدوران.",
-      "يعتمد نظام السحب على صندوق هواء بديل مع فلتر مخروطي ورقي، وعلى الرغم من مظهره المميز عند فتح الغطاء، إلا أن التأثير الأكبر يظهر بوضوح من خلال نظام العادم المصمم بالشراكة مع ماجنافلو والذي يزود السيارة بأنابيب قطرها ثلاث إلى أربع بوصات.",
-      "يحافظ النظام الجديد على الصمامات المصنعيه مما يتيح للسيارة الهدوء النسبي عند القيادة بهدوء، ولكن الضغط على دواسة الوقود يطلق صوتاً قوياً للغاية يناسب تطلعات عشاق القوة والصوت الصاخب في سيارات تشارجر."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "إطلاق نظام سحب هواء بارد غير مقيد بنسبة 18.5 بالمئة.",
-      "توفير نظام عادم رياضي يضيف 20 حصاناً و26 رطلاً قدمًا من عزم الدوران.",
-      "الاعتماد على أنابيب عادم قطرها 3 إلى 4 بوصات مطورة بالشراكة مع ماجنافلو."
-    ],
-    "keyMetrics": [
-      "550 hp",
-      "20 hp",
-      "26 lb-ft"
-    ],
-    "specsTable": [],
-    "categoryId": "tuning",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 55,
-    "regionIds": [
-      "world",
-      "usa"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "dodge"
-    ],
-    "tunerIds": [],
-    "carIds": [
-      "dodge-charger"
-    ],
-    "imageUrl": null,
-    "galleryImages": [],
-    "galleryUrls": [],
-    "sourceName": "Car and Driver",
-    "sourceUrl": "https://www.caranddriver.com/features/a74700166/dodge-charger-scat-pack-direct-connection-sound-aftermarket/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-26T18:00:00+00:00",
-    "fetchedAt": "2026-12-30T20:06:58.456638+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "d9cf4314a42a5465",
-    "titleAr": "فولكس فاجن جولف الجيل الثامن كنز المستعمل",
-    "titleOriginal": "All the car you'll ever need? Pick up a Volkswagen Golf Mk8 from £9k",
-    "summaryAr": "تتوفر فولكس فاجن جولف الجيل الثامن في سوق السيارات المستعملة بأسعار تبدأ من 9000 جنيه إسترليني.",
-    "aiSummaryAr": "فرصة شراء فولكس فاجن جولف مستعملة بحالة ممتازة وبأسعار تنافسية تبدأ من 9000 إسترليني مع خيارات محركات متعددة.",
-    "bodyParagraphsAr": [
-      "تعتبر سيارة فولكس فاجن جولف الهاتشباك خياراً رئيسياً في مشهد السيارات منذ إطلاقها قبل اثنتين وخسين عاماً، وقد حقق الجيل الثامن الحالي نجاحاً كبيراً في مبيعات السيارات الجديدة، ويستمر هذا النجاح مع نسخة الفيس ليفت المعروفة بـ Mk8.5 والتي تم تقديمها في عام 2024، مما يوفر للمشترين اليوم خيارات واسعة وبأسعار معقولة.",
-      "يمكن للمشترين العثور على آلاف سيارات جولف من الجيلين الثامن والمحدث بأسعار تتراوح بين 9000 جنيه إسترليني للنسخ ذات المسافات الطويلة بمحرك 1.0 لتر TSI، وصولاً إلى 24000 جنيه إسترليني للنسخ منخفضة المسافات بمحرك 1.5 لتر eTSI هجين خفيف بقوة 148 حصاناً مع ناقل حركة أوتوماتيكي مزدوج القابض DSG، مع استبعاد نسخ GTI وR الرياضية العالية الأداء.",
-      "تتنوع المحركات المتاحة لتشمل الخيارات الهجينة القابلة للشحن مثل نسخة GTE التي زادت قوتها إلى 242 حصاناً في الجيل الثامن ثم تطورت إلى محرك سعة 1.5 لتر مع بطارية أكبر توفر حتى 88 ميلاً من القيادة الكهربائية وحدها بعد تحديثات 2024، إضافة إلى خيارات الهجين الخفيف ومحركات البنزين والديزل التقليدية.",
-      "تتميز مقصورة جولف بأنها رحبة وعملية طوال الوقت، مع مقاعد خلفية قابلة للطي وصندوق خلفي يسع ثلاث حقائب سفر كبيرة، بالإضافة إلى لوحة قيادة تحتوي على شاشة ترفيه وسطية مقاس 10.0 بوصات وشاشة عدادات رقمية مقاس 10.25 بوصة قابلة للتخصيص، مع تحسينات كبيرة في نظام الترفيه لنسخ الفيس ليفت مقارنة بالإصدارات المبكرة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "تتوفر سيارات جولف المستعملة بأسعار تبدأ من 9000 جنيه إسترليني.",
-      "تقديم تحديثات الفيس ليفت Mk8.5 في عام 2024 مع تحسينات على المقصورة والشاشات.",
-      "تنوع المحركات بين البنزين والديزل والهجين الخفيف والقابل للشحن."
-    ],
-    "keyMetrics": [
-      "£9k",
-      "148 bhp",
-      "88 ميل"
-    ],
-    "specsTable": [],
-    "categoryId": "new_cars",
-    "reportType": "review",
-    "stage": "delivery",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 62,
-    "regionIds": [
-      "world",
-      "europe",
-      "uk"
-    ],
-    "countryCode": "GB",
-    "countryAr": "بريطانيا",
-    "brandIds": [
-      "volkswagen"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/golf_ubg_untitled-4.jpg?itok=MZsdZIWa",
-    "galleryImages": [
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/golf_ubg_untitled-9.jpg?itok=zSeYfpo0",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/golf_ubg_untitled-3.jpg?itok=JtXdragV"
-    ],
-    "galleryUrls": [
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/golf_ubg_untitled-4.jpg?itok=MZsdZIWa",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/golf_ubg_untitled-9.jpg?itok=zSeYfpo0",
-      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/golf_ubg_untitled-3.jpg?itok=JtXdragV"
-    ],
-    "sourceName": "Autocar",
-    "sourceUrl": "https://www.autocar.co.uk/car-news/used-cars-used-car-buying-guides/all-car-youll-ever-need-pick-volkswagen-golf-mk8-%C2%A39k",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-26T09:00:00+00:00",
-    "fetchedAt": "2026-12-30T20:06:10.026490+00:00",
     "extraSources": []
   }
 ]
