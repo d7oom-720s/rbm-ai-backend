@@ -1,5 +1,604 @@
 [
   {
+    "id": "1b0880fe4d520769",
+    "titleAr": "السيارة الرياضية الكهربائية FIPA SC01 تنخفض بمقدار ألف دولار يومياً",
+    "titleOriginal": "Italy’s New Electric Sports Car Is Getting $1,000 Cheaper Every Day",
+    "summaryAr": "فتحت دفاتر الطلبات للسيارة الرياضية الكهربائية FIPA SC01 بسعر تنافسي يبدأ في التناقص تدريجياً، مع خيارات تخصيص غير محدودة وأداء قوي.",
+    "aiSummaryAr": "تعتمد FIPA استراتيجية تسعير فريدة تجعل سعر SC01 ينخفض يومياً لدفع المشترين لاتخاذ قرارات سريعة قبل نفاد النسخة المحدودة، مدعومة بمنظومة حركة قوية بـ429 حصاناً.",
+    "bodyParagraphsAr": [
+      "شهد قطاع السيارات الرياضية الإيطالية الوافدة حديثاً خطوة تسويقية غير تقليدية مع إطلاق السيارة الكهربائية FIPA SC01. افتُتحت دفاتر الطلبات يوم عيد الميلاد بسعر ابتدائي بلغ 75,000 يورو، أي ما يعادل نحو 79,700 دولار، لنسخة الإطلاق المحدودة بـ100 وحدة فقط. ومنذ ذلك الحين، يشهد السعر انخفاضاً تدريجياً بمقدار ألف دولار كل يوم ليدخل المشترون المحتملون في لعبة تحدٍ ومخاطرة بين الشراء المبكر بسعر أعلى أو الانتظار طويلاً حتى نفاد الكمية.",
+      "تستهدف هذه الخطوة دفع العملاء للتفاعل المكثف مع مُكوّن السيارة الرقمي الذي يتيح خيارات واسعة وغير محدودة تقريباً من الألوان، والعجلات، وتصميمات المقصورة الداخلية، إلى جانب رسوم متحركة تفاعلية. وإذا لم تنفد الوحدات مبكراً، فمن المقرر أن يستقر السعر الأدنى عند 60,000 يورو، أي حوالي 63,765 دولاراً، وذلك بحلول التاسع من يناير بعد مرور 15 يوماً على طرحها للبيع.",
+      "يحظى المشترون الأوائل بفرصة اختيار أرقام لوحات الإصدار المحدود من 1 إلى 100، لتخصيص كل سيارة حسب رغبة المالك بالكامل، بما يشمل طلاء الهيكل الخارجي، والعجلات، والإطار الهيكلي، وتنجيد المقاعد، وخطوط الخياطة، وإطار عجلة القيادة. ويتيح المكون الرقمي اختيار درجات الألوان بدقة شديدة لكل عنصر على حدة، فضلاً عن الطلاء غير اللامع وتنجيد ألكانتارا.",
+      "تم تطوير طراز SC01 في الأصل داخل الصين تحت إشراف شركة Tianjin Gongjiangpai Auto Technology، بينما تتولى شركة Fabbrica Italiana Produzione Autoveicoli عملية الإنتاج في منطقة ماركي بوسط إيطاليا لتلبية متطلبات السوق الأوروبية. ويختبئ تحت هيكل السيارة الفضائي بطارية سعة 60 كيلوواط-ساعة، مع محرك كهربائي على كل محور لتوفير نظام دفع كلي للعجلات بقوة إجمالية تبلغ 429 حصاناً.",
+      "بفضل وزنها الخفيف ودفعها الكلي، تتسارع السيارة الرياضية من الصفر إلى 100 كيلومتر في الساعة في أقل من 3 ثوانٍ، وتوفر نطاق سير يبلغ 520 كيلومتراً وفق مقياس CLTC الطموح، وما لا يقل عن 260 ميلاً وفق اختبارات WLTP الأوروبية. تُمثل SC01 نموذجاً منعشاً في قطاع الإنتاج المحدود الذي غالباً ما يبالغ فيه المصنعون الجدد بتقدير قيمة علاماتهم التجارية."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "انخفاض السعر اليومي بمقدار ألف دولار لنسخة الإطلاق المحدودة",
+      "خيارات تخصيص رقمية غير محدودة لتصميم الهيكل والمقصورة",
+      "منظومة دفع كلي بقوة 429 حصاناً وتسارع تحت 3 ثوانٍ"
+    ],
+    "keyMetrics": [
+      "429 hp",
+      "60 kWh",
+      "2.7s"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "orders",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "italy",
+      "gulf",
+      "saudi"
+    ],
+    "countryCode": "IT",
+    "countryAr": "إيطاليا",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/01/jgat-sc01-rear.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/fipa-sc01-configurator-front-quarter-2bb26011ab5825f354d223f8b7dd865e.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/fipa-sc01-configurator-rear-quarter-65ca1084ff2f8e818e5413f10fd4b9f2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/fipa-sc01-configurator-side-view-35886f9f7e3a85d69416af426a034e25.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/fipa-sc01-configurator-top-view-a1058f17659317a06be09961baf9bab1.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/fipa-sc01-configurator-interior-19a86769f431a26355f1299827a01f50.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/scc-sc01-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/01/jgat-sc01-rear.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/fipa-sc01-configurator-front-quarter-2bb26011ab5825f354d223f8b7dd865e.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/fipa-sc01-configurator-rear-quarter-65ca1084ff2f8e818e5413f10fd4b9f2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/fipa-sc01-configurator-side-view-35886f9f7e3a85d69416af426a034e25.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/fipa-sc01-configurator-top-view-a1058f17659317a06be09961baf9bab1.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/fipa-sc01-configurator-interior-19a86769f431a26355f1299827a01f50.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/scc-sc01-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/limited-editon-italian-ev-pricing-december-2026/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T21:02:18+00:00",
+    "fetchedAt": "2026-12-31T21:29:42.941034+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "fd979483b4af29e9",
+    "titleAr": "مصممو BMW وراء إحياء تسمية Neue Klasse التاريخية",
+    "titleOriginal": "BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'",
+    "summaryAr": "يوضح رئيس التصميم في BMW أدريان فان هويدونك أسباب إعادة إحياء تسمية Neue Klasse التي شكلت نقطة تحول تاريخية للشركة.",
+    "aiSummaryAr": "يكشف رئيس قسم التصميم في BMW عن الدوافع الكامنة وراء إعادة استخدام اسم Neue Klasse الشهير، مؤكداً أن قرار الإحياء جاء بدفع من فريق التصميم وليس قسم التسويق.",
+    "bodyParagraphsAr": [
+      "أوضح رئيس قسم التصميم في شركة BMW، أدريان فان هويدونك، الأسباب الكامنة وراء قيام فريق العمل بإعادة إحياء اسم Neue Klasse الذي ترك بصمة واضحة وشكل نقطة تحول محورية في تاريخ الشركة العريق.",
+      "تعتبر تسمية Neue Klasse ذات أهمية بالغة في الإرث التاريخي لعلامة BMW، حيث ارتبطت سابقاً بمرحلة انتقالية ناجحة أعادت صياغة هوية السيارات التي تنتجها الشركة الألمانية.",
+      "يؤكد هذا التصريح على الدور المحوري الذي يلعبه قطاع التصميم الداخلي في توجيه مستقبل سيارات BMW، متجاوزاً بذلك الأدوار التقليدية لأقسام التسويق في اتخاذ القرارات الاستراتيجية المتعلقة بالهوية.",
+      "يأتي هذا التوجه في وقت تستعد فيه العلامة لإطلاق جيل جديد بالكامل من السيارات الكهربائية والتقنيات المتقدمة التي تحمل نفس الاسم الرمزي العريق."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [
+      "توضيح أسباب إحياء اسم Neue Klasse من قبل فريق التصميم.",
+      "دور أدريان فان هويدونك في توجيه الهوية المستقبلية لـ BMW."
+    ],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "bmw"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/E6PRQw/s3/bmw-neue-klasse-ev-concept.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/E6PRQw/s3/bmw-neue-klasse-ev-concept.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T21:00:00+00:00",
+    "fetchedAt": "2026-12-31T21:29:42.939821+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "f1ad8fd0147537d1",
+    "titleAr": "كوسوورث تتوقع مواصلة بناء المحركات الخاصة لعقود قادمة بفضل الطلب القياسي",
+    "titleOriginal": "Cosworth Expects To Keep Building Bespoke Engines For 'Many Decades'",
+    "summaryAr": "تؤكد شركة كوسوورث البريطانية أن محركات الاحتراق الداخلي المخصصة للسيارات الخارقة مستمرة لعقود مقبلة بفضل دفاتر الطلبات القياسية الحالية.",
+    "aiSummaryAr": "تستفيد كوسوورث من الطلب الهائل على المحركات الرياضية الفريدة للسيارات الخارقة والهايبركار مثل أستون مارتن فالكيري وبوجاتي توربيون، متجاوزة ضغوط التحول الكهربائي.",
+    "bodyParagraphsAr": [
+      "لا يزال محرك الاحتراق الداخلي يحظى بحياة نابضة وقوية، وعلى الرغم من الاعتقاد السائد بأن التحول المستمر نحو السيارات الكهربائية وقوانين الانبعاثات ستقضي سريعاً على المحركات التقليدية، إلا أن هناك طلباً هائلاً على توليد القوة المثيرة في أعلى فئات السوق.",
+      "تأسست الشركة البريطانية العريقة في عام 1958، وصنعت لنفسها اسماً بارزاً من خلال محركات سباق ناجحة فازت بـ 10 بطولات للصانعين و13 بطولة للسائقين في الفورمولا 1 بالتعاون مع فورد، إلى جانب استخدامها في سيارات الطرق مثل فورد سييرا آر إس كوسوورث.",
+      "في الآونة الأخيرة، أصبحت كوسوورث خبيرة في محركات السيارات الخارقة والهايبركار، حيث قامت بتصميم وبناء محرك V12 التنفس الطبيعي سعة 6.5 لتر لأستون مارتن فالكيري، ومحرك V12 سعة 4.0 لتر لطرازات GMA T.50 وT.33، وصولاً إلى محرك V16 الجبار سعة 8.3 لتر في بوجاتي توربيون الجديدة، فضلاً عن التعاقد مع ريد بول لبناء محرك V10 سعة 4.5 لتر لسيارتها RB17.",
+      "أكد المسؤولون في الشركة أن هناك حماساً قوياً لسيارات ذات طابع مميز تجعل كل رحلة بمثابة مناسبة فريدة، مما يمنح الشركة ثقة كبيرة في مستقبل المحركات المخصصة والاستثمار في حلول هندسية تناسب تشريعات الانبعاثات المستقبلية.",
+      "بفضل الصفقات مع GMA وريد بول وبوجاتي، تمتلك كوسوورث أقوى دفتر طلبات في تاريخها، مما يعزز مكانتها كشريك مفضل لمنظومات الحركة للسيارات الرائدة في قطاع السيارات الخارقة.",
+      "إلى جانب كوسوورث، تدرك شركات أخرى هذا الطلب المتنامي، حيث كشفت فيراري مؤخراً عن طراز 296 چالينچ سترادال الذي يتخلى عن النظام الهجين للنموذج القياسي مع الاحتفاظ بمحرك V6 سعة 3.0 لتر توين توربو بقوة 661 حصاناً وعزم 740 نيوتن متر لتقديم أداء أسرع على حلبات السباق بفضل الوزن الخفيف."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "سجل طلبيات قياسي لتصنيع محركات مخصصة للسيارات الخارقة والهايبركار",
+      "استمرار الاستثمار في حلول احتراق متقدمة لتلبية معايير الانبعاثات",
+      "تصميم محركات استثنائية مثل V12 لفالكيري وV16 لبوجاتي توربيون"
+    ],
+    "keyMetrics": [
+      "6.5L V12",
+      "8.3L V16",
+      "661 hp"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "official",
+    "stage": "production",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 28,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa",
+      "uk"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/cosworth-expects-to-keep-building-bespoke-engines-for-many-decades/l-intro-1798645105.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/cosworth-expects-to-keep-building-bespoke-engines-for-many-decades/intro-1798645105.jpg",
+      "https://www.carscoops.com/img/gallery/cosworth-expects-to-keep-building-bespoke-engines-for-many-decades/big-engines-and-big-power-1798645107.jpg",
+      "https://www.carscoops.com/img/gallery/cosworth-expects-to-keep-building-bespoke-engines-for-many-decades/the-revival-of-the-great-engine-1798645108.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/cosworth-expects-to-keep-building-bespoke-engines-for-many-decades/l-intro-1798645105.jpg",
+      "https://www.carscoops.com/img/gallery/cosworth-expects-to-keep-building-bespoke-engines-for-many-decades/intro-1798645105.jpg",
+      "https://www.carscoops.com/img/gallery/cosworth-expects-to-keep-building-bespoke-engines-for-many-decades/big-engines-and-big-power-1798645107.jpg",
+      "https://www.carscoops.com/img/gallery/cosworth-expects-to-keep-building-bespoke-engines-for-many-decades/the-revival-of-the-great-engine-1798645108.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2359987/cosworth-expect-engines-decades/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T21:00:00+00:00",
+    "fetchedAt": "2026-12-31T21:29:42.940412+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "22153a1bb1369873",
+    "titleAr": "دليلك لاختيار سيارة جيلي الأولى في السعودية لعام 2027",
+    "titleOriginal": "سيارتك الأولى في 2027.. 4 سيارات من جيلي تناسب النساء المبتدئات في القيادة",
+    "summaryAr": "نستعرض خيارات سيارات جيلي المناسبة للمبتدئات في القيادة لعام 2027 في السعودية، مع التركيز على طرازات GX3 برو وكولراي ومواصفاتها.",
+    "aiSummaryAr": "يستعرض التقرير خيارات سيارات جيلي الاقتصادية والعملية للنساء المبتدئات في القيادة لعام 2027 بالسوق السعودي، مسلطاً الضوء على مزايا وتنازلات كل من طرازي GX3 برو وكولراي.",
+    "bodyParagraphsAr": [
+      "قد يكون شراء سيارتكِ الأولى أحد أكثر القرارات حماسًا مع بداية عام 2027، فمن الآن فصاعدًا، يمكنكِ الذهاب إلى العمل، والتسوق، وزيارة صديقاتكِ، والتخطيط لعطلة نهاية الأسبوع دون التقيد بمواعيد الآخرين.",
+      "لكن مع بدء رحلة البحث عن السيارة المناسبة، قد تتغير أولوياتكِ قليلًا، فإلى جانب التصميم والألوان والتجهيزات الداخلية، ستجدين نفسكِ تفكرين في مدى سهولة ركن السيارة داخل المواقف المزدحمة، والقدرة على تقدير المسافات، والتعامل مع الطرق السريعة، فضلًا عن مصروفات الوقود والصيانة والتأمين.",
+      "إذا كانت أغلب مشاويركِ تتركز داخل المدينة، ولا ترغبين في تخصيص ميزانية كبيرة لشراء سيارتكِ الأولى، فإن جيلي GX3 برو تستحق أن تكون ضمن خياراتكِ بتصميم كروس أوفر صغير يبلغ طولها نحو 4 أمتار ومحرك بنزين بسعة 1.5 لتر دون شاحن توربيني مع ناقل حركة أوتوماتيكي CVT.",
+      "وفي المقابل، تبرز جيلي كولراي باعتبارها خيارًا يجمع بين أبعاد الكروس أوفر المدمجة والتصميم الرياضي، وتتميز بنظام كاميرات محيطية بزاوية 540 درجة يساعد على رؤية المساحات المحيطة بالسيارة أثناء الركن وعرض افتراضي للمنطقة أسفلها."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تركيز على خيارات جيلي المناسبة للمبتدئات في عام 2027.",
+      "استعراض مميزات جيلي GX3 برو للاستخدام المدني الاقتصادي.",
+      "تسليط الضوء على تقنية كاميرات 540 درجة في جيلي كولراي."
+    ],
+    "keyMetrics": [
+      "1.5L",
+      "540°",
+      "4m"
+    ],
+    "specsTable": [
+      {
+        "label": "المواصفات",
+        "value": "التفاصيل"
+      },
+      {
+        "label": "نوع السيارة",
+        "value": "كروس أوفر صغيرة"
+      },
+      {
+        "label": "المحرك",
+        "value": "1.5 لتر"
+      },
+      {
+        "label": "القوة",
+        "value": "102 حصان"
+      },
+      {
+        "label": "ناقل الحركة",
+        "value": "أوتوماتيكي CVT"
+      },
+      {
+        "label": "نظام الدفع",
+        "value": "أمامي"
+      },
+      {
+        "label": "الوقود",
+        "value": "بنزين 91"
+      },
+      {
+        "label": "الموديل",
+        "value": "الفئة"
+      },
+      {
+        "label": "2025",
+        "value": "GK"
+      },
+      {
+        "label": "2026",
+        "value": "GF"
+      },
+      {
+        "label": "عزم الدوران",
+        "value": "290 نيوتن متر"
+      },
+      {
+        "label": "قاعدة العجلات",
+        "value": "2,600 مم"
+      },
+      {
+        "label": "التقنية",
+        "value": "فائدتها أثناء القيادة"
+      },
+      {
+        "label": "كاميرات 540 درجة",
+        "value": "المساعدة على رؤية محيط السيارة أثناء الركن"
+      },
+      {
+        "label": "مراقبة النقاط العمياء",
+        "value": "التنبيه إلى بعض المركبات التي يصعب رؤيتها في المرايا"
+      },
+      {
+        "label": "الفرملة التلقائية للطوارئ",
+        "value": "المساعدة في تفادي بعض التصادمات أو تقليل حدتها"
+      }
+    ],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "reveal",
+    "tier": "C",
+    "importanceScore": 5,
+    "priorityScore": 53,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi"
+    ],
+    "countryCode": "SA",
+    "countryAr": "السعودية",
+    "brandIds": [
+      "geely"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-2026-12-31T220842.229.jpg",
+    "galleryImages": [
+      "https://www.almuraba.net/wp-content/uploads/2026/01/%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D8%AC%D9%8A%D9%84%D9%8A-GX3-%D8%A8%D8%B1%D9%88-2026-10.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2026/01/%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D8%AC%D9%8A%D9%84%D9%8A-GX3-%D8%A8%D8%B1%D9%88-2026-8.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2025/10/%D8%A7%D9%81%D8%B6%D9%84-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AC%D9%8A%D9%84%D9%8A-GX3-%D8%A8%D8%B1%D9%88-2.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2026/01/%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D8%AC%D9%8A%D9%84%D9%8A-GX3-%D8%A8%D8%B1%D9%88-2026-7.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2026/01/%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D8%AC%D9%8A%D9%84%D9%8A-GX3-%D8%A8%D8%B1%D9%88-2026-6.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2025/10/%D8%A7%D9%81%D8%B6%D9%84-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AC%D9%8A%D9%84%D9%8A-GX3-%D8%A8%D8%B1%D9%88-6.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-2026-12-31T220842.229.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2026/01/%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D8%AC%D9%8A%D9%84%D9%8A-GX3-%D8%A8%D8%B1%D9%88-2026-10.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2026/01/%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D8%AC%D9%8A%D9%84%D9%8A-GX3-%D8%A8%D8%B1%D9%88-2026-8.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2025/10/%D8%A7%D9%81%D8%B6%D9%84-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AC%D9%8A%D9%84%D9%8A-GX3-%D8%A8%D8%B1%D9%88-2.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2026/01/%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D8%AC%D9%8A%D9%84%D9%8A-GX3-%D8%A8%D8%B1%D9%88-2026-7.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2026/01/%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D8%AC%D9%8A%D9%84%D9%8A-GX3-%D8%A8%D8%B1%D9%88-2026-6.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2025/10/%D8%A7%D9%81%D8%B6%D9%84-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AC%D9%8A%D9%84%D9%8A-GX3-%D8%A8%D8%B1%D9%88-6.jpg"
+    ],
+    "sourceName": "المربع نت",
+    "sourceUrl": "https://www.almuraba.net/%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%86-%d8%ac%d9%8a%d9%84%d9%8a-%d8%aa%d9%86%d8%a7%d8%b3%d8%a8-%d8%a7%d9%84%d9%86%d8%b3%d8%a7%d8%a1/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T20:14:42+00:00",
+    "fetchedAt": "2026-12-31T21:29:42.939550+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "6206d1f98fa01865",
+    "titleAr": "تويوتا تزود نموذج السباق GR86 بمحرك جديد كلياً وأقل قوة متعمداً",
+    "titleOriginal": "Toyota's 220-HP GR86 Racer Makes Less Power Than The Road Car, On Purpose",
+    "summaryAr": "ظهرت تويوتا GR86 Future FR Concept لأول مرة في سباق التحمل باليابان بمحرك رباعي الأسطوانات سعة 2.0 لتر ينتج 220 حصاناً بدون توربو.",
+    "aiSummaryAr": "تختبر تويوتا مستقبلاً مستقلاً لتطوير GR86 بعيداً عن سوبارو، من خلال استبدال المحرك الحالي بمحرك G20E الجديد كلياً ونظام تعليق مزدوج الشوكات لتحسين استجابة الخانق.",
+    "bodyParagraphsAr": [
+      "شاركت سيارة السباق الاختبارية الجديدة من تويوتا، GR86 Future FR Concept، في أول ظهور لها على حلبة أوكاياما الدولية باليابان ضمن الجولة السادسة من سلسلة سباقات سوبر تايكي",
+      "تحت غطاء المحرك، اعتمدت النسخة الاختبارية على محرك فريد غير متاح في الإنتاج التجاري ينتمي لعائلة تويوتا G20E، وهو محرك رباعي الأسطوانات سعة 2.0 لتر بالتنفس الطبيعي يولد قوة 220 حصاناً، أي أقل بثمانية أحصنة فقط من طراز الإنتاج الحالي المجهز بمحرك بوكسر سعة 2.4 لتر من سوبارو.",
+      "عند الكشف عن السيارة لأول مرة، كانت الخطة تشمل محركاً ثلاثي الأسطوانات مزوداً بشاحن توربيني، لكن المهندسين قرروا الاستغناء عن التوربو لصالح محرك التنفس الطبيعي لضمان استجابة خطية وفورية للخانق وتقليل زمن التأخير.",
+      "تاريخياً، تشاركت تويوتا 86 مع شقيقتها سوبارو BRZ في نفس المحرك المكون من 4 أسطوانات على شكل بوكسر منذ انطلاق السلسلة في عام 2012، لكن اعتماد تويوتا على محركها الخاص وخروجها عن مظلة سوبارو يمنحها سيطرة أكبر بكثير على تطوير منظومة الحركة والمواصفات المستقبلية.",
+      "إلى جانب المحرك الجديد، تخلت GR86 Future FR Concept عن نظام التعليق الأمامي التقليدي (ماكفرسون) واعتمدت نظام تعليق مزدوج الشوكات (Double-Wishbone) في المقدمة والمؤخرة، مما يعزز خصائص التحكم والاتزان.",
+      "أكد تومoya تاكاهاشي، رئيس تويوتا جازو ريسنج، أن اختيار محرك G20E جاء خصيصاً لتعزيز حساسية الخانق والشعور بالقيادة، مع إكمال النموذج الاختباري لـ 93 لفة بنجاح خلال الحدث التجريبي."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "استبدال محرك سوبارو بمحرك تويوتا G20E سعة 2.0 لتر بالتنفس الطبيعي",
+      "الاستغناء عن الشاحن التوربيني لصالح استجابة خطية وفورية للخانق",
+      "اعتماد نظام تعليق أمامي مزدوج الشوكات بدلاً من دعامات ماكفرسون"
+    ],
+    "keyMetrics": [
+      "220 hp",
+      "2.0L",
+      "93 laps"
+    ],
+    "specsTable": [],
+    "categoryId": "racing",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 24,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "toyota"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "toyota-gr86"
+    ],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/20250531_01_01-1.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/toyota-gr86-future-fr-concept-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2027-subaru-brz-ts-zc15-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/toyota-sports-car-opinion-5.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/toyota-gr86-future-fr-concept-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2027-toyota-gr86-exterior-5.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/20250531_01_01-1.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/toyota-gr86-future-fr-concept-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2027-subaru-brz-ts-zc15-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/toyota-sports-car-opinion-5.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/toyota-gr86-future-fr-concept-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2027-toyota-gr86-exterior-5.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/toyotas-gr86-racer-makes-less-power-than-the-road-car/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T20:02:19+00:00",
+    "fetchedAt": "2026-12-31T21:29:42.940720+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "77ae1669944f37cd",
+    "titleAr": "ابتكار بويك التاريخي قبل 120 عاماً الذي غير هندسة المحركات للأبد",
+    "titleOriginal": "The Buick Invention From 120 Years Ago That Changed Engine-Making Forever",
+    "summaryAr": "تستعرض هذه النظرة التاريخية دور علامة بويك المحوري في ابتكار محركات الصمامات العلوية (OHV) التي أعادت رسم مسار صناعة السيارات العالمية.",
+    "aiSummaryAr": "تُسلط الضوء على براءة الاختراع التي سجلتها بويك عام 1904 لمحركات الصمامات العلوية، وكيف أسهم هذا التصميم المدمج في تحسين القوة والكفاءة لعقود طويلة.",
+    "bodyParagraphsAr": [
+      "تُعرف بعض الشركات بصناعة سيارات أسطورية، بينما تشتهر أخرى بابتكارات جذرية غيرت وجه الصناعة. وتندرج بويك ضمن الفئة الثانية بفضل إنجاز هندسي بارز يعيش معناه عشاق السيارات حتى اليوم، وهو تطوير محركات الصمامات العلوية المعروفة اختصاراً بـ OHV.",
+      "عندما قدمت بويك براءة اختراعها عام 1904 لتثبيت استخدام الصمامات العلوية، كان محرك الاحتراق الداخلي قد تجاوز ثلاثة عقود منذ ابتكاره عام 1876 عبر محرك أوتو الذي اعتمد على صمامات جانبية مستوحاة من محركات البخار. وفي عام 1899، صمم والتر لورينزو مار أول نظام صمامات علوية لدراجة ثلاثية العجلات، لتقوم بويك بتعيينه لاحقاً والاستفادة من خبرته.",
+      "بعد ظروف متنوعة وعودة مار إلى بويك عام 1904 إثر احتراق مصنعه، ساهم بشكل محوري في تأمين براءة اختراع المحرك الجديد الذي ظهر في طراز Model B للإنتاج التجاري، مسجلاً مبيعات فاقت 750 وحدة في عام 1905. وسرعان ما تبنت شركات كبرى مثل شفروليه والأخوين رايت هذا التصميم في محركاتها خلال السنوات التالية.",
+      "تعتمد محركات OHV على وضع الصمامات مباشرة فوق غرفة الاحتراق، مع تمرير عمود الكامات داخل كتلة المحرك أسفل رأس الأسطوانة. ومن خلال أذرع الدفع والرافعة، تتحرك الصمامات لفتح وغلق مسارات الهواء والوقود بكفاءة عالية.",
+      "يوفر هذا التصميم ميزة أساسية تتمثل في حجم المحرك الأكثر kompakTO والمدمج، مما يقلل الوزن الكلي ويعزز الأداء والمرونة الميكانيكية، فضلاً عن سهولة الصيانة مقارنة بالتصميمات المعقدة اللاحقة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تسجيل براءة اختراع محركات الصمامات العلوية عام 1904",
+      "إطلاق طراز Model B كأول سيارة تجارية بمحرك OHV",
+      "المزايا الهندسية لمحركات الصمامات العلوية من حيث الحجم والكفاءة"
+    ],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "official",
+    "stage": "none",
+    "tier": "C",
+    "importanceScore": 5,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/buick-wildcat-ev-concept-002.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/1904buickmodelb.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/buick-model-b-front-bw.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/overhead-valve-diagram.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/pushrod-actuated-valves.png?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/buick-lesabre_limited-2000-1280-e0f131f59a052462695be326f06861b9a7.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/buick-lucerne-front-red.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/buick-wildcat-ev-concept-002.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/1904buickmodelb.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/buick-model-b-front-bw.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/overhead-valve-diagram.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/pushrod-actuated-valves.png?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/buick-lesabre_limited-2000-1280-e0f131f59a052462695be326f06861b9a7.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/buick-lucerne-front-red.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/nearly-all-modern-engines-can-thank-buick-this-innovation/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T19:46:18+00:00",
+    "fetchedAt": "2026-12-31T21:29:42.941300+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "e5114befe246e97f",
+    "titleAr": "السيارات الملونة تختفي من الطرق الأمريكية: هل اللوم على المشترين أم الوكلاء؟",
+    "titleOriginal": "Colorful Cars Are Disappearing From American Roads. Are Buyers Or Automakers To Blame?",
+    "summaryAr": "تشير البيانات الحديثة إلى سيطرة الألوان الحيادية على أكثر من 80% من مبيعات السيارات الجديدة في أمريكا، فما هي الأسباب الكامنة خلف هذا التراجع اللوني؟",
+    "aiSummaryAr": "توضح البيانات استحواذ درجات الأبيض والأسود والرمادي على السوق الأمريكي، وسط تفضيل الوكلاء للخيارات السريعة وتجنب المخاطرة بالألوان الجريئة.",
+    "bodyParagraphsAr": [
+      "تُهيمن الدرجات الحيادية مثل الأبيض والأسود والفضي والرمادي على النسبة الكبرى من مبيعات السيارات الجديدة في السوق الأمريكي، لتشكل الألوان الرمادية والكلاسيكية النسبة الساحقة من إجمالي المبيعات، متجاوزة 80% من إجمالي القطاع، بينما تتوزع النسبة الباقية على الألوان الحية كالاحمر والأزرق والأصفر.",
+      "وفقاً لبيانات وكالة إدموندز، يستحوذ اللون الأبيض وحده على أكثر من 25% من إجمالي المبيعات الجديدة، يليه الأسود والرمادي والفضي بنسب متقاربة، مما يجعل خيارات الألوان الجريئة نادرة الوجود داخل صالات العرض التقليدية.",
+      "تتحمل شبكات الوكلاء والموزعين جزءاً من المسؤولية لتجنب تجميد رؤوس الأموال، حيث يُفضل المشتركون مغادرة المعارض بسيارات جاهزة فوراً، مما يدفع الوكلاء لطلب الألوان الآمنة التي تضمن سرعة الدوران التجاري وتناسب غالبية العملاء.",
+      "على الجانب الآخر، تتيح برامج الطلب الخاص للعملاء تخصيص سياراتهم بالكامل، ورغم تطلبها وقتاً إضافياً ودفع السعر الكامل دون خصومات، إلا أنها تظل الحل الأمثل لمن يبحث عن درجات لونية فريدة وشخصية مميزة بعيداً عن الطابع التجاري المعتاد."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "استحواذ الألوان الحيادية على أكثر من 80% من مبيعات السيارات الجديدة",
+      "اللون الأبيض يتصدر المبيعات بأكثر من ربع إجمالي السيارات المباعة",
+      "الطلب الخاص يمثل الحل الأبرز لاقتناء سيارات بألوان غير تقليدية"
+    ],
+    "keyMetrics": [
+      "80.5%",
+      "25.3%"
+    ],
+    "specsTable": [],
+    "categoryId": "prices",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "C",
+    "importanceScore": 4,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/03/2027-chevrolet-corvette-grand-sport-close-crop.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2027-mercedes-benz-cla-220-hybrid-exterior-1-8d2044c5ea38c4e808276a7289e630d4.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/05/cropped-amc.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/original-27369-mercedes-amggts-1.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2027-mercdes-amg-gt-55-4-door-coupe-on-track-2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2026-ford-mustang-rtr-exterior-credit-ford-3.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/10/2027-chevrolet-trax-rs-front-3-4.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/03/2027-chevrolet-corvette-grand-sport-close-crop.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2027-mercedes-benz-cla-220-hybrid-exterior-1-8d2044c5ea38c4e808276a7289e630d4.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/05/cropped-amc.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/original-27369-mercedes-amggts-1.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2027-mercdes-amg-gt-55-4-door-coupe-on-track-2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2026-ford-mustang-rtr-exterior-credit-ford-3.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/10/2027-chevrolet-trax-rs-front-3-4.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/most-popular-car-colors-deceember-2026/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T19:02:21+00:00",
+    "fetchedAt": "2026-12-31T21:29:42.941541+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "313004982a12616b",
+    "titleAr": "شيري تطلق سيارتها الجديدة شبيهة أودي بسعر يبدأ من 10,000 دولار في الصين",
+    "titleOriginal": "Chery's Audi Fastback Impersonator Goes On Sale In China For $10K",
+    "summaryAr": "أطلقت شيري سيارتها السيدان الجديدة فاستباك أريزو 7 في الصين بتصميم مستوحى من أودي بسعر اقتصادي للغاية يبدأ من 11,100 دولار.",
+    "aiSummaryAr": "تواصل شيري تقديم سيارات اقتصادية بتصميمات مستوحاة من العلامات الأوروبية الفاخرة، حيث طرحت أريزو 7 بمحرك توربو ومواصفات تقنية متقدمة وبأسعار تنافسية تبدأ من ¥73,900.",
+    "bodyParagraphsAr": [
+      "تواصل العلامات الصينية الاعتماد على التصميمات الغربية كمصدر إلهام لسياراتها الجديدة، وأحدث مثال على ذلك هي سيارة شيري أريزو 7 السيدان ذات سقف الفاستباك التي تخلو فقط من شعار الحلقات الأربع الشهير لأودي.",
+      "تتبنى السيارة خطوط التصميم الجانبية والخطوط الهيكلية الموجودة في طرازات أودي A5 وA6 الجديدة، ورغم ذلك فهي ترتدي عجلات سبائكية مقاس 16 أو 17 بوصة ولا يمكنها إخفاء جذورها الاقتصادية ذات الدفع الأمامي مع تعليق أمامي طويل ومؤخرة أصلية تضم مصابيح LED نحيفة وأنابيب عادم مزدوجة.",
+      "تعتمد السيدان الجديدة عند إطلاقها على محرك بنزين رباعي الأسطوانات سعة 1.5 لتر توربو غير هجين ينتج 154 حصاناً (115 كيلوواط) وعزم دوران يبلغ 173 رطل-قدم (235 نيوتن متر)، مقترناً حصرياً بناقل حركة أوتوماتيكي مزدوج القابض من 6 سرعات، مع وجود خطط لنسخة هجينة قابلة للشحن في المستقبل.",
+      "من حيث الأبعاد، يبلغ طول أريزو 7 نحو 186.6 بوصة (4,739 مم)، مع قاعدة عجلات بطول 109.1 بوصة (2,770 مم)، وهي أبعاد تقصر بنحو 3.5 بوصة و4.7 بوصة مقارنة بالجيل الحالي من أودي A5.",
+      "تحتوي المقصورة الداخلية على شاشة معلومات ترفيهية مقاس 12.8 بوصة مقترنة لوحة عدادات رقمية مقاس 8 بوصات، بينما تحظى الفئات العليا بشاشة تعمل باللمس مقاس 15.6 بوصة، ونظام صوتي من 8 مكبرات صوت، وكاميرا 540 درجة، وشحن لاسلكي، وفتحة سقف كهربائية، ومقاعد أمامية قابلة للتعديل الكهربائي مع تدفئة وتبريد، ونظام مساعدة القيادة المتقدم من المستوى الثاني.",
+      "يبدأ تسعير الفئة الأساسية Luxury حالياً من 73,900 يوان صيني (11,100 دولار)، بينما تبدأ فئة Flagship الأعلى نطاقاً من 89,900 يوان صيني (13,500 دولار)، مما يجعلها بِنصف سعر تويوتا كورولا الأساسية في السوق الأمريكي تقريباً."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تصميم خارجي مستوحى بوضوح من طرازات أودي الفاستباك A5 وA6",
+      "محرك 1.5 لتر توربو بقوة 154 حصاناً وناقل حركة مزدوج القابض",
+      "تسعير تنافسي للغاية يبدأ من 11,100 دولار أمريكي للفئة الأساسية"
+    ],
+    "keyMetrics": [
+      "154 hp",
+      "235 Nm",
+      "$11,100"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa",
+      "china"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين",
+    "brandIds": [
+      "chery"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/cherys-audi-fastback-impersonator-goes-on-sale-in-china-for-10k/l-intro-1798649280.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/cherys-audi-fastback-impersonator-goes-on-sale-in-china-for-10k/intro-1798649280.jpg",
+      "https://www.carscoops.com/img/gallery/cherys-audi-fastback-impersonator-goes-on-sale-in-china-for-10k/turbo-power-budget-pricing-1798649281.jpg",
+      "https://www.carscoops.com/img/uploads/embed/it-sHBRpG-1798526211.jpg",
+      "https://www.carscoops.com/img/uploads/embed/it-1ZgmbK-1798523865.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/cherys-audi-fastback-impersonator-goes-on-sale-in-china-for-10k/l-intro-1798649280.jpg",
+      "https://www.carscoops.com/img/gallery/cherys-audi-fastback-impersonator-goes-on-sale-in-china-for-10k/intro-1798649280.jpg",
+      "https://www.carscoops.com/img/gallery/cherys-audi-fastback-impersonator-goes-on-sale-in-china-for-10k/turbo-power-budget-pricing-1798649281.jpg",
+      "https://www.carscoops.com/img/uploads/embed/it-sHBRpG-1798526211.jpg",
+      "https://www.carscoops.com/img/uploads/embed/it-1ZgmbK-1798523865.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2360092/chery-arrizo-7-sale-china-10000/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T19:00:00+00:00",
+    "fetchedAt": "2026-12-31T21:29:42.940122+00:00",
+    "extraSources": []
+  },
+  {
     "id": "34b03b433b639ffa",
     "titleAr": "تجربة هيونداي باليسيد هبرد 2027: الخيار العائلي الأسهل لهذا العام",
     "titleOriginal": "Driven: 2027 Hyundai Palisade Hybrid Is The Easiest Family Buy Of The Year",
@@ -4731,440 +5330,5 @@
     "galleryImages": [],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:26:54.492088+00:00"
-  },
-  {
-    "id": "532f86d549e61f5b",
-    "titleAr": "جون سينا يزور هوندا ويلقي نظرة خاطفة على المستقبل الرياضي للعلامة",
-    "titleOriginal": "John Cena Visits Honda And Gets A Sneak Peek At What’s Coming Next",
-    "summaryAr": "جمع لقاء خاص بين النجم جون سينا وهبيري كاكينوما كبير مهندسي هوندا سيفيك تايب آر للتلميح عن مشاريع الأداء القادمة.",
-    "aiSummaryAr": "تواصل هوندا تشويق عشاق الأداء العالي من خلال إشراك شخصيات شهيرة مثل جون سينا مع كبار مهندسي طرازاتها الرياضية. يعكس هذا اللقاء رغبة العلامة في إبقاء الحماس عالياً حول مشاريعها القادمة دون الكشف عن تفاصيل حساسة.",
-    "whatsNewAr": [
-      "ماذا حدث؟ زيارة جون سينا لمرافق هوندا.",
-      "ما الجديد؟ تلميحات لمشاريع أداء مستقبلية برفقة مهندس هوندا سيفيك تايب آر."
-    ],
-    "keyMetrics": [],
-    "categoryId": "latest",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "C",
-    "importanceScore": 5,
-    "priorityScore": 24,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "japan",
-      "gulf",
-      "saudi"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "honda"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://cdn.motor1.com/images/mgl/9mWwVp/s3/john-cena-visits-honda-hq.jpg",
-    "galleryUrls": [
-      "https://cdn.motor1.com/images/mgl/9mWwVp/s3/john-cena-visits-honda-hq.jpg"
-    ],
-    "sourceName": "Motor1",
-    "sourceUrl": "https://www.motor1.com/news/820429/john-cena-honda-civic-type/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T09:30:00+00:00",
-    "fetchedAt": "2026-12-30T15:43:02.234471+00:00",
-    "extraSources": [],
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:28.415321+00:00"
-  },
-  {
-    "id": "c5c1badbe74f3daa",
-    "titleAr": "تجربة قيادة النموذج الأولي لهيونداي توسان: أكبر وأجرأ وأذكى",
-    "titleOriginal": "Hyundai Tucson prototype driven: bigger, bolder and smarter",
-    "summaryAr": "تصميم جديد ومساحة أكبر وتعديلات شاملة تضع سيارة هيونداي توسان الجديدة في صدارة فئتها.",
-    "aiSummaryAr": "تستعد هيونداي لإطلاق الجيل الرابع من توسان مع تحسينات جذرية في التصميم والمساحة، مستندة إلى نجاحات عالمية واسعة النطاق.",
-    "whatsNewAr": [
-      "ماذا حدث؟ اختبار النموذج الأولي للجيل القادم من هيونداي توسان.",
-      "ما الجديد؟ تصميم أكبر وأجرأ مع تحسينات تقنية ومساحات رحبة."
-    ],
-    "keyMetrics": [],
-    "categoryId": "reviews",
-    "reportType": "review",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 5,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "europe",
-      "uk",
-      "south_korea"
-    ],
-    "countryCode": "KR",
-    "countryAr": "كوريا الجنوبية",
-    "brandIds": [
-      "hyundai"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": null,
-    "galleryUrls": [],
-    "sourceName": "Autocar",
-    "sourceUrl": "https://www.autocar.co.uk/car-news/new-cars/hyundai-tucson-prototype-driven-bigger-bolder-and-smarter",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T09:14:58+00:00",
-    "fetchedAt": "2026-12-30T15:43:02.235782+00:00",
-    "extraSources": [],
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:51.859313+00:00"
-  },
-  {
-    "id": "375b0869147ca7a4",
-    "titleAr": "تويوتا تؤكد الكشف عن GR كورولا موريزو RR في يناير 2027",
-    "titleOriginal": "تويوتا ستكشف عن GR كورولا موريزو RR في يناير 2027",
-    "summaryAr": "أكدت تويوتا أنها ستكشف عن سيارتها GR كورولا موريزو RR المخصصة للإنتاج خلال معرض طوكيو أوتو صالون في يناير 2027.",
-    "aiSummaryAr": "تجمع GR كورولا موريزو RR بين خمسة مقاعد وناقل حركة أوتوماتيكي مستوحاة من رؤية أكيو تويودا.",
-    "whatsNewAr": [
-      "الكشف عن تويوتا GR كورولا موريزو RR في يناير 2027.",
-      "السيارة مزودة بخمسة مقاعد وناقل حركة أوتوماتيكي من 8 سرعات.",
-      "الاعتماد على محرك تيربو ثلاثي الأسطوانات بقوة متوقعة تبلغ 300 حصان."
-    ],
-    "keyMetrics": [
-      "300 حصان قوة المحرك المتوقعة",
-      "1.6 لتر سعة المحرك",
-      "8 سرعات لناقل الحركة الأوتوماتيكي"
-    ],
-    "categoryId": "new_cars",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 30,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi",
-      "uae",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "toyota"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://arabgt.com/wp-content/uploads/2026/12/%D9%83%D9%88%D8%B1%D9%88%D9%84%D8%A7-01.jpg",
-    "galleryUrls": [
-      "https://arabgt.com/wp-content/uploads/2026/12/%D9%83%D9%88%D8%B1%D9%88%D9%84%D8%A7-01.jpg"
-    ],
-    "sourceName": "عرب جي تي",
-    "sourceUrl": "https://arabgt.com/اخبار-سيارات/%d8%ac%d8%af%d9%8a%d8%af-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa/%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7-%d8%b3%d8%aa%d9%83%d8%b4%d9%81-%d8%b9%d9%86-gr-%d9%83%d9%88%d8%b1%d9%88%d9%84%d8%a7-%d9%85%d9%88%d8%b1%d9%8a%d8%b2%d9%88-rr-%d9%81%d9%8a-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-2027/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T08:50:16+00:00",
-    "fetchedAt": "2026-12-30T15:43:02.234128+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "أكدت شركة تويوتا رسمياً أنها ستكشف النقاب عن طراز GR كورولا موريزو RR المخصص للإنتاج التجاري ضمن فعاليات معرض طوكيو أوتو صالون المقامة في مدينة تشيبا اليابانية خلال الفترة من 15 إلى 17 يناير 2027.",
-      "تستهدف هذه النسخة العشاق الراغبين في اقتناء سيارة هاتشباك رياضية تحتفظ بالمقاعد الخلفية الخمسة مع توفير ناقل حركة أوتوماتيكي من ثماني سرعات، خلافاً لنسخة GRMN التي تكتفي بمقعدين وناقل يدوي.",
-      "استوحي اسم السيارة ومفهومها من رئيس مجلس إدارة تويوتا أكيو تويودا المعروف بلقب موريزو، لتجسيد رغبته الشخصية في توفير إصدار رياضي عملي يتسع لخمسة أشخاص ويقدم أداءً متميزاً على الحلبات.",
-      "من المتوقع أن تحتفظ السيارة بغطاء محرك مصنوع من ألياف الكربون مع إضافات هيكلية رياضية، بينما تشير التوقعات إلى اعتمادها على محرك ثلاثي الأسطوانات سعة 1.6 لتر مزود بشاحن توربو بقوة تقريبية تبلغ 300 حصان.",
-      "خضعت السيارة لاختبارات مكثفة على حلبة نوربورغرينغ الألمانية مستفيدة من خبرات تويوتا في سلسلة سباقات سوبر تايكيو، مما يضمن تقديم مستويات فائقة من الثبات والأداء الديناميكي.",
-      "إلى جانب ذلك، ستكشف تويوتا في نفس المعرض عن إصدارات خاصة أخرى مثل GR ياريس إلفين إيفانز إديشن احتفالاً ببطولة الراليات، مع استمرار التلميحات حول احتمالية إنتاج طرازات مستقبلية جديدة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:26:54.492091+00:00"
-  },
-  {
-    "id": "318d7961d4f69918",
-    "titleAr": "تيسلا تفرض حظراً على إعادة بيع سيارات سايبركاب تحت تهديد غرامة 50 ألف دولار",
-    "titleOriginal": "Tesla Bans Cybercab Resales Under Threat Of A $50,000 Fine",
-    "summaryAr": "تفرض تيسلا قيوداً صارمة وغرامة تصل إلى 50 ألف دولار على إعادة بيع سيارات سايبركاب الذكية.",
-    "aiSummaryAr": "اتفاقية بيع سايبركاب تمنح تيسلا حق إعادة الشراء وتعطيل السيارة عن بعد في حال مخالفة الشروط.",
-    "whatsNewAr": [
-      "فرض غرامة 50 ألف دولار عند إعادة بيع سايبركاب بدون إذن.",
-      "منح تيسلا الحق في إعادة شراء السيارة في أي وقت.",
-      "إمكانية تعطيل السيارة عن بُعد في حال مخالفة شروط البيع."
-    ],
-    "keyMetrics": [
-      "50,000 دولار",
-      "29,990 دولار",
-      "299 دولاراً شهرياً"
-    ],
-    "categoryId": "new_cars",
-    "reportType": "news",
-    "stage": "orders",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "europe",
-      "usa"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "tesla"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.carscoops.com/img/gallery/tesla-bans-cybercab-resales-under-threat-of-a-50000-fine/l-intro-1798610449.jpg",
-    "galleryUrls": [
-      "https://www.carscoops.com/img/gallery/tesla-bans-cybercab-resales-under-threat-of-a-50000-fine/l-intro-1798610449.jpg"
-    ],
-    "sourceName": "Carscoops",
-    "sourceUrl": "https://www.carscoops.com/2359696/tesla-cybercab-resale-ban/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T06:03:15+00:00",
-    "fetchedAt": "2026-12-30T15:43:02.235882+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "بدأت سيارات تيسلا سايبركاب الجديدة كلياً بالوصول إلى أيدي العملاء، ولكنها جاءت مصحوبة بسياسة إعادة بيع صارمة للغاية تم الكشف عنها من خلال وثائق الاتفاقية التي يجب على المشترين التوقيع عليها.",
-      "تفرض الوثيقة حظراً على بيع أو تحويل أو نقل ملكية سيارة سايبركاب ذاتية القيادة ثنائية المقاعد دون الحصول على موافقة خطية صريحة من شركة تيسلا، وفي حال المخالفة يواجه العميل غرامة قدرها 50 ألف دولار أو القيمة السوقية الكاملة للسيارة أيهما أعلى.",
-      "الأمر الأكثر غرابة في هذه السياسة هو عدم وجود تاريخ انتهاء لها، مما يعني أن المالك لن يتمكن أبداً من بيع سيارته الكهربائية دون موافقة الشركة، فضلاً عن منح الاتفاقية الحق لتيسلا في إعادة شراء السيارة في أي وقت بالسعر العادل الذي تحدده هي.",
-      "لا تقتصر العقوبات على الغرامة المالية فحسب، بل تمنح الاتفاقية شركة تيسلا القدرة على تعليق أو تقييد أو حتى تعطيل السيارة عن بُعد بشكل كامل إذا تم بيعها أو نقلها بشكل مخالف للعقد، مما يجعلها عديمة الفائدة لحين تسليمها للشركة.",
-      "تفرض الشروط أيضاً قيوداً مشددة على الاستخدام، حيث يُسمح فقط للمالك المسجل قيادة السيارة مع ضرورة وجوده في جميع الرحلات، مما يقضي على آمال استخدامها ضمن أسطول روبوتاكسي خاص، وتعمل السيارة حالياً حصرياً ضمن مناطق محددة جغرافياً في تكساس فلوريدا."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:59.059782+00:00"
-  },
-  {
-    "id": "739495725c46ac86",
-    "titleAr": "فورد تخطط لإحياء أيقونتها فييستا ST كإس تيربو كهربائية مستوحاة من عالم الراليات",
-    "titleOriginal": "Fiesta ST revival on the cards as Ford taps rally heritage",
-    "summaryAr": "تدرس فورد تطوير نسخة أداء عالي من سيارتها الصغيرة المقبلة المعتمدة على منصة رينو 5. قد تنتج الهاتشباك الرياضية أكثر من 200 حصان ضمن خطط الشركة لتعزيز حضورها في أوروبا.",
-    "aiSummaryAr": "تدرس فورد استغلال خبرتها العريقة في الراليات لإعادة إحياء طراز فييستا الرياضي كسيارة كهربائية بالكامل بقوة تتجاوز 200 حصان. يأتي هذا التحرك ضمن مساعي الشركة لتعويض تراجع مبيعاتها في السوق الأوروبية واستعادة قطاع السيارات الهاتشباك الرياضية الصغيرة.",
-    "whatsNewAr": [
-      "ماذا حدث؟ فورد تدرس إنتاج نسخة أداء عالي من فييستا الكهربائية الجديدة.",
-      "ما الجديد؟ اعتماد محتمل على منصة رينو 5 بقوة تتجاوز 200 حصان."
-    ],
-    "keyMetrics": [
-      "215 hp",
-      "200+ bhp"
-    ],
-    "categoryId": "new_cars",
-    "reportType": "news",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 71,
-    "regionIds": [
-      "world",
-      "europe",
-      "uk",
-      "usa"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "ford"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": null,
-    "galleryUrls": [],
-    "sourceName": "Autocar",
-    "sourceUrl": "https://www.autocar.co.uk/car-news/new-cars/fiesta-st-revival-cards-ford-taps-rally-heritage",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T06:00:00+00:00",
-    "fetchedAt": "2026-12-30T14:34:49.144189+00:00",
-    "extraSources": [],
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:51.859322+00:00"
-  },
-  {
-    "id": "823571bc078b0c1c",
-    "titleAr": "بورش 911 S/T بطلاء جريء تباع بسعر يقارب 800 ألف دولار في مزاد علني",
-    "titleOriginal": "Not Even Purple And Pink Paint Stopped This Porsche 911 S/T From Selling For Almost $800k",
-    "summaryAr": "بيعت نسخة نادرة من بورش 911 S/T بطلاء جريء بسعر يقارب 800 ألف دولار في مزاد علني.",
-    "aiSummaryAr": "المشتري أنفق مبالغ طائلة على خيارات بورش Sonderwunsch لتصل قيمتها الإجمالية لمستويات قياسية.",
-    "whatsNewAr": [
-      "بيع بورش 911 S/T نادرة بـ 795,959 دولاراً.",
-      "السيارة مزودة بخيارات Sonderwunsch بقيمة 256 ألف دولار كندي.",
-      "المحرك يولد 518 حصاناً مع ناقل حركة يدوي."
-    ],
-    "keyMetrics": [
-      "795,959 دولاراً",
-      "518 حصاناً",
-      "1,300 كم"
-    ],
-    "categoryId": "latest",
-    "reportType": "auction",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 56,
-    "regionIds": [
-      "world",
-      "europe",
-      "usa",
-      "germany"
-    ],
-    "countryCode": "DE",
-    "countryAr": "ألمانيا",
-    "brandIds": [
-      "porsche"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.carscoops.com/img/gallery/not-even-purple-and-pink-paint-stopped-this-porsche-911-st-from-selling-for-almost-800k/l-intro-1798589506.jpg",
-    "galleryUrls": [
-      "https://www.carscoops.com/img/gallery/not-even-purple-and-pink-paint-stopped-this-porsche-911-st-from-selling-for-almost-800k/l-intro-1798589506.jpg"
-    ],
-    "sourceName": "Carscoops",
-    "sourceUrl": "https://www.carscoops.com/2359624/purple-porsche-911-s-t-bat-auction/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T00:12:24+00:00",
-    "fetchedAt": "2026-12-30T14:34:49.145718+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "على الرغم من الطلاء الجريء وغير التقليدي الذي قد يبدو وكأنما مستوحى من عالم دمى باربي، إلا أن الطلب الهائل على سيارة بورش 911 S/T محدودة الإنتاج ساهم في بيعها بسعر يقارب 800 ألف دولار.",
-      "عُرضت نسخة عام 2024 الفريدة هذه للبيع على منصة Bring a Trailer قبيل عيد الميلاد مباشرة، لتغير حقيقتها مقابل 795,959 دولاراً، مما يجعلها ثالث أغلى سيارة 911 S/T تباع على المنصة على الإطلاق.",
-      "تُظهر ورقة المواصفات أن هذه النسخة الكندية الأصلية شهدت إنفاق مالكها الأصلي لنحو 256 ألف دولار كندي على خيارات برنامج Sonderwunsch، مما رفع السعر الإجمالي الأصلي للسيارة إلى نحو 600 ألف دولار كندي أي ما يقارب 418 ألف دولار أمريكي.",
-      "تميزت السيارة بطلاء خارجي بلون Ultraviolet الذي قدمته بورش عام 2015، إلى جانب عجلات قياس 21 و22 بوصة مطابقة، ولمسات داخلية مكثفة تشمل مقاعد bucket مكسوة بجلود فاخرة وتطريزات صفراء وبنفسجية فائقة التكلفة.",
-      "تعتمد السيارة المحدودة بـ 1,963 نسخة فقط على محرك سداسي الأسطوانات سعة 4.0 لتر يولد 518 حصاناً وعزم دوران يبلغ 465 نيوتن متر، مقترناً بناقل حركة يدوي من ست سرعات يدفع العجلات الخلفية، وقد قطعت مسافة 1,300 كيلومتر فقط."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:59.059785+00:00"
-  },
-  {
-    "id": "64dc535e4216a268",
-    "titleAr": "جاي لينو يتسلم سيارة سينجر المصنوعة من ألياف الكربون الأخضر",
-    "titleOriginal": "Jay Leno Just Took Delivery Of This Green Carbon Fiber Czinger",
-    "summaryAr": "تسلم الكوميدي الشهير جاي لينو سيارته الجديدة كلياً من طراز سينجر 21 سي فيماكس المصنوعة بالكامل من ألياف الكربون الأخضر.",
-    "aiSummaryAr": "تتميز سيارة جاي لينو الخارقة الجديدة بمواصفات فريدة ووزن خفيف مع قدرات تسارع مذهلة.",
-    "whatsNewAr": [
-      "تسليم سيارة سينجر 21 سي فيماكس المصنوعة من ألياف الكربون الأخضر لجاي لينو.",
-      "المحرك الهجين يولد قوة إجمالية تصل إلى 1250 حصاناً مع سرعة قصوى تبلغ 407 كم/ساعة.",
-      "تصميم داخلي وخارجي فريد مع مقاعد دلوية ومقصورة مغطاة بألياف الكربون والخياطة الخضراء."
-    ],
-    "keyMetrics": [
-      "1250 حصاناً",
-      "407 كم/س",
-      "1.9 ثانية للتسارع"
-    ],
-    "categoryId": "supercars",
-    "reportType": "news",
-    "stage": "delivery",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "europe",
-      "usa"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.carscoops.com/img/gallery/jay-leno-just-took-delivery-of-this-green-carbon-fiber-czinger/l-intro-1798582963.jpg",
-    "galleryUrls": [
-      "https://www.carscoops.com/img/gallery/jay-leno-just-took-delivery-of-this-green-carbon-fiber-czinger/l-intro-1798582963.jpg"
-    ],
-    "sourceName": "Carscoops",
-    "sourceUrl": "https://www.carscoops.com/2359537/jay-leno-czinger-21c/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-29T22:24:45+00:00",
-    "fetchedAt": "2026-12-30T15:43:02.235969+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "حصل جامع السيارات الشهير والكوميدي المعروف جاي لينو على أحدث إضافاته المميزة، وهي سيارة \"سينجر 21 سي فيماكس\" المصنوعة في لوس أنجلوس، لتنضم إلى مجموعته الفريدة من نوعها وتنافس أرقى السيارات الخارقة في العالم.",
-      "تعود معرفة لينو بمؤسس الشركة كيفن سينجر إلى عام 2017 حين قاد نموذج \"دايفرجنت بليد\" ثلاثي الأبعاد، ليتطور هذا النموذج لاحقاً ويصبح سيارة 21 سي التي أبصرت النور عام 2020 وتطورت بشكل ملحوظ حتى تسلم نسختها النهائية.",
-      "تتألق السيارة من الخارج بطلاء خارجي يغطي كل شبر تقريباً من ألياف الكربون المعالجة بلون أخضر يُعرف بـ \"راتلسنيك غرين\"، مع قضبان سقف من الكربون التقليدي وعجلات فضية مذهلة مزودة بإطارات ميشلان بايلوت سبورت كب 2.",
-      "تُعد نسخة فيماكس مخصصة للسرعات القصوى مقارنة بنخة القوة السفلية العالية، إذ تبلغ سرعتها القصوى 407 كم/ساعة وتنتج قوة سفلية تصل إلى 1500 كيلوغرام عند السرعات القصوى، مع تصميم خلفي طويل يشبه بوغاتي تشيرون سوبر سبورت.",
-      "تعتمد السيارة على محرك V8 ثنائي التيربو سعة 2.8 لتر يولد 750 حصاناً، متصلاً بنظام هجين يرفع القوة الإجمالية إلى 1250 حصاناً، لتتسارع من الصفر إلى 100 كم/ساعة في غضون 1.9 ثانية فقط بينما يبلغ وزنها الجاف 1600 كيلوغرام."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:59.059788+00:00"
-  },
-  {
-    "id": "939dfc835fd5e8d1",
-    "titleAr": "عودة تويوتا GR سيليكا برالي كار بقوة 300 حصان في طوكيو أوتو سالون",
-    "titleOriginal": "300-HP Toyota GR Celica Rally Car to Debut at Tokyo Auto Salon",
-    "summaryAr": "تستعد تويوتا للكشف عن سيارة GR سيليكا رالي كار بقوة 300 حصان خلال فعاليات معرض طوكيو أوتو سالون القادم.",
-    "aiSummaryAr": "تويوتا تعيد إحياء اسم سيليكا العريق عبر نسخة سباقات مخصصة لبطولة العالم للرالي.",
-    "whatsNewAr": [
-      "الكشف عن تويوتا GR سيليكا رالي 1 المخصصة لبطولة العالم للرالي 2027.",
-      "الاعتماد على محرك ثلاثي الأسطوانات سعة 1.6 لتر بقوة تقريبية تصل إلى 300 حصان.",
-      "عرض السيارة في معرض طوكيو أوتو سالون بجانب طرازات GR المعدلة."
-    ],
-    "keyMetrics": [
-      "300 حصان",
-      "1.6 لتر"
-    ],
-    "categoryId": "racing",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "A",
-    "importanceScore": 9,
-    "priorityScore": 24,
-    "regionIds": [
-      "world",
-      "usa",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "toyota"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/e5b9755e-1505-4538-a632-fdc28298c0d7.jpg",
-    "galleryUrls": [
-      "https://hips.hearstapps.com/hmg-prod/images/e5b9755e-1505-4538-a632-fdc28298c0d7.jpg"
-    ],
-    "sourceName": "Car and Driver",
-    "sourceUrl": "https://www.caranddriver.com/news/a74813152/toyota-gr-celica-rally1-debut/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-29T22:00:36+00:00",
-    "fetchedAt": "2026-12-30T15:43:02.234563+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "كشفت شركة تويوتا تاريخياً عن أول طراز سيليكا في معرض طوكيو للسيارات عام 1970، لتستمر على مدار 36 عاماً في بناء سمعة مرموقة بفضل إنجازاتها الكبيرة في بطولات الرالي العالمية ضمن فئتي المجموعة ب والمجموعة أ.",
-      "ستشهد العاصمة اليابانية طوكيو الشهر المقبل العرض الأول لسيارة \"تويوتا جي آر سيليكا رالي 1\" الجديدة كلياً والمصممة للمنافسة بأعلى المستويات ضمن بطولة العالم للرالي التابعة للاتحاد الدولي للسيارات لعام 2027.",
-      "ستشارك السيارة الجديدة تحت راية فريق تويوتا ريسينغ بجانب طراز ياريس رالي 1، وستعتمد على نفس محرك الثلاث أسطوانات سعة 1.6 لتر المزود بشاحن توربو والمستخدم في طراز ياريس الإنتاجي ليولد نحو 300 حصان.",
-      "على الرغم من أن الصور الترويجية تخفي الكثير من تفاصيل التصميم النهائي، إلا أنها تلمح إلى شبكة أمامية مستطيلة حادة ومصابيح أمامية شبه منحرفة وغطاء محرك بتصميم هجومي يضم تجاعيد بارزة.",
-      "إلى جانب سيارة السباق المخصصة للمحترفين، تلمح تويوتا باستمرار لاحتمالية عودة اسم سيليكا إلى خطوط الإنتاج التجاري باسم \"سيليكا سبورت\" في المستقبل القريب، بينما ستعرض السيارة الحالية بجانب إصدارات خاصة أخرى في معرض طوكيو."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:59.059791+00:00"
   }
 ]
