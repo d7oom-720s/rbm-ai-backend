@@ -1,5 +1,313 @@
 [
   {
+    "id": "34b03b433b639ffa",
+    "titleAr": "تجربة هيونداي باليسيد هبرد 2027: الخيار العائلي الأسهل لهذا العام",
+    "titleOriginal": "Driven: 2027 Hyundai Palisade Hybrid Is The Easiest Family Buy Of The Year",
+    "summaryAr": "خضعت هيونداي باليسيد هبرد الجديدة كلياً لفئة Calligraphy لتجربة قيادة مطولة تكشف عن كفاءة نظامها الهجين ومقصورتها الفاخرة.",
+    "aiSummaryAr": "تقدم الجيل الثاني من هيونداي باليسيد منظومة دفع هجينة تجمع بين محرك توربيني ومحركين كهربائيين، مع مقصورة فاخرة تنافس العلامات الألمانية.",
+    "bodyParagraphsAr": [
+      "عندما خضعت هيونداي باليسيد للاختبار في عام 2024، اعتبرت حزمة متكاملة، لكنها افتقرت إلى محرك يتسم بالكفاءة العالية في استهلاك الوقود رغم سلاسة محرك V6 السابق. والآن، يأتي الجيل الجديد كلياً ليقدم ولأول مرة خياراً هجيناً انتظرته العائلة طويلاً.",
+      "أصبح الجيل الجديد أطول بمقدار 2.7 بوصة ليصل الإجمالي إلى 199.4 بوصة، مع زيادة قاعدة العجلات لتعزيز المساحة الداخلية. وتوفر السيارة مساحة شحن تبدأ من 19.1 قدم مكعب خلف الصف الثالث وتصل إلى 86.7 قدم مكعب عند طي الصفين الخلفيين بالكامل، دون أي تضحية بالمساحة لصالح البطارية.",
+      "إلى جانب محرك V6 الاختياري بسعة 3.5 لتر وقوة 287 حصاناً وعزم 260 رطل-قدم، تبرز المنظومة الهجينة الجديدة التي تتألف من محرك رباعي الأسطوانات توربيني سعة 2.5 لتر مع محركين كهربائيين مدمجين في ناقل الحركة الآلي من ست سرعات، مما حسّن بشكل هائل من كفاءة استهلاك الوقود.",
+      "تتمتع باليسيد الجديدة بحضور قوي على الطريق بفضل غطائها المحرك المسطح وأعمدتها القائمة وتصميمها الصندوقي الذي يحقق معامل سحب يبلغ 0.31. وتحصل فئة Calligraphy التجريبية على عجلات قياس 21 بوصة ومصابيح نهارية عمودية مميزة.",
+      "ترتقي المقصورة الداخلية بمستويات الفخامة لمنافسة علامات مثل BMW وميرسيدس ولكزس، حيث تضم فئة Calligraphy فرش جلد نابا ومقاعد كابتن مقلوبة في الصفين الأول والثاني مع مسند أرجل مدمج وتدفئة حتى في صف المقاعد الثالث."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "إضافة محرك هجين توربيني سعة 2.5 لتر لأول مرة",
+      "زيادة الطول الإجمالي وقاعدة العجلات لتوسيع المقصورة",
+      "مقصورة فاخرة بفئة Calligraphy تنافس السيارات الألمانية"
+    ],
+    "keyMetrics": [
+      "199.4 in",
+      "287 hp",
+      "0.31 drag coefficient"
+    ],
+    "specsTable": [
+      {
+        "label": "Strengths",
+        "value": "Weaknesses"
+      }
+    ],
+    "categoryId": "reviews",
+    "reportType": "review",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 8,
+    "priorityScore": 12,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "south_korea"
+    ],
+    "countryCode": "KR",
+    "countryAr": "كوريا الجنوبية",
+    "brandIds": [
+      "hyundai"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/valnet-auto-thumbnail-25-6fe445160b94c66b1de9e954a95e2ca2.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-21.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-22.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-23.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-5.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-13.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/valnet-auto-thumbnail-25-6fe445160b94c66b1de9e954a95e2ca2.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-21.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-22.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-23.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-5.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-13.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/2027-hyundai-palisade-hybrid-test-drive-review/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T18:30:18+00:00",
+    "fetchedAt": "2026-12-31T18:38:20.869410+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "1e4dac55e6e1aae9",
+    "titleAr": "تويوتا سوبرا الجيل الثاني (Mk2): مصابيح قابلة للطي وأداء سداسي الأسطوانات",
+    "titleOriginal": "Toyota Supra Mk2: Pop-Up Headlights, Rear-Wheel Drive, And Straight-Six Charm",
+    "summaryAr": "نظرة تفصيلية على تاريخ تويوتا سوبرا Mk2 بجيلها A60، مواصفاتها الميكانيكية، ونظام الدفع الخلفي الذي رسخ مكانتها كسيارة رياضية كلاسيكية محبوبة.",
+    "aiSummaryAr": "يستعرض التقرير الجذور التاريخية وتفاصيل أداء الجيل الثاني من تويوتا سوبرا الفاصل بين الفخامة والأداء الرياضي، وتقييم جدول الأسعار والمواصفات.",
+    "bodyParagraphsAr": [
+      "تعتبر تويوتا سوبرا واحدة من أعرق الشارات وأكثرها شهرة في عالم السيارات، حيث لعبت دورًا بارزًا في الثقافة الشعبية بفضل أفلام السرعة وألعاب الفيديو، فضلاً عن كونها بوابة دخول اقتصادية لعشاق القيادة الحماسية. وبينما يحظى الجيل الرابع Mk4 بشهرة واسعة بسبب محرك 2JZ وقدراته الخارقة في التعديل، فإن الأجيال السابقة وضعت حجر الأساس لهذه الأسطورة.",
+      "وصلت سوبرا Mk2، المعروفة بـ جيل A60، إلى الشواطئ الأمريكية في عام 1982 بعد مسيرة استمرت ثلاثة أجيال لسابقتها سيليكا سوبرا Mk1. تحولت تويوتا تدريجياً لتجعل من سوبرا سيارة رياضية مستقلة بمواصفات فريدة، حيث توفرت بنسختين رئيسيتين هما L-Type الفاخرة وP-Type عالية الأداء، مع مشاركة لوتس في ضبط الشاصي ونظام التعليق المستقل لأول مرة.",
+      "اعتمدت السيارة على محرك سداسي الأسطوانات بتصميم متتابع يحمل الرمز 5M-GE، بسعة تنافسية ونظام حقن إلكتروني للوقود، ليبدأ إنتاج عام 1982 بقوة 145 حصانًا، ثم ارتفع تدريجياً إلى 150 حصانًا في 1983، و160 حصانًا في 1984، وصولاً إلى 161 حصانًا في طرازات 1985 و1986.",
+      "تميزت السيارة بتصميم هجومي حاد يضم مصابيح أمامية قابلة للطي ومقدمة إسفينية الشكل، مع توسيع قاعدة العجلات لزيادة المساحة الداخلية. تميزت الفئة الرياضية P-Type بأقواس عجلات عريضة وإطارات ضخمة، إلى جانب نظام تفاضلي محدود الانزلاق (LSD)، في حين ركزت فئة L-Type على التجهيزات الفاخرة والمقاعد القابلة للطي.",
+      "على صعيد المقصورة، قدمت سوبرا Mk2 نقلة نوعية عبر نوافذ وأقفال كهربائية، وتحكم آلي بالمناخ، ونظام تثبيت السرعة، وخيار لوحة عدادات رقمية متطورة، مع نظام صوتي فاخر يضم مضخم بقوة 105 واط ومعادل صوت سباعي النطاق."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "محرك 5M-GE سداسي الأسطوانات بقوة تصل إلى 161 حصانًا",
+      "توفر نسختين متميزتين للأداء والفخامة (P-Type وL-Type)",
+      "نظام تعليق خلفي مستقل تم تطويره بلمسات من لوتس"
+    ],
+    "keyMetrics": [
+      "161 hp",
+      "6,000 rpm"
+    ],
+    "specsTable": [
+      {
+        "label": "Engine",
+        "value": "2.8L NA Inline-six"
+      },
+      {
+        "label": "Horsepower",
+        "value": "145–161 hp"
+      },
+      {
+        "label": "Torque",
+        "value": "155–169 lb-ft"
+      },
+      {
+        "label": "Transmission",
+        "value": "5-speed Manual/ 4-speed Automatic"
+      },
+      {
+        "label": "Drivetrain",
+        "value": "RWD"
+      }
+    ],
+    "categoryId": "reviews",
+    "reportType": "review",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 24,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "toyota"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "toyota-supra"
+    ],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1983-toyota-supra-rear-three-quarter.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1998001_1983_celica_supra-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-engine-bay.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-front-passenger-side-high.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-driver-side-profile.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-rear-passenger-side-profile-low.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-rear-badge.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1983-toyota-supra-rear-three-quarter.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1998001_1983_celica_supra-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-engine-bay.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-front-passenger-side-high.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-driver-side-profile.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-rear-passenger-side-profile-low.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-rear-badge.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/mk2-toyota-supra-buyers-guide/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T18:00:18+00:00",
+    "fetchedAt": "2026-12-31T18:38:20.868822+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "d35f60438c8bec57",
+    "titleAr": "فورد فيستا قد تعود عام 2029 بلمسة أوروبية وبنية رينو الكهربائية",
+    "titleOriginal": "Ford Fiesta May Return By 2030, But With A French Accent",
+    "summaryAr": "تخطط فورد لإحياء اسم فيستا ضمن خططها الأوروبية الجديدة عبر التعاون مع رينو لاستخدام منصة رينو 5 الكهربائية في طرازات جديدة كلياً بحلول عام 2028.",
+    "aiSummaryAr": "تستعد فورد لطرح خمس سيارات صغيرة جديدة في أوروبا بالتعاون مع رينو وجيلي، مع توقعات بعودة اسم فيستا كسيارة هاتشباك كهربائية تعتمد على منصة رينو 5.",
+    "bodyParagraphsAr": [
+      "تستعد شركة فورد لتغيير استراتيجيتها في السوق الأوروبية عبر الكشف عن مجموعة من المركبات الصغيرة الجديدة، والتي قد تشهد عودة اسم فيستا الشهير ولكن بلغة تصميم وهندسة أوروبية مشتركة.",
+      "كشف جيم بومبيك رئيس قطاع فورد في أوروبا لمجلة أوتوكار أن أربعاً من أصل خمس سيارات صغيرة جديدة سيتم تطويرها بالتعاون مع شركات تصنيع أخرى، حيث ستعتمد سيارة هاتشباك تحت المدمجة وكروس أوفر على منصة رينو 5 لتظهرا في عام 2028.",
+      "تتميز هذه المركبات بطابع رياضي مستوحى من عالم الراليات، وأكد بومبيك أنها لن تكون مجرد إعادة شعار بل سيارات فورد حقيقية جرى تعديل منصتها الفرنسية لتلائم معايير العلامة الأمريكية، مع توقعات بتقديم خيارات طاقة كهربائية بالكامل.",
+      "تتراوح سعات البطاريات في منصة رينو 5 والنسخ الرياضية التابعة لها مثل ألبين إيه 290 بين 40 كيلوواط ساعة و52 كيلوواط ساعة، مع قدرات محرك تتراوح من 148 حصاناً وصولاً إلى 215 حصاناً للنسخ عالية الأداء.",
+      "إلى جانب التعاون مع رينو، تخطط فورد لتقديم طرازين أكبر حجمًا بالتعاون مع شركة جيلي بحلول عام 2030، بينما سيكون الطراز الوحيد المطور بالكامل داخل الشركة هو سيارة مستوحاة من عائلة برونكو وتعمل بنظام هجين."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "احتمالية عودة اسم فيستا في عام 2028 اعتماداً على منصة رينو 5.",
+      "تطوير طرازات جديدة بالتعاون مع رينو وجيلي وطراز هجين مستوحى من برونكو.",
+      "خيارات محركات كهربائية بقوة تصل إلى 215 حصاناً للنسخ الرياضية المحتملة."
+    ],
+    "keyMetrics": [
+      "148 hp",
+      "215 hp",
+      "40 kWh"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "ford"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/07/ford-fiesta-st-2.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/2026_ready_set_ford_5_pv_lineup_16x9-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/06/alpine-a290-gts-alpine-vision-blue-44.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/2025-ford-capri-ev.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/07/ford-fiesta-st-2.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/2026_ready_set_ford_5_pv_lineup_16x9-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/06/alpine-a290-gts-alpine-vision-blue-44.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/2025-ford-capri-ev.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/ford-fiesta-future-ev-details-december-2026/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T17:01:19+00:00",
+    "fetchedAt": "2026-12-31T18:38:20.869262+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "21f1bf30d416c3ee",
+    "titleAr": "بورش 911 كاريرا المستعملة: هل تمثل صفقة استثمارية ذكية مقارنة بطرازات GT3؟",
+    "titleOriginal": "The GT3 Steals Every Headline, But A Used Base Porsche 911 Is Also A Sound Investment",
+    "summaryAr": "بينما تخطف طرازات بورش 911 GT3 وTurbo الأضواء، تقدم النسخة القياسية 911 كاريرا خيارًا موثوقًا للاستثمار الذكي واقتناء سيارة رياضية بأسعار معقولة نسبياً في السوق المستعمل.",
+    "aiSummaryAr": "يحلل التقرير أداء السوق وقيم إعادة البيع لجيل 992 من بورش 911 كاريرا، موضحاً الفروق السعرية بين الموديلات المختلفة وكيف تقدم الطرازات المبكرة فرصة اقتناء اقتصادية.",
+    "bodyParagraphsAr": [
+      "تعتبر بورش 911 أيقونة حقيقية في عالم السيارات، حيث يعود تاريخ اسمها إلى عام 1965 في الولايات المتحدة، وتطورت عبر العقود لتصبح أكبر وأقوى وأكثر تعقيدًا من الناحية التقنية وصولاً إلى جيل 992 الحالي. اشتهرت عائلة بورش 911 بقدرتها الفائقة على الاحتفاظ بقيمتها، ولا يشكل جيل 992 استثناءً لهذه القاعدة المتجذرة.",
+      "في حين ترتفع قيمة النسخ المحدودة مثل GT3 وTurbo بشكل ملحوظ بعد التسليم نظرًا لقلة المعروض وارتفاع الطلب، فإن قيمة طراز كاريرا القياسي تتصرف بشكل أقرب للسيارات المستعملة العادية مع انخفاض طفيف ومدروس، مما يجعله الخيار الأنسب لمن يبحث عن صفقة متوازنة في عالم السيارات الرياضية الحديثة.",
+      "انطلق جيل 992 في السوق الأمريكي لطراز عام 2020 محتفظًا بقاعدة العجلات مع تعديلات تصميمية شملت الغطاء الأمامي وشريط إضاءة خلفي متصل. ميكانيكياً، حصلت كاريرا القياسية على ناقل حركة ثنائي القابض PDK من 8 سرعات ومحرك سداسي الأسطوانات مسطح سعة 3.0 لتر مزود بشاحني توربو يولد 379 حصانًا و331 رطل-قدم من عزم الدوران، بينما تطلب الحصول على ناقل يدوي الانتقال إلى طراز كاريرا T الذي ظهر في عام 2023.",
+      "شهد عام 2025 تقديم التحديث المنتصفجي للجيل المسمى 992.2، والذي جلب نسخة GTS T الهجينة بقوة 532 حصانًا، بينما تلقت كاريرا القياسية مبردًا هوائيًا مستوحى من فئة توربو وشواحن توربو من طراز GTS السابق لترتفع القوة إلى 388 حصانًا. كما حصلت المقصورة على لوحة عدادات رقمية بالكامل بشاشة منحنية مقاس 12.6 بوصة ومساحة تخزين مبردة للهواتف الذكية مع شحن لاسلكي.",
+      "تتباين الأسعار في سوق المستعمل بناءً على سنة الإنتاج؛ حيث تراوح متوسط سعر طراز عام 2020 حول 100,000 دولار خلال الأشهر الـ 12 الماضية، بينما ترتفع الأسعار لتصل إلى ما بين 125,000 و130,000 دولار لطرازات 2023 و2024، مع ملاحظة أن الطرازات المحدثة لم تبدأ في الوصول إلى صالات العرض إلا في خريف عام 2024."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "محرك محدث يولد 388 حصانًا لطراز 992.2",
+      "مقصورة رقمية بشاشة منحنية مقاس 12.6 بوصة",
+      "مساحة تبريد داخلية مخصصة للهواتف الذكية"
+    ],
+    "keyMetrics": [
+      "388 hp",
+      "3.0L",
+      "12.6-inch"
+    ],
+    "specsTable": [],
+    "categoryId": "prices",
+    "reportType": "review",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "porsche"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/porsche-911_carrera-2025-1280-5a22530d4779aad1ba33b49465fe0fcb77-1.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-1.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-2.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-3.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-4.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/05/2025-porsche-911-carrera-4.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/2025-porsche-911-carrera.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/porsche-911_carrera-2025-1280-5a22530d4779aad1ba33b49465fe0fcb77-1.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-1.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-2.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-3.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-4.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/05/2025-porsche-911-carrera-4.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/2025-porsche-911-carrera.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/base-porsche-911-carrera-used-bargain-compared-turbo-gt3/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T16:04:18+00:00",
+    "fetchedAt": "2026-12-31T18:38:20.868606+00:00",
+    "extraSources": []
+  },
+  {
     "id": "defd46b399912cad",
     "titleAr": "مرسيدس CLA الهجينة تحظى بنظام الدفع الرباعي 4Matic لأول مرة في 2027",
     "titleOriginal": "Mercedes CLA Hybrid Will Get All-Wheel Drive For The First Time In 2027",
@@ -374,6 +682,128 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T14:00:00+00:00",
     "fetchedAt": "2026-12-31T15:42:24.375642+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "dd6ddce12197ab4e",
+    "titleAr": "هوندا سيفيك تايب آر المتطرفة: هل تكون أقل حصرية مما نعتقد؟",
+    "titleOriginal": "Honda's Hardcore Civic Type R Might Not Be As Exclusive As You'd Think",
+    "summaryAr": "تخطط وكالات هوندا في اليابان لمنح الأولوية لمالكي سيفيك تايب آر الحاليين، بينما تتخلى الخطط الأمريكية عن أي قواعد أولوية.",
+    "aiSummaryAr": "تكشف خطط الوكلاء اليابانيين عن تفضيل مالكي الطراز الحالي للحصول على النسخ الجديدة، في حين تتجه السوق الأمريكية نحو نهج مختلف بلا قيود أولوية.",
+    "bodyParagraphsAr": [
+      "تتجه أنظار عشاق السيارات الرياضية نحو الخطط المستقبلية لسيارة هوندا سيفيك تايب آر المتطرفة، حيث كشفت المؤشرات الأولية عن توجهات مختلفة بين السوق اليابانية والأسواق العالمية الأخرى.",
+      "تعتمد خطط الوكلاء في اليابان على منح الأولوية لمالكي سيفيك تايب آر الحاليين عند تخصيص الوحدات الجديدة، وهو ما يعكس رغبة واضحة في مكافأة العملاء الأوفياء للعلامة.",
+      "في المقابل، أكدت شركة هوندا أن خططها الرسمية في السوق الأمريكية ستتوقف قبل فرض أي قواعد أولوية صارمة مشابهة للخطط اليابانية، مما يفتح الباب أمام قاعدة أوسع من المشترين الجدد.",
+      "تواصل هوندا تعزيز مكانة سيارتها الرياضية الأيقونية من خلال الحفاظ على الأداء الميكانيكي المتميز والتصميم الهجومي الذي يترقبه عشاق الأداء العالي بفارغ الصبر."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [
+      "خطط الوكلاء اليابانيين تفضل مالكي سيفيك تايب آر الحاليين.",
+      "هوندا تؤكد خلو خططها الأمريكية من قواعد الأولوية."
+    ],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 24,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "honda"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/E6XBGB/s3/honda-civic-type-r-hrc.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/E6XBGB/s3/honda-civic-type-r-hrc.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820572/honda-civic-typer-hrc-production-numbers/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T14:00:00+00:00",
+    "fetchedAt": "2026-12-31T18:38:20.868954+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "26c87fad5aeda144",
+    "titleAr": "تويوتا تغلق مصنع موتوماتشي الأسطوري وتعد بعودة أكثر قوة",
+    "titleOriginal": "Toyota Shutting Factory That Built LFA, Mk4 Supra, Promises Comeback Will Be Even Greater",
+    "summaryAr": "تستعد تويوتا لإغلاق مصنع موتوماتشي التاريخي بحلول عام 2029 لإعادة بنائه بالكامل وتجهيزه بأنظمة الذكاء الاصطناعي والروبوتات ليفتح أبوابه في 2033.",
+    "aiSummaryAr": "تخطط تويوتا لهدم وإعادة بناء مصنع موتوماتشي الأسطوري لتطبيق أحدث تقنيات التصنيع والذكاء الاصطناعي، مع استمرار مصنع جي آر فاكتوري في العمل.",
+    "bodyParagraphsAr": [
+      "أعلنت شركة تويوتا عن قرار تاريخي يقضي بإغلاق أحد أهم وأعرق مصانعها، وهو مصنع موتوماتشي في مدينة تويوتا، والذي يعد أول مصنع سيارات مخصص بالكامل في قارة آسيا وبدأ بناؤه عام 1958.",
+      "يشمل هذا الإغلاق المقرر بحلول عام 2029 عملية تحول جذرية أطلقت عليها تويوتا اسم \"روكيو كاكوشين\" (التجديد والابتكار)، حيث سيتم إيقاف خطوط الإنتاج الجماعي لاستبدال المرافق والمباني بالكامل وتركيب أنظمة التشغيل الآلي للسيارات الإصدار 3.0.",
+      "أوضح رئيس الشركة كينتا كون أن المصنع الجديد سيركز على العنصر البشري ودمج الذكاء الاصطناعي مع نظام إنتاج تويوتا، بينما سيظل مصنع \"جي آر فاكتوري\" المتخصص في السيارات الرياضية بمنأى عن الإغلاق الشامل لضمان استمرار تطوير مهارات التصنيع المتقدمة.",
+      "من المقرر أن يعيد المصنع فتح أبوابه في عام 2033 بالتزامن مع الاحتفال بمرور 100 عام على تأسيس قسم السيارات التابع لشركة تويودا للأعمال النسيجية الآلية، ليصبح بعد إعادة بنائه واحداً من أفضل مصانع السيارات في العالم.",
+      "شهد مصنع موتوماتشي منذ افتتاحه عام 1959 إنتاج ما يقرب من 12.5 مليون مركبة شملت 37 طرازاً مختلفاً، أبرزها الجيل الأول من كراون، وسوارير، وبريوس، وميراي، بالإضافة إلى احتضانه لورشة لكزس إل إف إيه الشهيرة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "إغلاق مصنع موتوماتشي التاريخي بحلول عام 2029 وإعادة افتتاحه في 2033.",
+      "تطبيق أنظمة الذكاء الاصطناعي والتشغيل الآلي 3.0 ضمن عملية إعادة بناء شاملة.",
+      "استثناء مصنع جي آر فاكتوري من الإغلاق التام واستمرار تطويره."
+    ],
+    "keyMetrics": [
+      "1958",
+      "2029",
+      "2033"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "official",
+    "stage": "production",
+    "tier": "A",
+    "importanceScore": 9,
+    "priorityScore": 24,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "toyota"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "toyota-supra",
+      "lexus-lfa"
+    ],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2025-toyota-bz4xxawd-exterior-417.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/20261223_01_01-d86192cd4c34a75cc036ac53c8caed66.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/toyota_news_1121_05_en-4114df19542fc06018e8da5a010ac060.png?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/lexus-lfa-2011-1280-64045f73a9bbde78750b628d00c697f262.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2025-toyota-bz4xxawd-exterior-417.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/20261223_01_01-d86192cd4c34a75cc036ac53c8caed66.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/toyota_news_1121_05_en-4114df19542fc06018e8da5a010ac060.png?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/lexus-lfa-2011-1280-64045f73a9bbde78750b628d00c697f262.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/toyota-motomachi-plant-closure-rebuild/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T13:02:18+00:00",
+    "fetchedAt": "2026-12-31T18:38:20.869117+00:00",
     "extraSources": []
   },
   {

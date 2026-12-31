@@ -1,5 +1,313 @@
 [
   {
+    "id": "34b03b433b639ffa",
+    "titleAr": "تجربة هيونداي باليسيد هبرد 2027: الخيار العائلي الأسهل لهذا العام",
+    "titleOriginal": "Driven: 2027 Hyundai Palisade Hybrid Is The Easiest Family Buy Of The Year",
+    "summaryAr": "خضعت هيونداي باليسيد هبرد الجديدة كلياً لفئة Calligraphy لتجربة قيادة مطولة تكشف عن كفاءة نظامها الهجين ومقصورتها الفاخرة.",
+    "aiSummaryAr": "تقدم الجيل الثاني من هيونداي باليسيد منظومة دفع هجينة تجمع بين محرك توربيني ومحركين كهربائيين، مع مقصورة فاخرة تنافس العلامات الألمانية.",
+    "bodyParagraphsAr": [
+      "عندما خضعت هيونداي باليسيد للاختبار في عام 2024، اعتبرت حزمة متكاملة، لكنها افتقرت إلى محرك يتسم بالكفاءة العالية في استهلاك الوقود رغم سلاسة محرك V6 السابق. والآن، يأتي الجيل الجديد كلياً ليقدم ولأول مرة خياراً هجيناً انتظرته العائلة طويلاً.",
+      "أصبح الجيل الجديد أطول بمقدار 2.7 بوصة ليصل الإجمالي إلى 199.4 بوصة، مع زيادة قاعدة العجلات لتعزيز المساحة الداخلية. وتوفر السيارة مساحة شحن تبدأ من 19.1 قدم مكعب خلف الصف الثالث وتصل إلى 86.7 قدم مكعب عند طي الصفين الخلفيين بالكامل، دون أي تضحية بالمساحة لصالح البطارية.",
+      "إلى جانب محرك V6 الاختياري بسعة 3.5 لتر وقوة 287 حصاناً وعزم 260 رطل-قدم، تبرز المنظومة الهجينة الجديدة التي تتألف من محرك رباعي الأسطوانات توربيني سعة 2.5 لتر مع محركين كهربائيين مدمجين في ناقل الحركة الآلي من ست سرعات، مما حسّن بشكل هائل من كفاءة استهلاك الوقود.",
+      "تتمتع باليسيد الجديدة بحضور قوي على الطريق بفضل غطائها المحرك المسطح وأعمدتها القائمة وتصميمها الصندوقي الذي يحقق معامل سحب يبلغ 0.31. وتحصل فئة Calligraphy التجريبية على عجلات قياس 21 بوصة ومصابيح نهارية عمودية مميزة.",
+      "ترتقي المقصورة الداخلية بمستويات الفخامة لمنافسة علامات مثل BMW وميرسيدس ولكزس، حيث تضم فئة Calligraphy فرش جلد نابا ومقاعد كابتن مقلوبة في الصفين الأول والثاني مع مسند أرجل مدمج وتدفئة حتى في صف المقاعد الثالث."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "إضافة محرك هجين توربيني سعة 2.5 لتر لأول مرة",
+      "زيادة الطول الإجمالي وقاعدة العجلات لتوسيع المقصورة",
+      "مقصورة فاخرة بفئة Calligraphy تنافس السيارات الألمانية"
+    ],
+    "keyMetrics": [
+      "199.4 in",
+      "287 hp",
+      "0.31 drag coefficient"
+    ],
+    "specsTable": [
+      {
+        "label": "Strengths",
+        "value": "Weaknesses"
+      }
+    ],
+    "categoryId": "reviews",
+    "reportType": "review",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 8,
+    "priorityScore": 12,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "south_korea"
+    ],
+    "countryCode": "KR",
+    "countryAr": "كوريا الجنوبية",
+    "brandIds": [
+      "hyundai"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/valnet-auto-thumbnail-25-6fe445160b94c66b1de9e954a95e2ca2.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-21.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-22.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-23.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-5.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-13.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/valnet-auto-thumbnail-25-6fe445160b94c66b1de9e954a95e2ca2.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-21.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-22.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-23.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-5.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid-13.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-hyundai-palisade-hybrid.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/2027-hyundai-palisade-hybrid-test-drive-review/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T18:30:18+00:00",
+    "fetchedAt": "2026-12-31T18:38:20.869410+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "1e4dac55e6e1aae9",
+    "titleAr": "تويوتا سوبرا الجيل الثاني (Mk2): مصابيح قابلة للطي وأداء سداسي الأسطوانات",
+    "titleOriginal": "Toyota Supra Mk2: Pop-Up Headlights, Rear-Wheel Drive, And Straight-Six Charm",
+    "summaryAr": "نظرة تفصيلية على تاريخ تويوتا سوبرا Mk2 بجيلها A60، مواصفاتها الميكانيكية، ونظام الدفع الخلفي الذي رسخ مكانتها كسيارة رياضية كلاسيكية محبوبة.",
+    "aiSummaryAr": "يستعرض التقرير الجذور التاريخية وتفاصيل أداء الجيل الثاني من تويوتا سوبرا الفاصل بين الفخامة والأداء الرياضي، وتقييم جدول الأسعار والمواصفات.",
+    "bodyParagraphsAr": [
+      "تعتبر تويوتا سوبرا واحدة من أعرق الشارات وأكثرها شهرة في عالم السيارات، حيث لعبت دورًا بارزًا في الثقافة الشعبية بفضل أفلام السرعة وألعاب الفيديو، فضلاً عن كونها بوابة دخول اقتصادية لعشاق القيادة الحماسية. وبينما يحظى الجيل الرابع Mk4 بشهرة واسعة بسبب محرك 2JZ وقدراته الخارقة في التعديل، فإن الأجيال السابقة وضعت حجر الأساس لهذه الأسطورة.",
+      "وصلت سوبرا Mk2، المعروفة بـ جيل A60، إلى الشواطئ الأمريكية في عام 1982 بعد مسيرة استمرت ثلاثة أجيال لسابقتها سيليكا سوبرا Mk1. تحولت تويوتا تدريجياً لتجعل من سوبرا سيارة رياضية مستقلة بمواصفات فريدة، حيث توفرت بنسختين رئيسيتين هما L-Type الفاخرة وP-Type عالية الأداء، مع مشاركة لوتس في ضبط الشاصي ونظام التعليق المستقل لأول مرة.",
+      "اعتمدت السيارة على محرك سداسي الأسطوانات بتصميم متتابع يحمل الرمز 5M-GE، بسعة تنافسية ونظام حقن إلكتروني للوقود، ليبدأ إنتاج عام 1982 بقوة 145 حصانًا، ثم ارتفع تدريجياً إلى 150 حصانًا في 1983، و160 حصانًا في 1984، وصولاً إلى 161 حصانًا في طرازات 1985 و1986.",
+      "تميزت السيارة بتصميم هجومي حاد يضم مصابيح أمامية قابلة للطي ومقدمة إسفينية الشكل، مع توسيع قاعدة العجلات لزيادة المساحة الداخلية. تميزت الفئة الرياضية P-Type بأقواس عجلات عريضة وإطارات ضخمة، إلى جانب نظام تفاضلي محدود الانزلاق (LSD)، في حين ركزت فئة L-Type على التجهيزات الفاخرة والمقاعد القابلة للطي.",
+      "على صعيد المقصورة، قدمت سوبرا Mk2 نقلة نوعية عبر نوافذ وأقفال كهربائية، وتحكم آلي بالمناخ، ونظام تثبيت السرعة، وخيار لوحة عدادات رقمية متطورة، مع نظام صوتي فاخر يضم مضخم بقوة 105 واط ومعادل صوت سباعي النطاق."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "محرك 5M-GE سداسي الأسطوانات بقوة تصل إلى 161 حصانًا",
+      "توفر نسختين متميزتين للأداء والفخامة (P-Type وL-Type)",
+      "نظام تعليق خلفي مستقل تم تطويره بلمسات من لوتس"
+    ],
+    "keyMetrics": [
+      "161 hp",
+      "6,000 rpm"
+    ],
+    "specsTable": [
+      {
+        "label": "Engine",
+        "value": "2.8L NA Inline-six"
+      },
+      {
+        "label": "Horsepower",
+        "value": "145–161 hp"
+      },
+      {
+        "label": "Torque",
+        "value": "155–169 lb-ft"
+      },
+      {
+        "label": "Transmission",
+        "value": "5-speed Manual/ 4-speed Automatic"
+      },
+      {
+        "label": "Drivetrain",
+        "value": "RWD"
+      }
+    ],
+    "categoryId": "reviews",
+    "reportType": "review",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 24,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "toyota"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "toyota-supra"
+    ],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1983-toyota-supra-rear-three-quarter.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1998001_1983_celica_supra-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-engine-bay.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-front-passenger-side-high.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-driver-side-profile.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-rear-passenger-side-profile-low.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-rear-badge.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1983-toyota-supra-rear-three-quarter.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1998001_1983_celica_supra-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-engine-bay.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-front-passenger-side-high.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-driver-side-profile.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-rear-passenger-side-profile-low.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/1982-toyota-celica-supra-rear-badge.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/mk2-toyota-supra-buyers-guide/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T18:00:18+00:00",
+    "fetchedAt": "2026-12-31T18:38:20.868822+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "d35f60438c8bec57",
+    "titleAr": "فورد فيستا قد تعود عام 2029 بلمسة أوروبية وبنية رينو الكهربائية",
+    "titleOriginal": "Ford Fiesta May Return By 2030, But With A French Accent",
+    "summaryAr": "تخطط فورد لإحياء اسم فيستا ضمن خططها الأوروبية الجديدة عبر التعاون مع رينو لاستخدام منصة رينو 5 الكهربائية في طرازات جديدة كلياً بحلول عام 2028.",
+    "aiSummaryAr": "تستعد فورد لطرح خمس سيارات صغيرة جديدة في أوروبا بالتعاون مع رينو وجيلي، مع توقعات بعودة اسم فيستا كسيارة هاتشباك كهربائية تعتمد على منصة رينو 5.",
+    "bodyParagraphsAr": [
+      "تستعد شركة فورد لتغيير استراتيجيتها في السوق الأوروبية عبر الكشف عن مجموعة من المركبات الصغيرة الجديدة، والتي قد تشهد عودة اسم فيستا الشهير ولكن بلغة تصميم وهندسة أوروبية مشتركة.",
+      "كشف جيم بومبيك رئيس قطاع فورد في أوروبا لمجلة أوتوكار أن أربعاً من أصل خمس سيارات صغيرة جديدة سيتم تطويرها بالتعاون مع شركات تصنيع أخرى، حيث ستعتمد سيارة هاتشباك تحت المدمجة وكروس أوفر على منصة رينو 5 لتظهرا في عام 2028.",
+      "تتميز هذه المركبات بطابع رياضي مستوحى من عالم الراليات، وأكد بومبيك أنها لن تكون مجرد إعادة شعار بل سيارات فورد حقيقية جرى تعديل منصتها الفرنسية لتلائم معايير العلامة الأمريكية، مع توقعات بتقديم خيارات طاقة كهربائية بالكامل.",
+      "تتراوح سعات البطاريات في منصة رينو 5 والنسخ الرياضية التابعة لها مثل ألبين إيه 290 بين 40 كيلوواط ساعة و52 كيلوواط ساعة، مع قدرات محرك تتراوح من 148 حصاناً وصولاً إلى 215 حصاناً للنسخ عالية الأداء.",
+      "إلى جانب التعاون مع رينو، تخطط فورد لتقديم طرازين أكبر حجمًا بالتعاون مع شركة جيلي بحلول عام 2030، بينما سيكون الطراز الوحيد المطور بالكامل داخل الشركة هو سيارة مستوحاة من عائلة برونكو وتعمل بنظام هجين."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "احتمالية عودة اسم فيستا في عام 2028 اعتماداً على منصة رينو 5.",
+      "تطوير طرازات جديدة بالتعاون مع رينو وجيلي وطراز هجين مستوحى من برونكو.",
+      "خيارات محركات كهربائية بقوة تصل إلى 215 حصاناً للنسخ الرياضية المحتملة."
+    ],
+    "keyMetrics": [
+      "148 hp",
+      "215 hp",
+      "40 kWh"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "ford"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/07/ford-fiesta-st-2.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/2026_ready_set_ford_5_pv_lineup_16x9-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/06/alpine-a290-gts-alpine-vision-blue-44.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/2025-ford-capri-ev.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/07/ford-fiesta-st-2.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/2026_ready_set_ford_5_pv_lineup_16x9-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/06/alpine-a290-gts-alpine-vision-blue-44.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/2025-ford-capri-ev.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/ford-fiesta-future-ev-details-december-2026/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T17:01:19+00:00",
+    "fetchedAt": "2026-12-31T18:38:20.869262+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "21f1bf30d416c3ee",
+    "titleAr": "بورش 911 كاريرا المستعملة: هل تمثل صفقة استثمارية ذكية مقارنة بطرازات GT3؟",
+    "titleOriginal": "The GT3 Steals Every Headline, But A Used Base Porsche 911 Is Also A Sound Investment",
+    "summaryAr": "بينما تخطف طرازات بورش 911 GT3 وTurbo الأضواء، تقدم النسخة القياسية 911 كاريرا خيارًا موثوقًا للاستثمار الذكي واقتناء سيارة رياضية بأسعار معقولة نسبياً في السوق المستعمل.",
+    "aiSummaryAr": "يحلل التقرير أداء السوق وقيم إعادة البيع لجيل 992 من بورش 911 كاريرا، موضحاً الفروق السعرية بين الموديلات المختلفة وكيف تقدم الطرازات المبكرة فرصة اقتناء اقتصادية.",
+    "bodyParagraphsAr": [
+      "تعتبر بورش 911 أيقونة حقيقية في عالم السيارات، حيث يعود تاريخ اسمها إلى عام 1965 في الولايات المتحدة، وتطورت عبر العقود لتصبح أكبر وأقوى وأكثر تعقيدًا من الناحية التقنية وصولاً إلى جيل 992 الحالي. اشتهرت عائلة بورش 911 بقدرتها الفائقة على الاحتفاظ بقيمتها، ولا يشكل جيل 992 استثناءً لهذه القاعدة المتجذرة.",
+      "في حين ترتفع قيمة النسخ المحدودة مثل GT3 وTurbo بشكل ملحوظ بعد التسليم نظرًا لقلة المعروض وارتفاع الطلب، فإن قيمة طراز كاريرا القياسي تتصرف بشكل أقرب للسيارات المستعملة العادية مع انخفاض طفيف ومدروس، مما يجعله الخيار الأنسب لمن يبحث عن صفقة متوازنة في عالم السيارات الرياضية الحديثة.",
+      "انطلق جيل 992 في السوق الأمريكي لطراز عام 2020 محتفظًا بقاعدة العجلات مع تعديلات تصميمية شملت الغطاء الأمامي وشريط إضاءة خلفي متصل. ميكانيكياً، حصلت كاريرا القياسية على ناقل حركة ثنائي القابض PDK من 8 سرعات ومحرك سداسي الأسطوانات مسطح سعة 3.0 لتر مزود بشاحني توربو يولد 379 حصانًا و331 رطل-قدم من عزم الدوران، بينما تطلب الحصول على ناقل يدوي الانتقال إلى طراز كاريرا T الذي ظهر في عام 2023.",
+      "شهد عام 2025 تقديم التحديث المنتصفجي للجيل المسمى 992.2، والذي جلب نسخة GTS T الهجينة بقوة 532 حصانًا، بينما تلقت كاريرا القياسية مبردًا هوائيًا مستوحى من فئة توربو وشواحن توربو من طراز GTS السابق لترتفع القوة إلى 388 حصانًا. كما حصلت المقصورة على لوحة عدادات رقمية بالكامل بشاشة منحنية مقاس 12.6 بوصة ومساحة تخزين مبردة للهواتف الذكية مع شحن لاسلكي.",
+      "تتباين الأسعار في سوق المستعمل بناءً على سنة الإنتاج؛ حيث تراوح متوسط سعر طراز عام 2020 حول 100,000 دولار خلال الأشهر الـ 12 الماضية، بينما ترتفع الأسعار لتصل إلى ما بين 125,000 و130,000 دولار لطرازات 2023 و2024، مع ملاحظة أن الطرازات المحدثة لم تبدأ في الوصول إلى صالات العرض إلا في خريف عام 2024."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "محرك محدث يولد 388 حصانًا لطراز 992.2",
+      "مقصورة رقمية بشاشة منحنية مقاس 12.6 بوصة",
+      "مساحة تبريد داخلية مخصصة للهواتف الذكية"
+    ],
+    "keyMetrics": [
+      "388 hp",
+      "3.0L",
+      "12.6-inch"
+    ],
+    "specsTable": [],
+    "categoryId": "prices",
+    "reportType": "review",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "porsche"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/porsche-911_carrera-2025-1280-5a22530d4779aad1ba33b49465fe0fcb77-1.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-1.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-2.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-3.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-4.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/05/2025-porsche-911-carrera-4.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/2025-porsche-911-carrera.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/porsche-911_carrera-2025-1280-5a22530d4779aad1ba33b49465fe0fcb77-1.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-1.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-2.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-3.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2020-2024-porsche-911-carrera-4.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/05/2025-porsche-911-carrera-4.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/2025-porsche-911-carrera.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/base-porsche-911-carrera-used-bargain-compared-turbo-gt3/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T16:04:18+00:00",
+    "fetchedAt": "2026-12-31T18:38:20.868606+00:00",
+    "extraSources": []
+  },
+  {
     "id": "defd46b399912cad",
     "titleAr": "مرسيدس CLA الهجينة تحظى بنظام الدفع الرباعي 4Matic لأول مرة في 2027",
     "titleOriginal": "Mercedes CLA Hybrid Will Get All-Wheel Drive For The First Time In 2027",
@@ -374,6 +682,128 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T14:00:00+00:00",
     "fetchedAt": "2026-12-31T15:42:24.375642+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "dd6ddce12197ab4e",
+    "titleAr": "هوندا سيفيك تايب آر المتطرفة: هل تكون أقل حصرية مما نعتقد؟",
+    "titleOriginal": "Honda's Hardcore Civic Type R Might Not Be As Exclusive As You'd Think",
+    "summaryAr": "تخطط وكالات هوندا في اليابان لمنح الأولوية لمالكي سيفيك تايب آر الحاليين، بينما تتخلى الخطط الأمريكية عن أي قواعد أولوية.",
+    "aiSummaryAr": "تكشف خطط الوكلاء اليابانيين عن تفضيل مالكي الطراز الحالي للحصول على النسخ الجديدة، في حين تتجه السوق الأمريكية نحو نهج مختلف بلا قيود أولوية.",
+    "bodyParagraphsAr": [
+      "تتجه أنظار عشاق السيارات الرياضية نحو الخطط المستقبلية لسيارة هوندا سيفيك تايب آر المتطرفة، حيث كشفت المؤشرات الأولية عن توجهات مختلفة بين السوق اليابانية والأسواق العالمية الأخرى.",
+      "تعتمد خطط الوكلاء في اليابان على منح الأولوية لمالكي سيفيك تايب آر الحاليين عند تخصيص الوحدات الجديدة، وهو ما يعكس رغبة واضحة في مكافأة العملاء الأوفياء للعلامة.",
+      "في المقابل، أكدت شركة هوندا أن خططها الرسمية في السوق الأمريكية ستتوقف قبل فرض أي قواعد أولوية صارمة مشابهة للخطط اليابانية، مما يفتح الباب أمام قاعدة أوسع من المشترين الجدد.",
+      "تواصل هوندا تعزيز مكانة سيارتها الرياضية الأيقونية من خلال الحفاظ على الأداء الميكانيكي المتميز والتصميم الهجومي الذي يترقبه عشاق الأداء العالي بفارغ الصبر."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [
+      "خطط الوكلاء اليابانيين تفضل مالكي سيفيك تايب آر الحاليين.",
+      "هوندا تؤكد خلو خططها الأمريكية من قواعد الأولوية."
+    ],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 24,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "honda"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/E6XBGB/s3/honda-civic-type-r-hrc.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/E6XBGB/s3/honda-civic-type-r-hrc.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820572/honda-civic-typer-hrc-production-numbers/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T14:00:00+00:00",
+    "fetchedAt": "2026-12-31T18:38:20.868954+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "26c87fad5aeda144",
+    "titleAr": "تويوتا تغلق مصنع موتوماتشي الأسطوري وتعد بعودة أكثر قوة",
+    "titleOriginal": "Toyota Shutting Factory That Built LFA, Mk4 Supra, Promises Comeback Will Be Even Greater",
+    "summaryAr": "تستعد تويوتا لإغلاق مصنع موتوماتشي التاريخي بحلول عام 2029 لإعادة بنائه بالكامل وتجهيزه بأنظمة الذكاء الاصطناعي والروبوتات ليفتح أبوابه في 2033.",
+    "aiSummaryAr": "تخطط تويوتا لهدم وإعادة بناء مصنع موتوماتشي الأسطوري لتطبيق أحدث تقنيات التصنيع والذكاء الاصطناعي، مع استمرار مصنع جي آر فاكتوري في العمل.",
+    "bodyParagraphsAr": [
+      "أعلنت شركة تويوتا عن قرار تاريخي يقضي بإغلاق أحد أهم وأعرق مصانعها، وهو مصنع موتوماتشي في مدينة تويوتا، والذي يعد أول مصنع سيارات مخصص بالكامل في قارة آسيا وبدأ بناؤه عام 1958.",
+      "يشمل هذا الإغلاق المقرر بحلول عام 2029 عملية تحول جذرية أطلقت عليها تويوتا اسم \"روكيو كاكوشين\" (التجديد والابتكار)، حيث سيتم إيقاف خطوط الإنتاج الجماعي لاستبدال المرافق والمباني بالكامل وتركيب أنظمة التشغيل الآلي للسيارات الإصدار 3.0.",
+      "أوضح رئيس الشركة كينتا كون أن المصنع الجديد سيركز على العنصر البشري ودمج الذكاء الاصطناعي مع نظام إنتاج تويوتا، بينما سيظل مصنع \"جي آر فاكتوري\" المتخصص في السيارات الرياضية بمنأى عن الإغلاق الشامل لضمان استمرار تطوير مهارات التصنيع المتقدمة.",
+      "من المقرر أن يعيد المصنع فتح أبوابه في عام 2033 بالتزامن مع الاحتفال بمرور 100 عام على تأسيس قسم السيارات التابع لشركة تويودا للأعمال النسيجية الآلية، ليصبح بعد إعادة بنائه واحداً من أفضل مصانع السيارات في العالم.",
+      "شهد مصنع موتوماتشي منذ افتتاحه عام 1959 إنتاج ما يقرب من 12.5 مليون مركبة شملت 37 طرازاً مختلفاً، أبرزها الجيل الأول من كراون، وسوارير، وبريوس، وميراي، بالإضافة إلى احتضانه لورشة لكزس إل إف إيه الشهيرة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "إغلاق مصنع موتوماتشي التاريخي بحلول عام 2029 وإعادة افتتاحه في 2033.",
+      "تطبيق أنظمة الذكاء الاصطناعي والتشغيل الآلي 3.0 ضمن عملية إعادة بناء شاملة.",
+      "استثناء مصنع جي آر فاكتوري من الإغلاق التام واستمرار تطويره."
+    ],
+    "keyMetrics": [
+      "1958",
+      "2029",
+      "2033"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "official",
+    "stage": "production",
+    "tier": "A",
+    "importanceScore": 9,
+    "priorityScore": 24,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "toyota"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "toyota-supra",
+      "lexus-lfa"
+    ],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2025-toyota-bz4xxawd-exterior-417.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/20261223_01_01-d86192cd4c34a75cc036ac53c8caed66.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/toyota_news_1121_05_en-4114df19542fc06018e8da5a010ac060.png?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/lexus-lfa-2011-1280-64045f73a9bbde78750b628d00c697f262.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2025-toyota-bz4xxawd-exterior-417.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/20261223_01_01-d86192cd4c34a75cc036ac53c8caed66.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/toyota_news_1121_05_en-4114df19542fc06018e8da5a010ac060.png?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/lexus-lfa-2011-1280-64045f73a9bbde78750b628d00c697f262.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/toyota-motomachi-plant-closure-rebuild/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T13:02:18+00:00",
+    "fetchedAt": "2026-12-31T18:38:20.869117+00:00",
     "extraSources": []
   },
   {
@@ -4736,390 +5166,5 @@
     "galleryImages": [],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:27:59.059791+00:00"
-  },
-  {
-    "id": "29f9dcaa23debb92",
-    "titleAr": "مصير ألفا روميو ومازيراتي يعتمد على منصات جديدة كلياً",
-    "titleOriginal": "Alfa Romeo and Maserati’s Futures Hinge on New Models with Divergent Platforms",
-    "summaryAr": "تعتمد خطط ألفا روميو ومازيراتي المستقبلية على تطوير منصات جديدة كلياً وتنويع خيارات المحركات الهجينة والكهربائية.",
-    "aiSummaryAr": "مستقبل علامتي ألفا روميو ومازيراتي يرتبط بمنصات هندسية جديدة لتجاوز التحديات المالية وتحقيق نمو في المبيعات.",
-    "whatsNewAr": [
-      "تطوير منصات جديدة كلياً لإنقاذ وإعادة هيكلة علامتي ألفا روميو ومازيراتي.",
-      "التحضير لإطلاق سيارات دفع رباعي وموديلات هاتشباك هجينة وكهربائية جديدة كلياً بحلول عام 2028 و2029.",
-      "الاعتماد على منصة STLA One المرنة التي تدعم القيادة الذاتية وبنية 800 فولت."
-    ],
-    "keyMetrics": [
-      "375 حصاناً",
-      "400 حصان"
-    ],
-    "categoryId": "new_cars",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 32,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "italy"
-    ],
-    "countryCode": "IT",
-    "countryAr": "إيطاليا",
-    "brandIds": [
-      "maserati",
-      "alfa-romeo"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/01-bottegafuoriserie-690a5ba08e9ef.jpg",
-    "galleryUrls": [
-      "https://hips.hearstapps.com/hmg-prod/images/01-bottegafuoriserie-690a5ba08e9ef.jpg"
-    ],
-    "sourceName": "Car and Driver",
-    "sourceUrl": "https://www.caranddriver.com/news/a74784325/alfa-romeo-maserati-future-details/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-29T22:00:00+00:00",
-    "fetchedAt": "2026-12-30T14:34:49.149026+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "تواجه مجموعة ستيللانتس تحديات مالية كبيرة تدفعها لإعادة إحياء علامة ألفا روميو وإنقاذ مازيراتي عبر شراكات استراتيجية جديدة ومنصات هندسية مطورة بالكامل تضمن هوامش ربح أعلى وتصاميم مميزة.",
-      "ستنتهي قريباً مرحلة تقاسم المنصات بين طرازات مثل مازيراتي جريكالي وألفا روميو ستيلفيو، بينما تدخل مازيراتي في تعاون تقني تجريبي مع شركائها الصينيين \"جاي إيه سي\" و\"هواوي\" لتطوير طرازات فاخرة جديدة.",
-      "تخطط ألفا روميو لإطلاق سيارة رياضية متعددة الاستخدامات مدمجة جديدة كلياً في أوائل عام 2028 مبنية على منصة \"إس تي إل إيه ميديوم\" لتخلف طراز تونالي مع خيارات محركات متعددة تشمل منظومات هجينة متطورة.",
-      "كشف رالف جيلز، كبير مسؤولي التصميم، عن منصة \"إس تي إل إيه ون\" الجديدة كلياً والتي تتسم بمرونة عالية تناسب مختلف فئات السيارات كمركبات الكروس أوفر والهاتشباك وتدعم البنية الكهربائية بجهد 800 فولت وأنظمة القيادة الذاتية.",
-      "تؤكد الشركة أن طرازات المستقبل ستستلهم هويتها البصرية من مفهوم \"كورورسو\" المثير، بينما تتأخر البدائل الجديدة لكل من جوليا ستيلفيو حتى أواخر عام 2029 أو عام 2030 بانتظار القرار النهائي للإدارة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:59.059795+00:00"
-  },
-  {
-    "id": "727f186a79900a90",
-    "titleAr": "تويوتا تتربع على عرش مبيعات السيارات العالمية في 2026 وسط تراجع كبار المنافسين",
-    "titleOriginal": "تويوتا تحافظ على صدارة مبيعات السيارات العالمية في 2026.. وتراجع ملحوظ لكبار المنافسين",
-    "summaryAr": "تستعد تويوتا لاختتام عام 2026 في صدارة صناعة السيارات العالمية مجدداً رغم التحديات وتراجع المبيعات الإجمالية بنسبة 4%.",
-    "aiSummaryAr": "تقرير إحصائي يبرز صدارة تويوتا لمبيعات السيارات العالمية خلال أول 11 شهراً من 2026، مع نمو قطاع السيارات الكهربائية والهجينة.",
-    "bodyParagraphsAr": [
-      "تستعد تويوتا لاختتام عام 2026 في صدارة صناعة السيارات العالمية مجدداً، رغم التحديات المتزايدة التي تواجهها العلامة اليابانية في عدد من أسواقها الرئيسية، وعلى رأسها الصين، في وقت شهدت فيه معظم كبرى مجموعات السيارات العالمية تراجعاً ملحوظاً في مبيعاتها.",
-      "ووفقاً لأحدث إحصائيات مؤسسة Focus2Move، بلغت مبيعات السيارات والمركبات التجارية الخفيفة عالمياً 78.3 مليون سيارة خلال أول 11 شهراً من 2026، بانخفاض 4% مقارنة بالفترة المماثلة من العام الماضي. وقد احتفظت تويوتا بالمركز الأول عالمياً رغم انخفاض مبيعاتها بنسبة 3.3%، بينما سجلت مجموعة فولكس واجن صاحبة المركز الثاني تراجعاً حاداً بلغ 12.3%.",
-      "حافظت مجموعة هيونداي وكيا على المركز الثالث عالمياً بانخفاض طفيف بلغ 0.9%، بينما جاءت ستيلانتس في المركز الرابع محققة نمواً بنسبة 5.8% لتكون المجموعة الوحيدة بين الكبار التي زادت مبيعاتها. واحتل تحالف رينو ونيسان المركز الخامس، ثم جنرال موتورز في المركز السادس، وجيلي الصينية في المركز السابع.",
-      "على صعيد العلامات الفاخرة والشركات الأخرى، انخفضت مبيعات بي إم دبليو بنسبة 5.1% ومرسيدس بنسبة 11.2%. وفي المقابل، سجلت سوزوكي نمواً لافتاً بنسبة 12.4%، بينما بلغت مبيعات تويوتا منفردة 8.27 مليون سيارة خلال أول 11 شهراً، مقابل 3.78 مليون لفولكس واجن و3.30 مليون لهيونداي.",
-      "شهد سوق السيارات الكهربائية والهايبرد نمواً بنسبة 4.3% ليصل إلى 16.2 مليون سيارة مسجلاً حصة 20.7% من الإجمالي، حيث تصدرت بي واي دي هذا القطاع تليها جيلي وتيسلا، مع تسجيل شيري نمواً هائلاً بـ 50.9% في السيارات الكهربائية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "تويوتا تحافظ على صدارة مبيعات السيارات العالمية في 2026 رغم تراجع مبيعاتها بنسبة 3.3%.",
-      "ستيلانتس المجموعة الوحيدة بين أكبر خمس مجموعات التي حققت نمواً في المبيعات بنسبة 5.8%.",
-      "ارتفاع حصة السيارات الكهربائية والهايبرد إلى 20.7% من إجمالي المبيعات العالمية."
-    ],
-    "keyMetrics": [
-      "78.3 مليون سيارة",
-      "8.27 مليون سيارة",
-      "20.7%"
-    ],
-    "specsTable": [],
-    "categoryId": "latest",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 20,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "toyota"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7-6/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-29T21:31:00+00:00",
-    "fetchedAt": "2026-12-30T20:12:02.972054+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:34.340173+00:00"
-  },
-  {
-    "id": "f15471af65c55eb5",
-    "titleAr": "جنرال موتورز تسجل براءة اختراع لنظام ذكي ينقل سارقو السيارات إلى قسم الشرطة",
-    "titleOriginal": "GM Wants Carjackers To Find Themselves Being Driven To A Police Station",
-    "summaryAr": "تسعى جنرال موتورز لتطوير تقنية متقدمة للتصدي لسرقة السيارات قادرة على التعامل مع اللصوص واتخاذ تدابير تصعيدية.",
-    "aiSummaryAr": "نظام براءة الاختراع الجديد يعتمد على الذكاء الاصطناعي والاستشعارات للتحقق من سرقة السيارة وتوجيهها ذاتياً نحو أقرب مركز شرطة.",
-    "bodyParagraphsAr": [
-      "سجلت شركة جنرال موتورز براءة اختراع لتكنولوجيا متطورة تحمل اسم نظام ومنهج مكافحة سرقة السيارات الذكي، والتي تهدف إلى التنبؤ بعمليات السرقة واكتشافها والتحقق منها بطرق غير تقليدية.",
-      "يعمل النظام على عدة مراحل تبدأ بتحذير السائق عند دخول مناطق ذات معدلات جريمة مرتفعة، مروراً باستخدام الكاميرات والليدار ومستشعرات الأشعة تحت الحمراء للتعرف على الأجسام الخطرة والسلوكيات المريبة.",
-      "تعتمد التكنولوجيا على شبكة عصبية اصطناعية لتقييم الموقف، وفي حال تمكن اللص من دخول السيارة وبدء تشغيلها، يستعان بالتعرف على الوجه والصوت وأنماط القيادة لتأكيد السرقة وإطلاق إجراءات تدخل صارمة.",
-      "على الرغم من أن النظام مجرد براءة اختراع حالياً، إلا أنه يفتح الباب أمام مستقبل قد تصبح فيه السيارات قادرة على نقل لصوصها مباشرة إلى أقرب مركز للشرطة، مدعومة بتقنيات إبطاء حركة المركبات الحالية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "تسجيل براءة اختراع لنظام ذكي لمكافحة سرقة السيارات من جنرال موتورز.",
-      "الاستعانة بالذكاء الاصطناعي والمستشعرات للتعرف على اللصوص وتوجيه السيارة للشرطة."
-    ],
-    "keyMetrics": [
-      "3 إلى 5 ميل في الساعة"
-    ],
-    "specsTable": [],
-    "categoryId": "tech",
-    "reportType": "official",
-    "stage": "leak",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 6,
-    "regionIds": [
-      "world",
-      "europe",
-      "usa"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "chevrolet"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/l-intro-1798566410.jpg",
-    "galleryImages": [
-      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/intro-1798566410.jpg",
-      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/how-gms-system-senses-youre-in-danger-and-keeps-you-safe-1798566412.jpg",
-      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/patent-problems-to-address-before-production-1798566413.jpg"
-    ],
-    "galleryUrls": [
-      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/l-intro-1798566410.jpg",
-      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/intro-1798566410.jpg",
-      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/how-gms-system-senses-youre-in-danger-and-keeps-you-safe-1798566412.jpg",
-      "https://www.carscoops.com/img/gallery/gm-wants-carjackers-to-find-themselves-being-driven-to-a-police-station/patent-problems-to-address-before-production-1798566413.jpg"
-    ],
-    "sourceName": "Carscoops",
-    "sourceUrl": "https://www.carscoops.com/2359448/gm-carjackers-driven-police-station/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-29T21:00:00+00:00",
-    "fetchedAt": "2026-12-31T02:51:11.372162+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:10.645560+00:00"
-  },
-  {
-    "id": "2a6f8b98c55119a7",
-    "titleAr": "تيسلا تطرح تقنية القيادة الذاتية الكاملة في السعودية باشتراك شهري",
-    "titleOriginal": "تيسلا تستعد لطرح تقنية القيادة الذاتية الكاملة في السعودية باشتراك 419 ريال شهرياً",
-    "summaryAr": "تستعد السعودية لتصبح أول دولة خليجية تحصل على تقنية القيادة الذاتية الكاملة من تيسلا، مع بدء تجارب الطرق في الرياض واشتراك شهري يبلغ 419 ريال.",
-    "aiSummaryAr": "تتيح تيسلا تقريباً نظام القيادة الذاتية FSD في السوق السعودي قريباً عبر تحديث برمجي، مع اشتراك شهري يبلغ 419 ريال وضمن ضوابط تنظيمية مشددة.",
-    "whatsNewAr": [
-      "موافقة تنظيمية لطرح تقنية FSD في السعودية كأول دولة خليجية.",
-      "بدء تجارب الطرق الحية في الرياض باشراف وزارة النقل.",
-      "تفعيل الخدمة قريباً عبر تحديث لاسلكي باشتراك 419 ريال شهرياً."
-    ],
-    "keyMetrics": [
-      "SAR 419"
-    ],
-    "categoryId": "tech",
-    "reportType": "official",
-    "stage": "pricing",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 53,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi"
-    ],
-    "countryCode": "SA",
-    "countryAr": "السعودية",
-    "brandIds": [
-      "tesla"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg",
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d8%aa%d9%8a%d8%b3%d9%84%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-29T20:30:50+00:00",
-    "fetchedAt": "2026-12-30T14:34:49.146054+00:00",
-    "extraSources": [],
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:41.455619+00:00",
-    "bodyParagraphsAr": [
-      "تستعد المملكة العربية السعودية لتصبح أول دولة خليجية تتوفر فيها تقنية القيادة الذاتية الكاملة FSD من شركة تيسلا الأمريكية. يأتي هذا الإعلان بعد حصول الشركة على الموافقة التنظيمية اللازمة، تزامناً مع انطلاق أولى مراحل اختبار النظام على الطرق العامة في العاصمة الرياض.",
-      "نشرت تيسلا مقطع فيديو يبرز قدرات النظام على التعامل مع الحركة المرورية في شوارع الرياض، مؤكدة قرب إتاحة التقنية للعملاء عبر تحديثات برمجية لاسلكية. ويبلغ سعر الاشتراك الشهري لهذه الخدمة 419 ريال، بينما أعلنت وزارة النقل والخدمات اللوجستية عن بدء التجارب الأولية بإشراف سائق ووفق أطر تنظيمية معتمدة.",
-      "تهدف مرحلة الاختبار الحالية إلى جمع البيانات والتحقق من جاهزية التقنية للتعامل مع ظروف القيادة المحلية، تمهيداً للتوسع في استخدامها مستقبلاً. وتأتي هذه الخطوة بعد أقل من عامين على دخول تيسلا رسمياً إلى السوق السعودي وتوسيع شبكة مراكزها وخدماتها.",
-      "تعتمد تقنية FSD على كاميرات خارجية وحاسوب ذكاء اصطناعي متطور لتحليل محيط السيارة واتخاذ القرارات اللحظية. ورغم مسمى القيادة الذاتية الكاملة، فإن النسخة المطروحة تتطلب مراقبة مستمرة من السائق واستعداده للتدخل الفوري، وتصنف ضمن المستوى الثاني لمساعدة السائق."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3
-  },
-  {
-    "id": "72b302f9dc94e42e",
-    "titleAr": "شركة Jaos تستعرض تعديلات قوية لـ 5 سيارات دفع رباعي قبل معرض طوكيو 2027",
-    "titleOriginal": "Jaos Previews Custom Pajero, Patrol, Land Cruiser, And GX Ahead Of Tokyo Debut",
-    "summaryAr": "كشف المختص الياباني Jaos عن تعديلات مخصصة للطرق الوعرة تشمل ميتسوبيشي باجيرو ونيسان باترول ولاند كروزر.",
-    "aiSummaryAr": "تستعد Jaos لعرض تشكيلة معدلة بالكامل من سيارات الـ SUV الأيقونية في معرض طوكيو للسيارات.",
-    "bodyParagraphsAr": [
-      "يتجه المختص الياباني بالتعديلات Jaos إلى معرض طوكيو للسيارات 2027 بتشكيلة تضم خمس سيارات دفع رباعي معدلة خصيصاً لعشاق المغامرات، وتتضمن الجيل الجديد من ميتسوبيشي باجيرو، وتويوتا لاند كروزر، ونيسان باترول، ولكسوس GX، ولاند كروزر FJ المدمجة.",
-      "تتضمن تعديلات ميتسوبيشي باجيرو المستندة إلى فئة Exceed قضيب حماية أمامي، وحماية سفلية بشعار Jaos، ورف سقف، وعجلات متعددة الأضلع، مع اعتماد محرك ديزل رباعي الأسطوانات سعة 2.4 لتر بقوة 201 حصان وعزم دوران يبلغ 480 نيوتن متر.",
-      "تحصل نيسان باترول على إضافات تشمل توسيعات العرف، وعتبات جانبية أنبوبية، ولوحة حماية معدلة، وعجلات ذهبية اللون، استعداداً لإطلاق الجيل Y63 في السوق الياباني، بينما تنال تويوتا لاند كروزر 300 GR Sport تجهيزات قوية تشمل رف سقف وقضيب حماية مع إضاءات LED.",
-      "تختتم التشكيلة بطراز لاند كروزر FJ المدمج وتعديلات لكسوس GX550h Overtrail المجهزة لراليات الصحراء بعجلات من إنكي وإطارات تويو وقيادة معززة بنابضات سباقية ونظام تعليق متطور."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "تعديلات شاملة لخمس سيارات دفع رباعي أيقونية من Jaos.",
-      "الظهور الأول لتعديلات الجيل الجديد من ميتسوبيشي باجيرو ونيسان باترول.",
-      "تجهيزات مخصصة لراليات الصحراء تطبق على لكسوس GX550h."
-    ],
-    "keyMetrics": [
-      "201 hp",
-      "425 hp",
-      "451 hp"
-    ],
-    "specsTable": [],
-    "categoryId": "tuning",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 14,
-    "regionIds": [
-      "world",
-      "europe",
-      "usa",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "nissan"
-    ],
-    "tunerIds": [],
-    "carIds": [
-      "toyota-land-cruiser",
-      "nissan-patrol"
-    ],
-    "imageUrl": "https://www.carscoops.com/img/gallery/jaos-previews-custom-pajero-patrol-land-cruiser-and-gx-ahead-of-tokyo-debut/l-intro-1798573405.jpg",
-    "galleryImages": [
-      "https://www.carscoops.com/img/gallery/jaos-previews-custom-pajero-patrol-land-cruiser-and-gx-ahead-of-tokyo-debut/intro-1798573405.jpg",
-      "https://www.carscoops.com/img/gallery/jaos-previews-custom-pajero-patrol-land-cruiser-and-gx-ahead-of-tokyo-debut/a-pair-of-toyotas-and-a-lexus-desert-racer-1798573407.jpg",
-      "https://www.carscoops.com/img/uploads/embed/it-n8pEbw-1798520297.jpg"
-    ],
-    "galleryUrls": [
-      "https://www.carscoops.com/img/gallery/jaos-previews-custom-pajero-patrol-land-cruiser-and-gx-ahead-of-tokyo-debut/l-intro-1798573405.jpg",
-      "https://www.carscoops.com/img/gallery/jaos-previews-custom-pajero-patrol-land-cruiser-and-gx-ahead-of-tokyo-debut/intro-1798573405.jpg",
-      "https://www.carscoops.com/img/gallery/jaos-previews-custom-pajero-patrol-land-cruiser-and-gx-ahead-of-tokyo-debut/a-pair-of-toyotas-and-a-lexus-desert-racer-1798573407.jpg",
-      "https://www.carscoops.com/img/uploads/embed/it-n8pEbw-1798520297.jpg"
-    ],
-    "sourceName": "Carscoops",
-    "sourceUrl": "https://www.carscoops.com/2359338/custom-pajero-patrol-land-cruiser-gx-tokyo/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-29T19:49:28+00:00",
-    "fetchedAt": "2026-12-31T02:46:14.839736+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:10.645564+00:00"
-  },
-  {
-    "id": "9f8ff2b958676708",
-    "titleAr": "تجربة كاديلاك إسكاليد ESV 2026: فخامة الطائرات الخاصة على أربع عجلات",
-    "titleOriginal": "2026 Cadillac Escalade ESV Is A Bombardier For The Ground",
-    "summaryAr": "تقدم كاديلاك إسكاليد ESV مساحات داخلية شاسعة وتجهيزات فاخرة تنافس طائرات رجال الأعمال الخاصة.",
-    "aiSummaryAr": "تأتي إسكاليد ESV بمحرك V8 قوي ومقصورة فاخرة تضم شاشة منحنية ونظام صوتي متطور مع تقنية القيادة اليدوية Super Cruise.",
-    "bodyParagraphsAr": [
-      "تُشبه كاديلاك إسكاليد ESV في رحابتها وتجهيزاتها الفاخرة طائرات رجال الأعمال الخاصة، حيث توفر مساحة شاسعة خلف صف المقاعد الثالث تبلغ 41.5 قدم مكعبة، وهي زيادة ملحوظة تتيح استيعاب حقائب كافة الركاب براحة تامة.",
-      "تستمد السيارة قوتها من محرك V8 سعة 6.2 لتر يولد 420 حصاناً و460 رطلاً قدم من عزم الدوران، وهو ما يضمن أداءً سلساً على الطرق السريعة مع إصدار صوت محرك منضبط يلائم الطابع الفاخر للسيارة.",
-      "يبدأ سعر النسخة التجريبية بلاتينيوم سبورت من 126,400 دولار قبل احتساب رسوم التوصيل والخيارات الإضافية مثل العجلات قياس 24 بوصة والطلاء الخاص والثلاجة الداخلية ليصل الإجمالي إلى 133,120 دولاراً.",
-      "تزخر المقصورة بأحدث التقنيات تشمل شاشة منحنية ضخمة قياس 55 بوصة، ونظاماً صوتياً من نوع AKG يضم 38 سماعة، فضلاً عن أبواب كهربائية ونظام تعليق هوائي متكيف يضمن جودة ركوب عالية.",
-      "تنفرد السيارة بنظام القيادة الذاتية Super Cruise المطور الذي يدعم القيادة بدون استخدام اليدين على ملايين الأميال من الطرق المخصصة، مما يمنح السائق ثقة كبيرة حتى أثناء قطر المقطورات."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "مساحة شاسعة خلف المقاعد الخلفية تبلغ 41.5 قدم مكعبة",
-      "شاشة منحنية متطورة قياس 55 بوصة ونظام صوتي بـ 38 سماعة",
-      "نسخة مطورة من نظام القيادة الذاتية Super Cruise للقيادة بدون استخدام اليدين"
-    ],
-    "keyMetrics": [
-      "420 hp",
-      "6.2-liter",
-      "55-inch"
-    ],
-    "specsTable": [],
-    "categoryId": "reviews",
-    "reportType": "review",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 21,
-    "regionIds": [
-      "world",
-      "europe",
-      "usa"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "cadillac"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/l-intro-1798565321.jpg",
-    "galleryImages": [
-      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/intro-1798565321.jpg",
-      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/not-quite-jet-propulsion-1798565322.jpg",
-      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/more-starship-than-cockpit-1798565324.jpg",
-      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/super-cruise-is-still-one-of-the-best-1798565331.jpg",
-      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/cleared-for-departure-1798565333.jpg"
-    ],
-    "galleryUrls": [
-      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/l-intro-1798565321.jpg",
-      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/intro-1798565321.jpg",
-      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/not-quite-jet-propulsion-1798565322.jpg",
-      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/more-starship-than-cockpit-1798565324.jpg",
-      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/super-cruise-is-still-one-of-the-best-1798565331.jpg",
-      "https://www.carscoops.com/img/gallery/2026-cadillac-escalade-esv-is-a-bombardier-for-the-ground/cleared-for-departure-1798565333.jpg"
-    ],
-    "sourceName": "Carscoops",
-    "sourceUrl": "https://www.carscoops.com/2359071/2026-cadillac-escalde-esv-review/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-29T17:30:02+00:00",
-    "fetchedAt": "2026-12-31T02:45:01.064923+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:47.245452+00:00"
   }
 ]
