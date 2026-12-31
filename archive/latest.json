@@ -1,5 +1,302 @@
 [
   {
+    "id": "4266cb2f43f3bf4e",
+    "titleAr": "تعديل السيارات في السعودية: متى ترفع قيمة مركبتك ومتى تخفض سعرها؟",
+    "titleOriginal": "هل تستحق السيارة المعدلة سعرًا أعلى أم أقل عند إعادة بيعها؟",
+    "summaryAr": "استعراض تأثير التعديلات على قيمة السيارات المستعملة في السوق السعودي، ومتى تصبح ميزة تنافسية أو سبباً لتخفيض السعر.",
+    "aiSummaryAr": "تحليل شامل من مؤسسة Kelley Blue Book يوضح الفارق بين التعديلات التي يتقبلها المشترون كمنظومات التعليق المحترفة، وتلك التي تثير الشكوك حول عمر المحرك.",
+    "bodyParagraphsAr": [
+      "ينفق بعض عشاق السيارات في السعودية آلاف الريالات على تعديل سياراتهم، سواء بهدف تعزيز أداء المحرك، أو تحسين قدراتها على الطرق الوعرة، أو منحها مظهرًا رياضيًا يعكس ذوقهم الشخصي، لكن عند اتخاذ قرار البيع، قد لا تكون هذه التعديلات استثمارًا ناجحًا بالضرورة.",
+      "فبينما يرى مالك السيارة أن التجهيزات الإضافية ترفع من قيمتها، قد ينظر إليها المشتري باعتبارها مصدرًا محتملًا للأعطال أو مؤشرًا على تعرض السيارة لاستخدام شاق، خاصة عندما يتعلق الأمر بتعديلات المحرك ومنظومة الدفع. وفي المقابل، توجد تعديلات تحظى بطلب بين فئات معينة مثل مهتمبي رحلات البر والسيارات الرياضية.",
+      "وفقًا لمؤسسة Kelley Blue Book المتخصصة في تقييم السيارات المستعملة، فإن بعض التجهيزات المضافة لا تتمتع بقيمة سوقية ثابتة يمكن احتسابها عند التسعير، نظرًا لتفاوت جودتها واختلاف تفضيلات المشترين، كما أن المبالغة في تخصيص السيارة قد تقلص دائرة المشترين المحتملين.",
+      "تكتسب التعديلات قيمة إضافية عندما تقدم فائدة عملية يحتاج إليها المشتري دون المساس بسلامة السيارة، مثل أنظمة التعليق المناسبة للطرق الوعرة، صفائح الحماية السفلية، الثلاجات، والبطاريات الإضافية المجهزة بأنظمة حماية، شريطة أن تكون من علامات موثوقة ومثبتة باحترافية.",
+      "على الجانب الآخر، قد تتحول تعديلات إعادة برمجة المحرك أو تركيب شاحن توربيني إضافي إلى نقطة ضعف تقلق المشتري بشأن العمر الافتراضي للمكونات الميكانيكية وتكاليف الصيانة، إلى جانب تأثير الألوان غير التقليدية والزوائد الخارجية التي قد تخفض عروض المعارض بسبب محدودية الطلب."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تحديد نوعية التعديلات التي يتقبلها السوق السعودي",
+      "رأي مؤسسة Kelley Blue Book في تسعير المستعمل المعدل",
+      "أثر التعديلات الميكانيكية على قيمة إعادة البيع"
+    ],
+    "keyMetrics": [],
+    "specsTable": [
+      {
+        "label": "نوع التعديل",
+        "value": "التأثير المحتمل على السعر"
+      },
+      {
+        "label": "أفلام حماية الطلاء",
+        "value": "إيجابي عند الحفاظ على الطلاء الأصلي"
+      },
+      {
+        "label": "العزل الحراري النظامي",
+        "value": "إيجابي محدود"
+      },
+      {
+        "label": "تجهيزات التخييم",
+        "value": "إيجابي لدى الجمهور المستهدف"
+      },
+      {
+        "label": "أنظمة التعليق الاحترافية",
+        "value": "يتوقف على طبيعة الاستخدام"
+      },
+      {
+        "label": "تغيير الجنوط",
+        "value": "يتوقف على الجودة والمقاسات"
+      },
+      {
+        "label": "إعادة برمجة المحرك",
+        "value": "قد يكون سلبيًا"
+      },
+      {
+        "label": "تعديل الشاصي",
+        "value": "سلبي محتمل بصورة كبيرة"
+      },
+      {
+        "label": "تعديل التوصيلات الكهربائية عشوائيًا",
+        "value": "سلبي"
+      },
+      {
+        "label": "تغيير نظام العادم بصورة مبالغ فيها",
+        "value": "سلبي لدى شريحة من المشترين"
+      },
+      {
+        "label": "التعديلات الجمالية غير القابلة للإزالة",
+        "value": "قد تقلل فرص البيع"
+      },
+      {
+        "label": "نوع الفحص",
+        "value": "الرسوم"
+      },
+      {
+        "label": "فحص المركبة دون تعديل خاصيتها",
+        "value": "300 ريال"
+      },
+      {
+        "label": "فحص المركبة مع تعديل خاصيتها",
+        "value": "500 ريال"
+      },
+      {
+        "label": "تفاصيل البيع المنفصل",
+        "value": "القيمة"
+      },
+      {
+        "label": "سعر السيارة بعد إعادتها لوضع المصنع",
+        "value": "100,000 ريال"
+      }
+    ],
+    "categoryId": "prices",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 62,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi"
+    ],
+    "countryCode": "SA",
+    "countryAr": "السعودية",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg",
+    "galleryImages": [
+      "https://www.almuraba.net/wp-content/uploads/2026/12/Gray-Kia-Sorento-Beneath-the-Blue-Sky.png"
+    ],
+    "galleryUrls": [
+      "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2026/12/Gray-Kia-Sorento-Beneath-the-Blue-Sky.png"
+    ],
+    "sourceName": "المربع نت",
+    "sourceUrl": "https://www.almuraba.net/%d9%87%d9%84-%d8%aa%d8%b3%d8%aa%d8%ad%d9%82-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b9%d8%af%d9%84%d8%a9-%d8%b3%d8%b9%d8%b1%d9%8b%d8%a7-%d8%a3%d8%b9%d9%84%d9%89/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T00:15:16+00:00",
+    "fetchedAt": "2026-12-31T00:39:30.386583+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "b4806764e0f922e0",
+    "titleAr": "أفضل السيارات الهاتشباك المزودة بناقل حركة يدوي لعام 2027",
+    "titleOriginal": "Best Manual Hatchbacks For 2027 | 2027 Ratings",
+    "summaryAr": "استعراض لأبرز سيارات الهاتشباك التي ما زالت تتمسك بناقل الحركة اليدوي في عام 2027 وسط تراجع انتشاره.",
+    "aiSummaryAr": "يسلط المقال الضوء على خيارات ناقل الحركة اليدوي المتبقية في سيارات الهاتشباك الرياضية لعام 2027 رغم تحول الطرازات الشهيرة مثل فولكس فاجن جولف GTI للأوتوماتيك بالكامل.",
+    "bodyParagraphsAr": [
+      "يشهد قطاع السيارات العالمي تراجعاً ملحوظاً في توفر ناقل الحركة اليدوي لصالح النظم الأوتوماتيكية.",
+      "فقدت طرازات شهيرة مثل فولكس فاجن جولف GTI لعام 2027 خيار ناقل الحركة اليدوي التقليدي لتقتصر على الأوتوماتيك.",
+      "تستعرض القائمة السيارات القليلة المتبقية في السوق والتي تمنح عشاق القيادة متعة استخدام عصا التغيير اليدوية.",
+      "يتم تحديث هذه القوائم بانتظام بناءً على تقييمات الأداء والخيارات المتاحة في الأسواق العالمية."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [
+      "تراجع ناقل الحركة اليدوي في طرازات 2027",
+      "فولكس فاجن جولف GTI تتخلى عن العلبة اليدوية"
+    ],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 5,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "WW",
+    "countryAr": "عالمي",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/02/2023-honda-civic-type-r.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/02/2023-honda-civic-type-r.jpg"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/cars/manual-hatchbacks/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T23:00:18+00:00",
+    "fetchedAt": "2026-12-31T00:39:30.387034+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "d8c47632787beb98",
+    "titleAr": "مفاوضات الاندماج تعود بين هوندا ونيسان لتوحيد الجهود التقنية",
+    "titleOriginal": "Honda-Nissan Merger Talks Are Back On... Again",
+    "summaryAr": "تقارير يابانية تؤكد عودة محادثات التقارب بين هوندا ونيسان لبحث تبادل الحصص والتعاون في البطاريات والأنظمة.",
+    "aiSummaryAr": "تدرس هوندا ونيسان تعزيز تعاونهما عبر استثمار متبادل وتوحيد تطوير البرمجيات وأنظمة البطاريات لمواجهة المنافسة الصينية الضارية.",
+    "bodyParagraphsAr": [
+      "أفادت تقارير صادرة عن وكالة الأنباء اليابانية NHK بأن شركة هوندا تسعى مرة أخرى لإقامة علاقة وثيقة مع نيسان، مستندة إلى مصادر غير معلنة حول طرق التعاون والاندماج المحتمل بين العملاقين اليابانيين.",
+      "تشير التقارير إلى رغبة هوندا في الاستحواذ على حصة في نيسان، مع احتمال وجود حصة تبادلية مقابلة لنيسان في هوندا، في نموذج يشبه التحالف القائم بين نيسان ورينو وميتسوبيشي بدلاً من الاندماج الكامل.",
+      "إلى جانب ذلك، ترغب هوندا في استثمار نيسان بمشروع مشترك لإنتاج البطاريات أقامته هوندا مع شركة GS Yuasa اليابانية، والذي قد يكون شركة Blue Energy المزودة لبطاريات السيارات الهجينة.",
+      "يتعاون الطرفان مسبقاً في تطوير عتاد وبرمجيات الحواسيب لسيارات المستقبل، مما يعني مشاركة أنظمة الترفيه ووحدات التحكم بمجموعات الحركة، فضلاً عن مساعي صناعة السيارات اليابانية لتوحيد المكونات الأساسية لتقليل التكاليف.",
+      "تأتي هذه التحركات في ظل التحديات الكبيرة التي تواجهها هوندا ونيسان جراء المنافسة الصينية المتنامية وضغوط تطوير السيارات الكهربائية والهجينة، حيث تسعى الشركتان لتعزيز كفاءتهما التشغيلية مع الحفاظ على هويتهما المستقلة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "عودة مباحثات التقارب وتبادل الحصص بين هوندا ونيسان",
+      "مقترح لاستثمار نيسان في مشروع بطاريات هوندا",
+      "توحيد الأنظمة البرمجية ومكونات توليد الحركة للمستقبل"
+    ],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 12,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "nissan",
+      "honda"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/honda-nissan-merger-rumors.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/honda-large-size-hybrid-v6-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/01-2027-honda-pilot-trailsport-elite-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2027-nissan-leaf_exterior-9-1-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2027_honda_civic_sedan_sport-touring-hybrid_fq_oem_8_1280x855.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/honda-nissan-merger-rumors.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/honda-large-size-hybrid-v6-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/01-2027-honda-pilot-trailsport-elite-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2027-nissan-leaf_exterior-9-1-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2027_honda_civic_sedan_sport-touring-hybrid_fq_oem_8_1280x855.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/honda-nissan-merger-talks-on-again-december-2026/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T22:00:18+00:00",
+    "fetchedAt": "2026-12-31T00:39:30.386907+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "f995f044db4893a3",
+    "titleAr": "شروط صارمة وغرامة 50 ألف دولار عند بيع تيسلا سايبركاب دون إذن",
+    "titleOriginal": "ملاك تيسلا سايبركاب يخضعون لقيود غير مسبوقة.. وغرامة 50 ألف دولار عند بيع السيارة دون موافقة الشركة",
+    "summaryAr": "تفرض تيسلا قيوداً غير مسبوقة على مالكي سايبركاب تشمل حظر إعادة البيع وغرامة باهظة دون موافقة خطية.",
+    "aiSummaryAr": "تكشف وثائق عقد البيع عن سيطرة صارمة لتيسلا على سيارتها ذاتية القيادة الجديدة، تمنع إعادة البيع وتتيح التعطل عن بُعد للمخالفين.",
+    "bodyParagraphsAr": [
+      "بعد أيام من تسليم أولى سيارات سايبركاب للعملاء، كشفت وثائق عقد البيع عن شروط مثيرة للجدل تفرضها تيسلا على ملاك سيارتها ذاتية القيادة الجديدة، إذ تحتفظ الشركة بحق منع إعادة بيع السيارة، واستردادها في أي وقت، وحتى تعطيلها عن بُعد في حال مخالفة شروط الاستخدام.",
+      "وفقاً للنسخة المسربة من عقد البيع، لا يُسمح لمالك سايبركاب ببيع السيارة أو نقل ملكيتها أو رهنها دون الحصول على موافقة خطية مسبقة من تيسلا. وفي حال مخالفة هذا الشرط، يواجه المالك غرامة بقيمة 50,000 دولار، أو ما يعادل كامل قيمة بيع السيارة في سوق المستعمل، أيهما أعلى.",
+      "تتجاوز هذه الغرامة السعر الأصلي للسيارة البالغ 29,990 دولار، دون احتساب رسوم الشحن والتسليم، بالإضافة إلى اشتراك شهري بقيمة 299 دولار لاستخدام تقنية القيادة الذاتية. كما يمنح العقد تيسلا الحق في إعادة شراء السيارة وفقاً لقيمتها السوقية العادلة مع إلزام المالك بتحمل تكاليف تسليمها.",
+      "تتيح العقوبات لتيسلا تقييد وظائف السيارة أو تعطيلها بالكامل عن بُعد في حال بيعها بالمخالفة للشروط، مع منع المالك المخالف من شراء سيارات تيسلا مستقبلاً. وتشمل الشروط اشتراط حضور المالك المسجل في جميع الرحلات ما لم تمنح الشركة استثناءً صريحاً.",
+      "يحول هذا الشرط دون استغلال الملاك لسياراتهم كمركبات أجرة ذاتية القيادة لتحقيق دخل إضافي عبر شبكة روبوتاكسي إلا بتصريح خطي، رغم وعود إيلون ماسك السابقة. وتجدر الإشارة إلى أن سايبركاب محصورة حالياً في نطاقات جغرافية محددة بولايتي تكساس وفلوريدا."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "غرامة 50 ألف دولار عند بيع سايبركاب دون موافقة",
+      "حق تيسلا في تعطيل السيارة ذاتياً عن بُعد",
+      "حظر استخدام السيارة كأجرة روبوتاكسي دون تصريح"
+    ],
+    "keyMetrics": [
+      "$50,000",
+      "$29,990",
+      "$299"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "delivery",
+    "tier": "A",
+    "importanceScore": 9,
+    "priorityScore": 25,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "tesla"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/tesla-can-also-remotely-disable-1.jpg",
+    "galleryImages": [
+      "https://www.almuraba.net/wp-content/uploads/2026/12/Gray-Kia-Sorento-Beneath-the-Blue-Sky.png"
+    ],
+    "galleryUrls": [
+      "https://www.almuraba.net/wp-content/uploads/2026/12/tesla-can-also-remotely-disable-1.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2026/12/Gray-Kia-Sorento-Beneath-the-Blue-Sky.png"
+    ],
+    "sourceName": "المربع نت",
+    "sourceUrl": "https://www.almuraba.net/%d8%aa%d9%8a%d8%b3%d9%84%d8%a7-%d8%b3%d8%a7%d9%8a%d8%a8%d8%b1%d9%83%d8%a7%d8%a8-4/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-30T21:47:00+00:00",
+    "fetchedAt": "2026-12-31T00:39:30.386758+00:00",
+    "extraSources": []
+  },
+  {
     "id": "9afd5b8eefd0ef9e",
     "titleAr": "Final Cadillac CT5-V Blackwing Will Make $400k Celestiq Seem like A Bargain",
     "titleOriginal": "Final Cadillac CT5-V Blackwing Will Make $400k Celestiq Seem like A Bargain",
@@ -4336,250 +4633,6 @@
     "isBackfill": true,
     "publishedAt": "2026-12-26T09:00:00+00:00",
     "fetchedAt": "2026-12-30T20:06:10.026490+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "d744e5d1588e59d4",
-    "titleAr": "اختبار بليموث فاير أرو موديل 1979: أداء استثنائي ومحرك رباعي الأسطوانات ضخم",
-    "titleOriginal": "1979 Plymouth Fire Arrow Test: Shoot First, Ask Questions Later",
-    "summaryAr": "تستعرض بليموث فاير أرو قدراتها بمحركها الضخم سعة 2.6 لتر ونظام الرمح الصامت لمنافسة سيارات V-8 بأداء رشيق وقوي على الطرقات.",
-    "aiSummaryAr": "تسليط الضوء على أداء بليموث فاير أرو المجهزة بمحرك رباعي الأسطوانات ضخم ونظام صامت لتقليل الاهتزازات وتحقيق استجابة سريعة.",
-    "bodyParagraphsAr": [
-      "تأتي بليموث فاير أرو كاستجابة من كرايسلر لتزايد الطلب على السيارات الصغيرة عالية الأداء، حيث زودت السيارة المصنوعة بواسطة ميتسوبيشي في اليابان بمحرك ضخم سعة 2.6 لتر في هيكل خفيف الوزن يبلغ 2420 رطلاً.",
-      "حققت السيارة أرقام تسارع مميزة بانطلاقها من الصفر إلى 60 ميلاً في الساعة خلال 10.1 ثانية، وقطع مسافة الربع ميل في 17.8 ثانية بسرعة 78 ميلاً في الساعة، مع استجابة خانق فائقة السرعة تمنحها أفضلية تكتيكية واضحة.",
-      "استخدمت ميتسوبيشي نظام الرمح الصامت الفريد لمعالجة مشكلة الاهتزازات المعتادة في المحركات الكبيرة ذات الأربع أسطوانات، مما يقلل الاهتزازات الدورانية ويحافظ على متانة المحرك واستمراريته.",
-      "رغم التضحية بخاصية الدوران العالي للمحرك لصالح زيادة الإزاحة بنسبة 2552 سنتيمتراً مكعباً وبأبعاد أسطوانة تبلغ 91.1 مم للمقاومة و98.0 مم للشوط، إلا أن المحرك يوفر عزماً هائلاً على السرعات المنخفضة والمتوسطة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "تجهيز السيارة بأكبر محرك رباعي الأسطوانات متاح بإزاحة 2552 سي سي.",
-      "اعتماد نظام الرمح الصامت لتقليل الاهتزازات الناتجة عن حجم المحرك.",
-      "تحقيق تسارع من الصفر إلى 60 ميلاً في الساعة خلال 10.1 ثانية."
-    ],
-    "keyMetrics": [
-      "2.6 لتر",
-      "10.1 ثانية",
-      "106 mph"
-    ],
-    "specsTable": [],
-    "categoryId": "reviews",
-    "reportType": "review",
-    "stage": "none",
-    "tier": "C",
-    "importanceScore": 5,
-    "priorityScore": 55,
-    "regionIds": [
-      "world",
-      "usa",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "chrysler"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": null,
-    "galleryImages": [],
-    "galleryUrls": [],
-    "sourceName": "Car and Driver",
-    "sourceUrl": "https://www.caranddriver.com/reviews/a74731183/1979-plymouth-fire-arrow-achive-test/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-26T00:40:07+00:00",
-    "fetchedAt": "2026-12-30T20:06:58.456846+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "81763d5f736aaf21",
-    "titleAr": "نهاية حقبة ريماك نيفيرا وكونيجسيج تعيد إحياء اسم راجناروك",
-    "titleOriginal": "أخبار السيارات في أسبوع: خروج آخر سيارة ريماك نيفيرا كهربائية من خطوط الإنتاج ولا خطط لتطوير جيل جديد",
-    "summaryAr": "خروج آخر سيارة ريماك نيفيرا كهربائية من خطوط الإنتاج بعد تسليم 71 سيارة، وكونيجسيج تكشف عن نسخة حصرية باسم راجناروك.",
-    "aiSummaryAr": "ريماك تطوي صفحة نيفيرا الخارقة لتتجه نحو توريد التقنيات، بينما تكفظ كونيجسيج بـ راجناروك الحصرية استناداً إلى طراز ساديرز سبير.",
-    "bodyParagraphsAr": [
-      "أعلنت شركة ريماك الكرواتية انتهاء إنتاج سيارتها الكهربائية الخارقة نيفيرا ونسختها الأعلى أداءً نيفيرا آر، بعد تصنيع وتسليم 71 سيارة فقط للعملاء حول العالم دون وجود خطط لتقديم خليفة مباشر لها.",
-      "أكد ماتي ريماك أن السيارة حققت الهدف المرجو منها باستكشاف أقصى حدود الأداء الكهربائي، حيث اعتمدت على أربعة محركات مستقلة بقوة 1,914 حصان لنسخة نيفيرا و2,107 أحصنة لنسخة آر، محطمة أكثر من 50 رقماً قياسياً.",
-      "ستواصل الشركة تركيزها على تطوير وتقنيات البطاريات والمحركات الكهربائية عبر قسم ريماك تكنولوجي لتزويد شركات عالمية مثل بي إم دبليو وبورش وبوجاتي.",
-      "على صعيد آخر، أحيَت كونيجسيج اسم راجناروك عبر نسخة حصرية من طراز ساديرز سبير مخصصة لأحد العملاء في نيويورك، بمحرك مزدوج التيربو يولد أكثر من 1,600 حصان."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "انتهاء إنتاج ريماك نيفيرا عند 71 سيارة فقط دون جيل جديد مباشر.",
-      "تركيز ريماك المستقبلي على تزويد الشركات الكبرى بالتقنيات الكهربائية.",
-      "كونيجسيج تكشف عن نسخة راجناروك الحصرية بمحرك V8 مزدوج التيربو."
-    ],
-    "keyMetrics": [
-      "1,914 حصان",
-      "2,107 أحصنة",
-      "71 سيارة"
-    ],
-    "specsTable": [],
-    "categoryId": "supercars",
-    "reportType": "news",
-    "stage": "production",
-    "tier": "A",
-    "importanceScore": 9,
-    "priorityScore": 74,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi"
-    ],
-    "countryCode": "HR",
-    "countryAr": "كرواتيا",
-    "brandIds": [
-      "rimac",
-      "audi",
-      "byd"
-    ],
-    "tunerIds": [],
-    "carIds": [
-      "rimac-nevera"
-    ],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/WEB-122401.jpg",
-    "galleryImages": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/Koenigsegg-Ragnarok-Showroom-Showcase.png",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/Mazda-Spirit-Racing-Hatchback.png",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/BYD-Ti7s-on-the-Desert-Highway.png",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/Nissan-and-Toyota-Showroom-Display.png"
-    ],
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/WEB-122401.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/Koenigsegg-Ragnarok-Showroom-Showcase.png",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/Mazda-Spirit-Racing-Hatchback.png",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/BYD-Ti7s-on-the-Desert-Highway.png",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/Nissan-and-Toyota-Showroom-Display.png"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a3%d8%b3%d8%a8%d9%88%d8%b9-128/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-25T20:00:00+00:00",
-    "fetchedAt": "2026-12-30T20:02:31.280275+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "a82d0403d68c0844",
-    "titleAr": "أبرز لقطات وعروض عالم السيارات لعام 2026 بعدسة كار آند درايفر",
-    "titleOriginal": "Car and Driver's Best Images of 2026",
-    "summaryAr": "استعرض فريق التصوير في مجلة كار آند درايفر أفضل صور السيارات لعام 2026، متضمنة اختبارات الأداء العنيف وسيارات المستقبل ذاتية القيادة.",
-    "aiSummaryAr": "تغطية بصرية شاملة لأهم أحداث السيارات لعام 2026 تشمل مقارنات الأداء، سيارات الأجرة ذاتية القيادة من زوكس، والجيل القادم من بورشه 911 توربو إس الهجينة.",
-    "bodyParagraphsAr": [
-      "قدم محررو ومصورو مجلة كار آند درايفر سياقاً بصرياً مذهلاً لعام 2026، حيث التقطوا مشاهد متنوعة تبدأ من أسلحة الأداء العالي التي تسابق نحو سرعة 150 ميلاً في الساعة وحتى سيارات الدفع الرباعي الفاخرة التي تتنافس بشراسة على الهيمنة في أهم الفئات.",
-      "شهد العام اختباراً فريداً للسيارات الرياضية لتقييم قدراتها حتى بلوغ 150 ميلاً في الساعة ثم التوقف التام، بمشاركة سيارات تنوعت بين هيونداي إلنترا إن بسعر 38 ألف دولار وحتى بورش كايين توربو إلكتريك الهائلة بوزن يبلغ 6063 رطلاً.",
-      "في معركة سيارات العضلات بين موستانج وتشارجر، سافر الفريق إلى سان فرانسيسكو لتكرار مسار مطاردة الأفلام الشهيرة أمام جسر غولدن غيت، مع تألق محرري المجلة عبر قيادة فورد موستانج جي تي بقوة 486 حصاناً.",
-      "على صعيد تقنيات المستقبل، سلطت المجلة الضوء على شركة زوكس (Zoox) التابعة لأمازون وتوسعها في توفير رحلات عامة بسيارات الأجرة الكبسولة ذاتية القيادة في لاس فيغاس، إلى جانب توديع سيارة الأداء أكيورا إنتيجرا تايب إس بعد قطع 40 ألف ميل.",
-      "اختتمت اللقطات بتسليط الضوء على بورشه 911 توربو إس الهجينة الجديدة التي تتجاوز حاجز 700 حصان وتسارع من الصفر إلى 60 ميلاً في ساعتين، بجانب عودة اسم هوندا بريلود لعام 2026 بتصميم هجين مستوحى من سيفيك."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "عرض أفضل الصور الصحفية لقطاع السيارات لعام 2026.",
-      "تسليط الضوء على أداء سيارات بورش الهجينة وسيارات الأجرة ذاتية القيادة.",
-      "مقارنات ميدانية لسيارات العضلات في شوارع سان فرانسيسكو."
-    ],
-    "keyMetrics": [
-      "150 ميل/س",
-      "700 حصان",
-      "2.0 ثانية"
-    ],
-    "specsTable": [],
-    "categoryId": "tests",
-    "reportType": "review",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 21,
-    "regionIds": [
-      "world",
-      "usa"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "ford"
-    ],
-    "tunerIds": [],
-    "carIds": [
-      "ford-mustang-dh"
-    ],
-    "imageUrl": null,
-    "galleryImages": [],
-    "galleryUrls": [],
-    "sourceName": "Car and Driver",
-    "sourceUrl": "https://www.caranddriver.com/news/a74786927/car-and-drivers-best-images-2026/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-25T19:00:00+00:00",
-    "fetchedAt": "2026-12-30T20:11:55.546684+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "fd6302e7bc05497d",
-    "titleAr": "طقم تعديل جديد يتيح تركيب محرك LS V8 على بورشه كايين الجيل الأول",
-    "titleOriginal": "This Kit Lets You Swap an LS V-8 into a First-Gen Porsche Cayenne",
-    "summaryAr": "تقدم شركة Chavis Performance and Engineering طقماً جديداً لتزويد الجيل الأول من بورشه كايين بمحرك شيفروليه الصغير V8.",
-    "aiSummaryAr": "تحويل سيارات بورشه كايين القديمة إلى وحوش للطرق الوعرة عبر محركات LS الشهيرة.",
-    "bodyParagraphsAr": [
-      "تعتبر محركات شيفروليه الصغيرة من نوع V-8 خياراً شائعاً للغاية لعمليات تبديل المحركات في مختلف السيارات، والآن تحصل بورشه كايين على نصيبها من هذه التعديلات غير التقليدية.",
-      "قامت شركة Chavis Performance and Engineering (CPE) ومقرها ماريلاند بابتكار طقم تعديل فريد يتيح تركيب محركات LS الأمريكية تحت غطاء محرك الجيل الأول من سيارات الدفع الرباعي بورشه كايين.",
-      "على الرغم من أن طرازات كايين الأصلية من الجيل الأول اشتهرت بأدائها العالي وخاصة نسخة تيربو، إلا أن تكاليف صيانتا العالية أدت إلى تعرض بعضها للإهمال، لا سيما النسخ المزودة بمحركات V-6.",
-      "صُمم هذا الطقم المخصص لنسخ كايين قبل وبعد عملية الفيس ليفت، ليمنح عشاق المغامرات والطرق الوعرة القدرة على تحويل سياراتهم المنسية إلى وحوش حقيقية قادرة على تحدي التضاريس الصعبة.",
-      "وعلى عكس تعديلات بورشه 911 التي تنفذها الشركة داخلياً، فإن برنامج كايين الجديد موجه لدعم الورش الأخرى التي تنفذ مشاريعها الخاصة، مما يمنح الجيل المبكر من كايين فرصة جديدة للحياة كأيقونة للطرق الوعرة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "طقم تعديل مخصص لتركيب محرك LS V-8 على الجيل الأول من بورشه كايين.",
-      "دعم الإصدارات السابقة واللاحقة لتحديثات المنتصف (فيس ليفت).",
-      "تحويل كايين إلى سيارة مثالية لعشاق الطرق الوعرة ورحلات الاستكشاف."
-    ],
-    "keyMetrics": [
-      "V-8",
-      "V-6"
-    ],
-    "specsTable": [],
-    "categoryId": "tuning",
-    "reportType": "tuning",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 34,
-    "regionIds": [
-      "world",
-      "usa"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "porsche"
-    ],
-    "tunerIds": [],
-    "carIds": [
-      "porsche-cayenne"
-    ],
-    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/78779854-0cf6-459e-a1d7-56e64a557fff.jpeg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://hips.hearstapps.com/hmg-prod/images/78779854-0cf6-459e-a1d7-56e64a557fff.jpeg"
-    ],
-    "sourceName": "Car and Driver",
-    "sourceUrl": "https://www.caranddriver.com/news/a74765773/first-generation-porsche-cayenne-ls-v8-swap/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-25T16:00:00+00:00",
-    "fetchedAt": "2026-12-30T20:11:06.672118+00:00",
     "extraSources": []
   }
 ]
