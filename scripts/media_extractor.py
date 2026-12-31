@@ -140,10 +140,19 @@ def canonical_image_key(url: str) -> str:
         return url.lower().split("?")[0]
 
 
+HOTLINK_BLOCKED_IMG_HOSTS = ("autocar.co.uk", "saudishift.com")
+
+
 def is_strict_car_image_url(u: str) -> bool:
     if not u or not u.startswith("http"):
         return False
     low = u.lower()
+    try:
+        host = urlsplit(low).netloc
+        if any(h in host for h in HOTLINK_BLOCKED_IMG_HOSTS):
+            return False
+    except Exception:
+        pass
     if any(b in low for b in BAD_IMG_SUBSTRINGS):
         return False
     # Reject obvious tiny WP dimension suffix (e.g., -150x150.jpg, -300x200.jpg, -480x320.webp)

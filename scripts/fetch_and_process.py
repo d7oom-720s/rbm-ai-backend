@@ -298,11 +298,12 @@ def fetch_page_images(article_url: str) -> list[str]:
 def match_entities(
     text: str,
     catalog: list[dict[str, Any]],
-    max_items: int = 3,
+    max_items: int = 2,
     title_text: str = "",
 ) -> list[str]:
     found: list[str] = []
-    # Match headline first so comparison mentions in excerpt (e.g. "vs G63") never hijack primary brand!
+    # Match headline first ONLY; fall back to excerpt ONLY when headline contains 0 entities
+    # (prevents competitors mentioned in passing like "rivals Mercedes/BMW" from polluting brand pages).
     pass_texts = [normalize_text(title_text), normalize_text(text)] if title_text else [normalize_text(text)]
     for norm in pass_texts:
         if not norm:
@@ -318,12 +319,18 @@ def match_entities(
                     break
             if len(found) >= max_items:
                 return found
+        if found:
+            return found
     return found
 
 
 def clean_stray_scripts(text: str) -> str:
-    """Strips stray accidental tokens (e.g., Thai/Hangul/CJK glitches from fast LLM outputs)."""
-    return re.sub(r"[\u0E00-\u0E7F\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF\u0400-\u04FF]+", "", text or "").strip()
+    """Strips stray accidental tokens (Cyrillic, Indic/Telugu, Thai, Hangul, CJK glitches from fast LLMs)."""
+    return re.sub(
+        r"[\u0400-\u052F\u0900-\u0DFF\u0E00-\u0EFF\u1000-\u1FFF\u3000-\u9FFF\uAC00-\uD7AF]+",
+        "",
+        text or "",
+    ).strip()
 
 
 def clean_ar_text(text: str) -> str:
@@ -532,6 +539,7 @@ def call_gemini_batch(
 - "importanceScore": عدد صحيح من 1 إلى 10
 - "countryCode": رمز دولة بحرفين مثل DE, IT, JP, US, GB, FR, KR, CN, SA, AE أو WW
 - "countryAr": اسم الدولة بالعربية
+- "primaryBrandIds": مصفوفة تحتوي **الشركة الأساسية الفعلية للخبر فقط** (شركة واحدة عادةً، أو اثنتين كحد أقصى للمقارنات المباشرة/الاندماج فقط، أو [] للمقالات والقوائم العامة — ممنوع إضافة شركات ذُكرت كمنافس فقط!)
 
 المقالات:
 {json.dumps(payload, ensure_ascii=False)}
@@ -1020,16 +1028,24 @@ def main() -> None:
                 time.sleep(delay_sec)
 
     new_articles: list[dict[str, Any]] = []
+    valid_brand_ids = {b["id"] for b in brands_ref}
     for c in selected:
         aid = c["id"]
         ai = ai_map.get(aid) or {}
+        is_ar = c["originalLanguage"] == "ar"
+        if api_key and not is_ar and not ai:
+            print(f"   [DEFER] Gemini returned empty for EN article; will retry next run: {c['titleOriginal'][:50]}", flush=True)
+            continue
         if ai.get("shouldExclude") is True:
             seen_set.add(aid)
             excluded_count += 1
             print(f"   [AI EXCLUDED] {c['titleOriginal'][:55]}")
             continue
 
-        is_ar = c["originalLanguage"] == "ar"
+        if isinstance(ai.get("primaryBrandIds"), list):
+            ai_brands = [str(b) for b in ai["primaryBrandIds"] if str(b) in valid_brand_ids][:2]
+            c["brandIds"] = ai_brands
+
         cat_id = ai.get("categoryId") or ("tuning" if c["tunerIds"] else "latest")
         if cat_id not in ALLOWED_CATEGORIES:
             cat_id = "latest"

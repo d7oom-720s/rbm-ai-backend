@@ -149,7 +149,11 @@ def save_json(path: Path, data: Any) -> None:
 
 
 def clean_ar_text(text: str) -> str:
-    s = re.sub(r"[\u0E00-\u0E7F\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF\u0400-\u04FF]+", "", text or "").strip()
+    s = re.sub(
+        r"[\u0400-\u052F\u0900-\u0DFF\u0E00-\u0EFF\u1000-\u1FFF\u3000-\u9FFF\uAC00-\uD7AF]+",
+        "",
+        text or "",
+    ).strip()
     s = re.sub(r"\bما\s+ماذا\b", "ماذا", s)
     s = re.sub(r"\bعن\s+حد\s+(\d)", r"عند حد \1", s)
     return re.sub(r"\s{2,}", " ", s).strip()
@@ -182,7 +186,7 @@ def is_excluded(text: str, profile: dict[str, Any]) -> bool:
     return False
 
 
-def match_entities(text: str, catalog: list[dict[str, Any]], max_items: int = 3, title_text: str = "") -> list[str]:
+def match_entities(text: str, catalog: list[dict[str, Any]], max_items: int = 2, title_text: str = "") -> list[str]:
     found: list[str] = []
     pass_texts = [mx.normalize_text(title_text), mx.normalize_text(text)] if title_text else [mx.normalize_text(text)]
     for norm in pass_texts:
@@ -199,6 +203,8 @@ def match_entities(text: str, catalog: list[dict[str, Any]], max_items: int = 3,
                     break
             if len(found) >= max_items:
                 return found
+        if found:
+            return found
     return found
 
 
@@ -326,6 +332,7 @@ def call_gemini_batch(api_key: str, models: list[str], batch: list[dict[str, Any
 - "importanceScore": عدد صحيح من 1 إلى 10
 - "countryCode": رمز دولة بحرفين مثل DE, IT, JP, US, GB, FR, KR, CN, SA, AE أو WW
 - "countryAr": اسم الدولة بالعربية
+- "primaryBrandIds": الشركة الأساسية الفعلية للخبر فقط (واحدة عادةً، أو اثنتين كحد أقصى للمقارنات المباشرة، أو [] للقوائم العامة — ممنوع إضافة المنافسين!)
 
 المقالات:
 {json.dumps(payload, ensure_ascii=False)}
@@ -720,6 +727,9 @@ def main() -> None:
                 seen_set.add(aid)
                 excluded_count += 1
                 continue
+            if isinstance(ai.get("primaryBrandIds"), list):
+                valid_bids = {b["id"] for b in brands_ref}
+                c["brandIds"] = [str(b) for b in ai["primaryBrandIds"] if str(b) in valid_bids][:2]
             cat_id = ai.get("categoryId") or ("tuning" if c["tunerIds"] else "latest")
             if cat_id not in ALLOWED_CATEGORIES:
                 cat_id = "latest"

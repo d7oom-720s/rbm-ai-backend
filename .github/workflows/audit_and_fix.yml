@@ -1,0 +1,90 @@
+name: Audit & Repair News Archive (7-Day Daily — No Push)
+
+on:
+  schedule:
+    # Runs daily at 03:30 UTC (06:30 AM Yemen time), 90 min after backfill_21d.yml.
+    # Automatically stops scheduled runs after 2027-01-08 (7 full days of daily auditing).
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+    inputs:
+      force_all:
+        description: "Re-audit every article in archive regardless of previous audit version"
+        required: false
+        default: false
+        type: boolean
+      check_all_images:
+        description: "Re-probe HTTP status of all cover and gallery images"
+        required: false
+        default: false
+        type: boolean
+      dry_run:
+        description: "Preview audit report without modifying archive"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+# Shares the exact same concurrency group as update_news.yml & backfill_21d.yml!
+concurrency:
+  group: rpm-ai-archive-update
+  cancel-in-progress: false
+
+jobs:
+  audit-repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Check 7-day schedule window
+        id: window
+        run: |
+          TODAY=$(date -u +%Y%m%d)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$TODAY" -gt "20270108" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "7-day audit window ended ($TODAY > 20270108). Skipping scheduled run."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout repository
+        if: steps.window.outputs.skip != 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        if: steps.window.outputs.skip != 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        if: steps.window.outputs.skip != 'true'
+        run: pip install -r requirements.txt
+
+      # NOTE: FIREBASE_SERVICE_ACCOUNT_JSON is intentionally NOT passed here!
+      - name: Run silent audit & repair robot (0 push notifications)
+        if: steps.window.outputs.skip != 'true'
+        env:
+          PYTHONUNBUFFERED: "1"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.force_all }}" = "true" ]; then ARGS="$ARGS --force-all"; fi
+          if [ "${{ inputs.check_all_images }}" = "true" ]; then ARGS="$ARGS --check-all-images"; fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          python scripts/audit_and_fix.py $ARGS
+
+      - name: Commit and safely push repaired archive (rebase protected)
+        if: steps.window.outputs.skip != 'true' && inputs.dry_run != true
+        run: |
+          if [ -n "$(git status --porcelain archive/)" ]; then
+            git config user.name "Apex Audit Bot"
+            git config user.email "audit@apex.local"
+            git add archive/
+            git commit -m "chore(audit): fix brand separation, duplicates, images & translations [skip ci]"
+            git pull --rebase --autostash origin main
+            git push || (git pull --rebase --autostash origin main && git push)
+          else
+            echo "Archive already clean — no changes to commit."
+          fi
