@@ -1,5 +1,145 @@
 [
   {
+    "id": "9b9e71205aee0377",
+    "titleAr": "Trump Signs Law Banning Chinese Cars From US Market Until 2042",
+    "titleOriginal": "Trump Signs Law Banning Chinese Cars From US Market Until 2042",
+    "summaryAr": "Commerce can extend the Connected Vehicle Security Act limits on Chinese passenger cars beyond 2042 while trucks and buses face a shorter 2032 horizon.",
+    "aiSummaryAr": "ملخص أولي من Motor1: Commerce can extend the Connected Vehicle Security Act limits on Chinese passenger cars beyond 2042 while trucks and buses face a shorter 2032 horizon.",
+    "bodyParagraphsAr": [],
+    "fullReportGenerated": false,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "latest",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "C",
+    "importanceScore": 4,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "WW",
+    "countryAr": "عالمي",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/L3M8EW/s3/do-americans-want-chinese-cars.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/L3M8EW/s3/do-americans-want-chinese-cars.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820547/connected-vehicle-security-act-ban/",
+    "originalLanguage": "en",
+    "isTranslated": false,
+    "isAiProcessed": false,
+    "publishedAt": "2026-12-31T06:45:00+00:00",
+    "fetchedAt": "2026-12-31T06:55:35.844155+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "0bfc1332a066b6a7",
+    "titleAr": "Ford commits to its own platforms amid tie-ups with Renault and Geely",
+    "titleOriginal": "Ford commits to its own platforms amid tie-ups with Renault and Geely",
+    "summaryAr": "Autocar's artist impression shows how the Europe-focused Bronco could look The new Bronco will be available with a number of powertrains and will be built on Ford's own platform Ford will not abandon developing its own platforms in future,",
+    "aiSummaryAr": "ملخص أولي من Autocar: Autocar's artist impression shows how the Europe-focused Bronco could look The new Bronco will be available with a number of powertrains and will be built on Ford's own platform Ford will not abandon developing its own p",
+    "bodyParagraphsAr": [],
+    "fullReportGenerated": false,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "latest",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 71,
+    "regionIds": [
+      "world",
+      "europe",
+      "uk"
+    ],
+    "countryCode": "WW",
+    "countryAr": "عالمي",
+    "brandIds": [
+      "ford",
+      "geely",
+      "renault"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": null,
+    "galleryImages": [],
+    "galleryUrls": [],
+    "sourceName": "Autocar",
+    "sourceUrl": "https://www.autocar.co.uk/car-news/new-cars/ford-commits-its-own-platforms-amid-tie-ups-renault-and-geely",
+    "originalLanguage": "en",
+    "isTranslated": false,
+    "isAiProcessed": false,
+    "publishedAt": "2026-12-31T06:00:00+00:00",
+    "fetchedAt": "2026-12-31T06:55:35.843216+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "fdb1643fab7d4905",
+    "titleAr": "If there could only be one... we build our dream car for 2026",
+    "titleOriginal": "If there could only be one... we build our dream car for 2026",
+    "summaryAr": "Never mind the three-car dream garage: we pick our favourite elements from the year's best machinery We've driven a broad spread of incredible cars this year, each of them apt in different ways. If we had the means, these are the bits from",
+    "aiSummaryAr": "ملخص أولي من Autocar: Never mind the three-car dream garage: we pick our favourite elements from the year's best machinery We've driven a broad spread of incredible cars this year, each of them apt in different ways. If we had the means, thes",
+    "bodyParagraphsAr": [],
+    "fullReportGenerated": false,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "latest",
+    "reportType": "leak",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "europe",
+      "uk"
+    ],
+    "countryCode": "WW",
+    "countryAr": "عالمي",
+    "brandIds": [
+      "bmw",
+      "audi",
+      "porsche"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "audi-rs3",
+      "audi-rs5"
+    ],
+    "imageUrl": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/lotus-emira-2026-bbdc-085.jpg?itok=WGu8IuY3",
+    "galleryImages": [
+      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/morgan-supersport-400-2026-jh-38.jpg?itok=06lqaECS",
+      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/pagani-utopia-goodwood-2025-jh-3.jpg?itok=521bQjsE"
+    ],
+    "galleryUrls": [
+      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/lotus-emira-2026-bbdc-085.jpg?itok=WGu8IuY3",
+      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/morgan-supersport-400-2026-jh-38.jpg?itok=06lqaECS",
+      "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/pagani-utopia-goodwood-2025-jh-3.jpg?itok=521bQjsE"
+    ],
+    "sourceName": "Autocar",
+    "sourceUrl": "https://www.autocar.co.uk/car-news/new-cars/if-there-could-only-be-one-we-build-our-dream-car-2026",
+    "originalLanguage": "en",
+    "isTranslated": false,
+    "isAiProcessed": false,
+    "publishedAt": "2026-12-31T06:00:00+00:00",
+    "fetchedAt": "2026-12-31T06:55:35.843977+00:00",
+    "extraSources": []
+  },
+  {
     "id": "94a59fb7f73bf0a0",
     "titleAr": "أودي S7: تحليل الأداء، الأسعار المستعملة واعتمادية محرك V8 وV6",
     "titleOriginal": "Audi S7 0-60 Time, Used Pricing, And Reliability: A Performance Bargain",
@@ -4561,188 +4701,6 @@
     "isBackfill": true,
     "publishedAt": "2026-12-28T22:34:22+00:00",
     "fetchedAt": "2026-12-30T20:06:23.751232+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "a943ece5da0c10b8",
-    "titleAr": "مرسيدس-بنز CLA هايبرد بنظام الدفع الكلي تصل في صيف 2027",
-    "titleOriginal": "The AWD Version of the New Mercedes-Benz CLA Hybrid Will Arrive in Mid-2027",
-    "summaryAr": "تستعد مرسيدس-بنز لإطلاق نسخة الدفع الكلي بنظام الهاءيبرد من طراز CLA في منتصف عام 2027، إلى جانب النسخة الحالية ذات الدفع الأمامي.",
-    "aiSummaryAr": "تجمع مرسيدس CLA هايبرد الجديدة بين محرك 1.5 لتر ومحرك كهربائي، مما يمنحها كفاءة وقود أعلى رغم تراجع طفيف في التسارع مقارنة بالجيل السابق.",
-    "whatsNewAr": [
-      "إطلاق نسخة الدفع الكلي الهايبرد في منتصف عام 2027",
-      "منظومة حركة جديدة تجمع بين محرك 1.5 لتر ومحرك كهربائي بقوة 208 أحصنة",
-      "تحسين كفاءة استهلاك الوقود لتصل إلى 29 ميلاً/جالون للمدينة و39 ميلاً/جالون للطريق السريع"
-    ],
-    "keyMetrics": [
-      "208 حصان",
-      "29/39 ميلاً لكل جالون",
-      "45,350 دولاراً"
-    ],
-    "categoryId": "new_cars",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 32,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "germany"
-    ],
-    "countryCode": "DE",
-    "countryAr": "ألمانيا",
-    "brandIds": [
-      "mercedes-benz"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/2026-mercedes-benz-cla-class-hybrid-101-6931ce015317c.jpg",
-    "galleryUrls": [
-      "https://hips.hearstapps.com/hmg-prod/images/2026-mercedes-benz-cla-class-hybrid-101-6931ce015317c.jpg",
-      "https://hips.hearstapps.com/hmg-prod/images/2026-mercedes-benz-cla-class-hybrid-101-6931ce015317c.jpg?crop=1xw:0.75xh;0xw,0.175xh&resize=1200:*",
-      "https://hips.hearstapps.com/hmg-prod/images/2026-mercedes-benz-cla-class-hybrid-101-6931ce015317c.jpg?crop=1xw:0.75xh;0xw,0.175xh&resize=640:*",
-      "https://hips.hearstapps.com/hmg-prod/images/2026-mercedes-benz-cla-class-hybrid-101-6931ce015317c.jpg?crop=0.841xw:0.71xh;0.083xw,0.204xh&resize=640:*"
-    ],
-    "sourceName": "Car and Driver",
-    "sourceUrl": "https://www.caranddriver.com/news/a74805696/2027-mercedes-benz-cla-class-awd-4matic/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-28T21:52:09+00:00",
-    "fetchedAt": "2026-12-30T15:43:02.233995+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "بعد تقديم نسختين كهربائيتين في العام الماضي، تعتزم مرسيدس-بنز إدخال منظومة حركة هجينة مطورة ضمن الجيل الثالث من عائلة CLA لعام 2027. وتتوفر سيارة CLA الهجينة حالياً حصرياً في طراز CLA220 ذي الدفع الأمامي، بينما أكدت الشركة أن نسخة مزودة بنظام الدفع الكلي للطجلات أصبحت قيد التطوير ومن المقرر وصولها لاحقاً.",
-      "تعتمد سيارة CLA الهجينة على منصة جديدة ومنظومة حركة حديثة تجمع بين محرك رباعي الأسطوانات سعة 1.5 لتراً ومحرك كهربائي، لتوليد قوة إجمالية تبلغ 208 أحصنة تُرسل إلى العجلات الأمامية. واستخدم الجيل السابق محركاً أكبر قليلاً توربيني سعة 2.0 لتر بقوة أعلى، إلا أن الطراز الجديد يتميز بكفاءة أعلى بكثير في استهلاك الوقود.",
-      "من المرجح أن يؤدي استخدام محرك أقل قوة إلى تسارع أبطأ قليلاً، حيث تشير التقديرات إلى بلوغ السرعة من الصفر إلى 60 ميلاً في الساعة خلال نحو 6.8 ثانية مقارنة بـ 5.6 ثانية للجيل السابق، وهو معدل لا يزال تنافسياً في هذه الفئة. في المقابل، توفر السيارة مدى أطول بين محطات الوقود بمعدل تقييم يبلغ 29 ميلاً لكل جالون في المدينة و39 ميلاً لكل جالون على الطرق السريعة.",
-      "تتوفر نسخة الدفع الأمامي من CLA الهجينة في الأسواق حالياً بسعر يبدأ من 45,350 دولاراً، في حين يُتوقع أن تبدأ أسعار نسخة الدفع الكلي CLA250 4Matic المرتقبة في منتصف عام 2027 عند نحو 47,000 دولار لتعكس الإضافات التقنية وأنظمة الدفع."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3
-  },
-  {
-    "id": "b28b18472855e68c",
-    "titleAr": "مازدا CX-3 الصغيرة تعود في عام 2027 بمحرك هايبرد وتصميم جديد",
-    "titleOriginal": "مازدا CX-3، أصغر SUV من العلامة، ستعود في 2027 بمحرك هايبرد ولغة تصميم جديدة كلياً",
-    "summaryAr": "تستعد شركة مازدا لإعادة إحياء سيارتها الكروس أوفر الصغيرة CX-3 في عام 2027 بلغة تصميم جديدة كلياً ومنظومة حركة هايبرد خفيفة.",
-    "aiSummaryAr": "تعتمد مازدا CX-3 القادمة على تقنية e-Skyactiv G لتعزيز كفاءة استهلاك الوقود، وسط توقعات بأن تحل محل طراز مازدا 2 في عدة أسواق.",
-    "whatsNewAr": [
-      "الجيل القادم من مازدا CX-3 يصل في عام 2027 بلغة تصميم جديدة",
-      "اعتماد محرك e-Skyactiv G سعة 2.0 لتر بتقنية الهايبرد الخفيف",
-      "احتمالية استبدال طراز مازدا 2 في عدد من الأسواق الآسيوية"
-    ],
-    "keyMetrics": [
-      "2.0 لتر"
-    ],
-    "categoryId": "new_cars",
-    "reportType": "news",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 5,
-    "priorityScore": 18,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "mazda"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/2025-mazda-vision-x-compact-conc-9-1.jpg?v=20261016",
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/2025-mazda-vision-x-compact-conc-9-1.jpg?v=20261016",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/2025-mazda-vision-x-compact-conc-9.jpg?v=20261016",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/2025-mazda-vision-x-compact-conc-8.jpg?v=20261016",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/2025-mazda-vision-x-compact-conc-7.jpg?v=20261016"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d9%85%d8%a7%d8%b2%d8%af%d8%a7-cx-3/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-28T21:16:06+00:00",
-    "fetchedAt": "2026-12-30T15:43:02.236746+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "رغم تركيز مازدا في الأعوام الأخيرة على تطوير سيارات أكبر حجماً وأكثر فخامة، فإن العلامة اليابانية لا تزال مهتمة بالمنافسة بقوة في فئة الكروس أوفر الاقتصادية. وكشفت تقارير صحفية يابانية عن استعداد الشركة لتدشين الجيل القادم من مازدا CX-3 خلال عام 2027، متضمنة تحديثات جوهرية تشمل المحركات والتقنيات الحديثة.",
-      "وفقاً للمعلومات الواردة من موقع Creative311 الياباني، قد تكشف مازدا عن السيارة الجديدة في يوليو المقبل أو خلال معرض اليابان للتنقل في خريف 2027. وتعتمد السيارة على محرك e-Skyactiv G سعة 2.0 لتر مزود بتقنية الهايبرد الخفيف لتقديم أداء متوازن ومناسب لفئتها المدمجة.",
-      "يجمع المحرك الجديد بين محرك بنزين مؤلف من 4 أسطوانات سعة 2.0 لتر ومولد كهربائي متصل بالمحرك عبر حزام، إلى جانب بطارية صغيرة لتخزين الطاقة واستخدامها في دعم الانطلاق والتسارع، وتحسين سلاسة إعادة تشغيل المحرك بعد توقفه التلقائي.",
-      "تسهم هذه التقنية بشكل مباشر في رفع كفاءة استهلاك الوقود وتعزيز استجابة السيارة عند السرعات المنخفضة. ومن المتوقع أن تحل CX-3 الجديدة محل مازدا 2 في بعض الأسواق الآسيوية، لتشكل خياراً تنافسياً يستقطب شريحة واسعة من العملاء الباحثين عن سيارات كروس أوفر اقتصادية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3
-  },
-  {
-    "id": "f105d691656a9303",
-    "titleAr": "نيسان تكشف عن نسخة Fairlady Z الخاصة لمعرض طوكيو للسيارات",
-    "titleOriginal": "Nissan Heads To The Tokyo Auto Show With The Perfect Fairlady Z",
-    "summaryAr": "تستعد نيسان للمشاركة في معرض طوكيو للسيارات بنسخة خاصة من Fairlady Z إلى جانب سيارات سكلاين وإلغراند وكيکس روك كريك.",
-    "aiSummaryAr": "تظهر نيسان Fairlady Z Special Custom بلون أخضر فريد ولمسات ذهبية في معرض طوكيو.",
-    "bodyParagraphsAr": [
-      "تستعد علامة نيسان اليابانية للمشاركة في معرض طوكيو للسيارات في شهر يناير القادم بباقة متنوعة من المركبات، يتصدرها إصدار خاص جداً من سيارة الرياضية الشهيرة المعروف باسم Fairlady Z Special Custom.",
-      "تأتي هذه النسخة الفريدة بطلاء ثنائي اللون يجمع بين الأخضر Unryu Green والأسود Super Black، مع عجلات من التيتانيوم الذهبي وشريط مطابق على عتبات الأبواب لإبراز خطوطها الهجومية.",
-      "تتضمن التعديلات الخارجية غطاء محرك مغطى باللون الأسود غير اللامع، ولمسات ذهبية على السقف، وجناح خلفي من ألياف الكربون، بينما حصلت المقصورة على جلد أسود مستوحى من الطراز القديم مع لمسات خضراء وصفراء.",
-      "تم تزويد السيارة بنظام تعليق رياضي من نيسان وقطع عادم محسنة، لتنضم إلى جانب سيارة سكلاين الجديدة، وإصدارات إلغراند، ونسخة كيكس روك كريك المخصصة للسوق الياباني.",
-      "ستعرض نيسان أيضاً سيارة السباق Motul Niterra Z التي تنافس في سلسلة سباقات Super GT لهذا العام، إلى جانب عقد عدة جلسات نقاشية خلال الحدث."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "الكشف عن نسخة Fairlady Z Special Custom بلون أخضر وعجلات ذهبية",
-      "عرض سيارات إلغراند المحدثة ونسخة كيكس روك كريك في معرض طوكيو"
-    ],
-    "keyMetrics": [
-      "1.4 لتر",
-      "2.0 لتر",
-      "141 حصان"
-    ],
-    "specsTable": [],
-    "categoryId": "new_cars",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 38,
-    "regionIds": [
-      "world",
-      "europe",
-      "usa",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "nissan"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.carscoops.com/img/gallery/nissan-heads-to-the-tokyo-auto-show-with-the-perfect-fairlady-z/l-intro-1797871232.jpg",
-    "galleryImages": [
-      "https://www.carscoops.com/img/gallery/nissan-heads-to-the-tokyo-auto-show-with-the-perfect-fairlady-z/intro-1797871232.jpg",
-      "https://www.carscoops.com/img/uploads/embed/it-EkVevS-1797870459.jpg",
-      "https://www.carscoops.com/img/gallery/nissan-heads-to-the-tokyo-auto-show-with-the-perfect-fairlady-z/nissan-has-some-other-special-premieres-1797871233.jpg"
-    ],
-    "galleryUrls": [
-      "https://www.carscoops.com/img/gallery/nissan-heads-to-the-tokyo-auto-show-with-the-perfect-fairlady-z/l-intro-1797871232.jpg",
-      "https://www.carscoops.com/img/gallery/nissan-heads-to-the-tokyo-auto-show-with-the-perfect-fairlady-z/intro-1797871232.jpg",
-      "https://www.carscoops.com/img/uploads/embed/it-EkVevS-1797870459.jpg",
-      "https://www.carscoops.com/img/gallery/nissan-heads-to-the-tokyo-auto-show-with-the-perfect-fairlady-z/nissan-has-some-other-special-premieres-1797871233.jpg"
-    ],
-    "sourceName": "Carscoops",
-    "sourceUrl": "https://www.carscoops.com/2353934/nissan-z-tokyo-auto-salon/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-28T21:00:00+00:00",
-    "fetchedAt": "2026-12-30T20:09:48.416086+00:00",
     "extraSources": []
   }
 ]
