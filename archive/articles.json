@@ -1,5 +1,59 @@
 [
   {
+    "id": "f928b57a6a5cb71f",
+    "titleAr": "تيسلا موديل 3 بيرفورمانس تحصل على حزمة بيريلي المخصصة للحلبات مقابل 4,950 دولاراً",
+    "titleOriginal": "Tesla Model 3 Performance Adds Sticky Pirelli Track Package For $4,950",
+    "summaryAr": "أطلقت تيسلا حزمة بيريلي تروفيو آر إلكتر الجديدة كلياً لسيارة موديل 3 بيرفورمانس، والتي توفر تماسكاً أعلى وجنات عجلات جديدة بالكامل بسعر 4,950 دولاراً.",
+    "aiSummaryAr": "تستهدف حزمة بيريلي الجديدة عشاق القيادة الرياضية على الحلبات، حيث تفرض تيسلا شراء الحزمة كاملة متضمنة الإطارات والعجلات بقيمة 4,950 دولاراً.",
+    "bodyParagraphsAr": [
+      "أعلنت تيسلا عن إضافة حزمة أداء جديدة ومخصصة للحلبات لسيارتها موديل 3 بيرفورمانس، والتي تعتمد على إطارات Pirelli P Zero Trofeo RS Elect المتطورة لتعزيز مستويات التماسك والسيطرة على المنعطفات.",
+      "تتضمن الحزمة الجديدة إطارات لاصقة وعجلات فريدة من نوعها مصممة خصيصاً لتحسين الأداء الديناميكي وقدرات التحمل تحت ضغط القيادة العالية على حلبات السباق.",
+      "فرضت الشركة الأمريكية قيوداً صارمة على المشترين، حيث لا تتيح شراء مكونات الحزمة بشكل منفصل، بل تلزم العملاء بالحصول على الحزمة الكاملة دفعة واحدة مقابل 4,950 دولاراً."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [
+      "إطارات Pirelli P Zero Trofeo RS Elect المخصصة للحلبات",
+      "عجلات جديدة كلياً ضمن الحزمة الرياضية",
+      "سعر الحزمة الكاملة يبلغ 4,950 دولاراً"
+    ],
+    "keyMetrics": [
+      "$4,950"
+    ],
+    "specsTable": [],
+    "categoryId": "tuning",
+    "reportType": "official",
+    "stage": "orders",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "tesla"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/BX16GA/s3/2027-tesla-model-3-performance.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/BX16GA/s3/2027-tesla-model-3-performance.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820557/tesla-model-3-performance-track/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T08:30:26+00:00",
+    "fetchedAt": "2026-12-31T09:44:59.746696+00:00",
+    "extraSources": []
+  },
+  {
     "id": "9b9e71205aee0377",
     "titleAr": "Trump Signs Law Banning Chinese Cars From US Market Until 2042",
     "titleOriginal": "Trump Signs Law Banning Chinese Cars From US Market Until 2042",
