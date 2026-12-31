@@ -1,0 +1,19 @@
+{
+  "runAt": "2026-12-31T13:29:28.400935+00:00",
+  "totalBefore": 228,
+  "totalAfter": 217,
+  "scriptsScrubbed": 1,
+  "dupesMerged": 6,
+  "excluded": 5,
+  "brandsFixed": 44,
+  "imagesRecovered": 19,
+  "deadImagesCleared": 22,
+  "galleryPruned": 30,
+  "translatedFixed": 10,
+  "mismatchesFlagged": [],
+  "remainingMissingImages": 24,
+  "remainingUntranslatedTitles": 0,
+  "activeBrands": 44,
+  "totalBrands": 78,
+  "pushSent": 0
+}
