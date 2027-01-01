@@ -73,7 +73,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T03:30:17+00:00",
     "fetchedAt": "2027-01-01T03:48:56.647755+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:30:03.941311+00:00"
   },
   {
     "id": "0959b9999bbef7a7",
@@ -141,7 +143,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T03:07:17+00:00",
     "fetchedAt": "2027-01-01T03:48:56.647364+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:49.833429+00:00"
   },
   {
     "id": "1c88f080ee03b628",
@@ -213,150 +217,9 @@
     "isBackfill": true,
     "publishedAt": "2027-01-01T02:06:17+00:00",
     "fetchedAt": "2027-01-01T02:44:16.739039+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "947443bf0756fe06",
-    "titleAr": "جنرال موتورز تكشف عن تسعير GMC Sierra HD لعام 2027 ومقارنة الفئات",
-    "titleOriginal": "GMC's $99,395 Sierra HD Denali Ultimate Costs $1,200 Less Than The Diesel AT4X Off-Roader",
-    "summaryAr": "كشفت جنرال موتورز عن تفاصيل أسعار ومواصفات طرازات GMC Sierra 2500HD و3500HD لعام 2027، مع خيارات محركات جديدة كلياً تتضمن محرك ديزل دوراماكس V8 بقوة 555 حصاناً.",
-    "aiSummaryAr": "يستعرض التقرير فروقات الأسعار والمواصفات بين طرازات GMC Sierra HD لعام 2027، وتحديداً بين فئة Denali Ultimate الفاخرة وفئة AT4X المخصصة للطرق الوعرة المزودة بحزمة AEV.",
-    "bodyParagraphsAr": [
-      "تقسم شركة جنرال موتورز تشكيلة شاحناتها البيك أب بين علامتي شيفروليه وجي إم سي، حيث تشترك الشاحنات في الهنكل ومنظومات الحركة، لكن شاحنات جي إم سي تتميز بمستويات فائقة من الفخامة والتجهيزات التقنية المتقدمة التي انعكست على الأسعار.",
-      "شهدت عائلة Sierra 2500HD و3500HD لعام 2027 تحديثات جوهرية تشمل محركات جديدة بالكامل، تتضمن محرك بنزين سعة 6.6 لتر مكوناً من 8 أسطوانات يولد قوة 412 حصاناً وعزم دوران يبلغ 472 رطلاً قدماً، بالإضافة إلى محرك ديزل توربو دوراماكس الجديد سعة 8.3 لتر يولد قوة هائلة تبلغ 555 حصاناً وعزم دوران جبار يصل إلى 1,230 رطلاً قدماً، ويتصل كلا المحركين بناقل حركة أوتوماتيكي من 10 سرعات من إنتاج أليسون.",
-      "تتوفر المحركات الجديدة في مختلف فئات سيرا إتش دي، وتبرز في القمة فئتا Denali Ultimate الموجهة للفخامة وAT4X المخصصة للطرق الوعرة. يبدأ سعر فئة Denali Ultimate من 99,395 دولاراً أمريكياً شاملة رسوم الوجهة البالغة 2,795 دولاراً، بينما يبلغ سعر فئة AT4X المزودة بمحرك الديزل 100,595 دولاراً، وترتفع التكلفة إلى نحو 110,000 دولار عند اختيار حزمة AEV المتطورة.",
-      "تأتي فئة Denali Ultimate قياسياً بمحرك ديزل دوراماكس سعة 8.3 لتر ومقصورة داخلية فاخرة تضم جلوداً فاخرة وتطعيمات من خشب بالداو، ومقاعد أمامية قابلة للتعديل بـ 16 وضعية مع خاصية التدليك، بالإضافة إلى شاشة عدادات رقمية مقاس 12.3 بوصة وشاشة معلومات وترفيه مركزية مقاس 13.4 بوصة تدعم تطبيق جوجل المدمج وأبل كاربلاي وأندرويد أاتو، فضلاً عن شاشة عرض رئيسية على الزجاج الأمامي مقاس 15 بوصة ونظام صوتي فاخر من بوز بـ 12 سماعة.",
-      "من جهة أخرى، تبدأ أسعار فئة AT4X من 89,195 دولاراً مع محرك البنزين سعة 6.6 لتر، ويتعين على العملاء دفع مبلغ إضافي قدره 11,400 دولار للحصول على محرك الديزل سعة 8.3 لتر. وتتضمن التجهيزات الخاصة بالطرق الوعرة تعليقاً مرتفعاً بمقدار 1.5 بوصة، وممتدات صدمات Multimatic DSSV، وقفل تفاضلي خلفي إلكتروني، وصفائح حماية سفلية فولاذية وألومنيوم، وإطارات ضخمة مقاس 35 بوصة من نوع Goodyear Territory MT، ممامنح الشاحنة خلوصاً أرضياً يبلغ 11.61 بوصة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "إضافة محرك بنزين سعة 6.6 لتر بقوة 412 حصاناً.",
-      "إطلاق محرك ديزل دوراماكس جديد سعة 8.3 لتر بقوة 555 حصاناً.",
-      "فارق سعري بسيط يجعل فئة AT4X الديزل أغلى من Denali Ultimate."
-    ],
-    "keyMetrics": [
-      "555 hp",
-      "1,230 lb-ft",
-      "$99,395"
-    ],
-    "specsTable": [],
-    "categoryId": "new_cars",
-    "reportType": "official",
-    "stage": "pricing",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "gmc"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-gmc-sierra-hd-2500_titanium-rush.jpg",
-    "galleryImages": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-gmc-sierra-hd-hero-2-denali-ultimate.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/my26-sierra-hd-mov-gallery-exterior-4-1920x960-26pgsrhd91424.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026_gmc_sierra-2500hd_crew-cab-pickup_at4_fq_oem_2_1280x855.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2025_gmc_sierra-2500hd_crew-cab-pickup_at4x_s_oem_1_1280x855.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026_gmc_sierra-2500hd_crew-cab-pickup_at4x_d_oem_1_1280x855.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2027-gmc-sierra-hd-denali-ultimate.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2"
-    ],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-gmc-sierra-hd-2500_titanium-rush.jpg",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-gmc-sierra-hd-hero-2-denali-ultimate.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/my26-sierra-hd-mov-gallery-exterior-4-1920x960-26pgsrhd91424.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026_gmc_sierra-2500hd_crew-cab-pickup_at4_fq_oem_2_1280x855.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2025_gmc_sierra-2500hd_crew-cab-pickup_at4x_s_oem_1_1280x855.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026_gmc_sierra-2500hd_crew-cab-pickup_at4x_d_oem_1_1280x855.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2027-gmc-sierra-hd-denali-ultimate.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/2027-gmc-sierra-2500hd-denali-ultimate-versus-diesel-at4x-price-features/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2027-01-01T02:06:17+00:00",
-    "fetchedAt": "2027-01-01T03:48:56.647168+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "3704d566135cdbc2",
-    "titleAr": "جينيسيس تتوسع بقوة في أسواق الفخامة بينما تتراجع العلامات الألمانية",
-    "titleOriginal": "Genesis Is Out Here Building Standalone Palaces While German Luxury Brands Cut Budgets",
-    "summaryAr": "تسجل جينيسيس نمواً ملحوظاً في المبيعات والانتشار العالمي بينما تواجه العلامات الألمانية الفاخرة انكماشاً واضحاً في مبيعاتها العالمية وخاصة في الصين.",
-    "aiSummaryAr": "نمو مبيعات جينيسيس في أمريكا والعالم مقابل تراجع جماعي لعلامات بي إم دبليو ومرسيدس وأودي وبورش بسبب التحول نحو السيارات الكهربائية المحلية في الصين.",
-    "bodyParagraphsAr": [
-      "تشهد سوق السيارات الفاخرة تحولات جذرية، حيث سجلت شركات مثل بي إم دبليو ومرسيدس-بنز وأودي وبورش انكماشاً في المبيعات العالمية خلال النصف الأول من عام 2026، وكانت الخسائر الأكبر في السوق الصيني الذي تحول نحو السيارات الكهربائية المحلية المزودة ببرمجيات متقدمة.",
-      "على الجانب الآخر، تواصل العلامة الكورية جينيسيس تحقيق نجاحات ملحوظة ونمو مستمر، حيث سجلت زيادة بنسبة 10% في مبيعاتها بالولايات المتحدة خلال عام 2025 لتصل إلى 82,331 وحدة، مع استمرار الزخم في النصف الأول من عام 2026 وارتفاع المبيعات بنسبة 5%.",
-      "وسعت جينيسيس شبكة وكلائها ومراكزها المستقلة لتصل إلى نحو 84 مرفق بيع بالتجزئة بحلول فبراير 2026، وتستهدف التوسع في أكثر من 40 سوقاً عالمياً وتحقيق مبيعات بقيمة 350,000 وحدة بحلول عام 2030، مع افتتاح أولى وكالاتها المخصصة في المملكة المتحدة وهولندا.",
-      "يعتمد نجاح تجربة جينيسيس على فلسفة 'سون-نيم' الكورية التي تركز على ضيافة الضيوف المميزين وتصميم صالات عرض مفتوحة ودافئة، إلى جانب الكشف عن طرازات وتصاميم مستقبلية مثل ماغما جي تي ونيولون لتعزيز حضورها في قطاع الأداء العالي."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "انكماش مبيعات العلامات الألمانية الفاخرة عالمياً وفي الصين",
-      "نمو متواصل لمبيعات جينيسيس في أمريكا وتوسعها الأوروبي",
-      "اعتماد جينيسيس على فلسفة ضيافة فريدة وفئات أداء جديدة"
-    ],
-    "keyMetrics": [
-      "10% نمو",
-      "82,331 وحدة",
-      "350,000 وحدة"
-    ],
-    "specsTable": [],
-    "categoryId": "new_cars",
-    "reportType": "news",
-    "stage": "reveal",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 14,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "south_korea"
-    ],
-    "countryCode": "KR",
-    "countryAr": "كوريا الجنوبية",
-    "brandIds": [
-      "genesis"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/genesis-gv90.png",
-    "galleryImages": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/di26-000473829-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/800-gv60magma-2.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/12/2023-genesis-g80k.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/06/genesis-magma-x-convertible-titanium-2.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/original-6053-g70prestigegraphite71-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026-genesis-gv80-2-7.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/genesis-gv90.png",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/di26-000473829-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/800-gv60magma-2.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/12/2023-genesis-g80k.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/06/genesis-magma-x-convertible-titanium-2.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/original-6053-g70prestigegraphite71-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026-genesis-gv80-2-7.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/genesis-the-rise-while-german-manufacturers-struggle/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2027-01-01T01:05:17+00:00",
-    "fetchedAt": "2027-01-01T02:44:25.461094+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:43.945349+00:00"
   },
   {
     "id": "1cd3bcbe0a487a63",
@@ -428,7 +291,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T01:05:17+00:00",
     "fetchedAt": "2027-01-01T03:48:56.647575+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:43.945353+00:00"
   },
   {
     "id": "edaf0cc2c6df0942",
@@ -557,7 +422,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T00:00:18+00:00",
     "fetchedAt": "2027-01-01T00:43:29.950014+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:43.945356+00:00"
   },
   {
     "id": "31a40783adcebe47",
@@ -631,7 +498,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T23:01:19+00:00",
     "fetchedAt": "2027-01-01T00:43:29.950162+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:43.945360+00:00"
   },
   {
     "id": "8b6043f534b59dcc",
@@ -696,7 +565,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T23:00:00+00:00",
     "fetchedAt": "2027-01-01T00:43:29.950335+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:43.945339+00:00"
   },
   {
     "id": "4807483409be8653",
@@ -761,7 +632,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T22:20:00+00:00",
     "fetchedAt": "2027-01-01T00:43:29.949804+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:34.685399+00:00"
   },
   {
     "id": "81b16f00a0f69b57",
@@ -817,7 +690,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T21:30:17+00:00",
     "fetchedAt": "2027-01-01T00:43:29.950505+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:57.934540+00:00"
   },
   {
     "id": "1b0880fe4d520769",
@@ -889,60 +764,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T21:02:18+00:00",
     "fetchedAt": "2026-12-31T21:29:42.941034+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "fd979483b4af29e9",
-    "titleAr": "مصممو BMW وراء إحياء تسمية Neue Klasse التاريخية",
-    "titleOriginal": "BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'",
-    "summaryAr": "يوضح رئيس التصميم في BMW أدريان فان هويدونك أسباب إعادة إحياء تسمية Neue Klasse التي شكلت نقطة تحول تاريخية للشركة.",
-    "aiSummaryAr": "يكشف رئيس قسم التصميم في BMW عن الدوافع الكامنة وراء إعادة استخدام اسم Neue Klasse الشهير، مؤكداً أن قرار الإحياء جاء بدفع من فريق التصميم وليس قسم التسويق.",
-    "bodyParagraphsAr": [
-      "أوضح رئيس قسم التصميم في شركة BMW، أدريان فان هويدونك، الأسباب الكامنة وراء قيام فريق العمل بإعادة إحياء اسم Neue Klasse الذي ترك بصمة واضحة وشكل نقطة تحول محورية في تاريخ الشركة العريق.",
-      "تعتبر تسمية Neue Klasse ذات أهمية بالغة في الإرث التاريخي لعلامة BMW، حيث ارتبطت سابقاً بمرحلة انتقالية ناجحة أعادت صياغة هوية السيارات التي تنتجها الشركة الألمانية.",
-      "يؤكد هذا التصريح على الدور المحوري الذي يلعبه قطاع التصميم الداخلي في توجيه مستقبل سيارات BMW، متجاوزاً بذلك الأدوار التقليدية لأقسام التسويق في اتخاذ القرارات الاستراتيجية المتعلقة بالهوية.",
-      "يأتي هذا التوجه في وقت تستعد فيه العلامة لإطلاق جيل جديد بالكامل من السيارات الكهربائية والتقنيات المتقدمة التي تحمل نفس الاسم الرمزي العريق."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 2,
-    "whatsNewAr": [
-      "توضيح أسباب إحياء اسم Neue Klasse من قبل فريق التصميم.",
-      "دور أدريان فان هويدونك في توجيه الهوية المستقبلية لـ BMW."
-    ],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "tech",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 32,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "germany"
-    ],
-    "countryCode": "DE",
-    "countryAr": "ألمانيا",
-    "brandIds": [
-      "bmw"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://cdn.motor1.com/images/mgl/E6PRQw/s3/bmw-neue-klasse-ev-concept.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://cdn.motor1.com/images/mgl/E6PRQw/s3/bmw-neue-klasse-ev-concept.jpg"
-    ],
-    "sourceName": "Motor1",
-    "sourceUrl": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T21:00:00+00:00",
-    "fetchedAt": "2026-12-31T21:29:42.939821+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:43.945363+00:00"
   },
   {
     "id": "f1ad8fd0147537d1",
@@ -1007,7 +831,64 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T21:00:00+00:00",
     "fetchedAt": "2026-12-31T21:29:42.940412+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:43.945333+00:00"
+  },
+  {
+    "id": "fd979483b4af29e9",
+    "titleAr": "مصممو BMW وراء إحياء تسمية Neue Klasse التاريخية",
+    "titleOriginal": "BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'",
+    "summaryAr": "يوضح رئيس التصميم في BMW أدريان فان هويدونك أسباب إعادة إحياء تسمية Neue Klasse التي شكلت نقطة تحول تاريخية للشركة.",
+    "aiSummaryAr": "يكشف رئيس قسم التصميم في BMW عن الدوافع الكامنة وراء إعادة استخدام اسم Neue Klasse الشهير، مؤكداً أن قرار الإحياء جاء بدفع من فريق التصميم وليس قسم التسويق.",
+    "bodyParagraphsAr": [
+      "أوضح رئيس قسم التصميم في شركة BMW، أدريان فان هويدونك، الأسباب الكامنة وراء قيام فريق العمل بإعادة إحياء اسم Neue Klasse الذي ترك بصمة واضحة وشكل نقطة تحول محورية في تاريخ الشركة العريق.",
+      "تعتبر تسمية Neue Klasse ذات أهمية بالغة في الإرث التاريخي لعلامة BMW، حيث ارتبطت سابقاً بمرحلة انتقالية ناجحة أعادت صياغة هوية السيارات التي تنتجها الشركة الألمانية.",
+      "يؤكد هذا التصريح على الدور المحوري الذي يلعبه قطاع التصميم الداخلي في توجيه مستقبل سيارات BMW، متجاوزاً بذلك الأدوار التقليدية لأقسام التسويق في اتخاذ القرارات الاستراتيجية المتعلقة بالهوية.",
+      "يأتي هذا التوجه في وقت تستعد فيه العلامة لإطلاق جيل جديد بالكامل من السيارات الكهربائية والتقنيات المتقدمة التي تحمل نفس الاسم الرمزي العريق."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [
+      "توضيح أسباب إحياء اسم Neue Klasse من قبل فريق التصميم.",
+      "دور أدريان فان هويدونك في توجيه الهوية المستقبلية لـ BMW."
+    ],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "bmw"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/E6PRQw/s3/bmw-neue-klasse-ev-concept.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/E6PRQw/s3/bmw-neue-klasse-ev-concept.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T21:00:00+00:00",
+    "fetchedAt": "2026-12-31T21:29:42.939821+00:00",
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:30:03.941317+00:00"
   },
   {
     "id": "22153a1bb1369873",
@@ -1142,7 +1023,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T20:14:42+00:00",
     "fetchedAt": "2026-12-31T21:29:42.939550+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:34.685417+00:00"
   },
   {
     "id": "6206d1f98fa01865",
@@ -1215,7 +1098,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T20:02:19+00:00",
     "fetchedAt": "2026-12-31T21:29:42.940720+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:34.685432+00:00"
   },
   {
     "id": "77ae1669944f37cd",
@@ -1280,7 +1165,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T19:46:18+00:00",
     "fetchedAt": "2026-12-31T21:29:42.941300+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:43.945366+00:00"
   },
   {
     "id": "e5114befe246e97f",
@@ -1347,7 +1234,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T19:02:21+00:00",
     "fetchedAt": "2026-12-31T21:29:42.941541+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:57.934577+00:00"
   },
   {
     "id": "313004982a12616b",
@@ -1416,7 +1305,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T19:00:00+00:00",
     "fetchedAt": "2026-12-31T21:29:42.940122+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:43.945317+00:00"
   },
   {
     "id": "34b03b433b639ffa",
@@ -1493,7 +1384,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T18:30:18+00:00",
     "fetchedAt": "2026-12-31T18:38:20.869410+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:49.833356+00:00"
   },
   {
     "id": "1e4dac55e6e1aae9",
@@ -1587,7 +1480,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T18:00:18+00:00",
     "fetchedAt": "2026-12-31T18:38:20.868822+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:49.833372+00:00"
   },
   {
     "id": "d35f60438c8bec57",
@@ -1652,7 +1547,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T17:01:19+00:00",
     "fetchedAt": "2026-12-31T18:38:20.869262+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:49.833437+00:00"
   },
   {
     "id": "21f1bf30d416c3ee",
@@ -1724,7 +1621,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T16:04:18+00:00",
     "fetchedAt": "2026-12-31T18:38:20.868606+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:49.833378+00:00"
   },
   {
     "id": "defd46b399912cad",
@@ -1796,7 +1695,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T15:02:18+00:00",
     "fetchedAt": "2026-12-31T15:42:24.374209+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:49.833382+00:00"
   },
   {
     "id": "f2338f7e1f3771e9",
@@ -1869,7 +1770,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T14:30:23+00:00",
     "fetchedAt": "2026-12-31T15:42:24.374433+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:49.833386+00:00"
   },
   {
     "id": "482e05f40022bf99",
@@ -1908,7 +1811,9 @@
     ],
     "countryCode": "US",
     "countryAr": "الولايات المتحدة",
-    "brandIds": [],
+    "brandIds": [
+      "ford"
+    ],
     "tunerIds": [],
     "carIds": [],
     "imageUrl": "https://cdn.motor1.com/images/mgl/mMYmRA/s3/ford-bronco-big-sky-by-vintage-modern.jpg",
@@ -1923,7 +1828,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T14:30:00+00:00",
     "fetchedAt": "2026-12-31T15:42:24.375184+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:30:03.941340+00:00"
   },
   {
     "id": "c4c8c66c1bd24a54",
@@ -1968,9 +1875,11 @@
     ],
     "tunerIds": [],
     "carIds": [],
-    "imageUrl": null,
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/6a6a94d1-e909-417a-99a0-707ff9508687.jpg?crop=0.919xw:0.689xh;0.067xw,0.194xh&resize=1200:*",
     "galleryImages": [],
-    "galleryUrls": [],
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/6a6a94d1-e909-417a-99a0-707ff9508687.jpg?crop=0.919xw:0.689xh;0.067xw,0.194xh&resize=1200:*"
+    ],
     "sourceName": "Car and Driver",
     "sourceUrl": "https://www.caranddriver.com/reviews/a74734790/1977-chevrolet-caprice-classic-archive-test/",
     "originalLanguage": "en",
@@ -1978,7 +1887,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T14:01:54+00:00",
     "fetchedAt": "2026-12-31T15:42:24.374768+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:30:09.965283+00:00"
   },
   {
     "id": "b31578e064630309",
@@ -2047,7 +1958,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T14:01:18+00:00",
     "fetchedAt": "2026-12-31T15:42:24.375421+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:57.934580+00:00"
   },
   {
     "id": "d7e77d6d68aea450",
@@ -2101,7 +2014,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T14:00:00+00:00",
     "fetchedAt": "2026-12-31T15:42:24.375642+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:30:03.941345+00:00"
   },
   {
     "id": "dd6ddce12197ab4e",
@@ -2154,7 +2069,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T14:00:00+00:00",
     "fetchedAt": "2026-12-31T18:38:20.868954+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:30:03.941348+00:00"
   },
   {
     "id": "26c87fad5aeda144",
@@ -2223,7 +2140,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T13:02:18+00:00",
     "fetchedAt": "2026-12-31T18:38:20.869117+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:57.934512+00:00"
   },
   {
     "id": "3699df628f6555e1",
@@ -2280,7 +2199,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T13:00:00+00:00",
     "fetchedAt": "2026-12-31T15:42:24.373929+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:57.934544+00:00"
   },
   {
     "id": "644c0fa1f21e8e42",
@@ -2350,7 +2271,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T13:00:00+00:00",
     "fetchedAt": "2026-12-31T15:42:24.375009+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:29:57.934584+00:00"
   },
   {
     "id": "cc2bf2c457b8adf9",
@@ -2391,7 +2314,9 @@
     ],
     "countryCode": "IT",
     "countryAr": "إيطاليا",
-    "brandIds": [],
+    "brandIds": [
+      "maserati"
+    ],
     "tunerIds": [],
     "carIds": [],
     "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/bea3ecd2-0dc7-4ca3-a396-06c2991086d8.jpeg",
@@ -2406,7 +2331,9 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T13:00:00+00:00",
     "fetchedAt": "2026-12-31T15:42:24.375858+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:30:03.941359+00:00"
   },
   {
     "id": "5609b2fcc69ba494",
@@ -2654,8 +2581,7 @@
     "countryCode": "US",
     "countryAr": "الولايات المتحدة",
     "brandIds": [
-      "ford",
-      "mazda"
+      "ford"
     ],
     "tunerIds": [],
     "carIds": [],
@@ -2686,7 +2612,7 @@
     "fetchedAt": "2026-12-31T12:45:03.371736+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:47.245404+00:00"
+    "auditedAt": "2027-01-01T04:29:49.833411+00:00"
   },
   {
     "id": "98306480464bf8b8",
@@ -2893,7 +2819,13 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T10:31:39+00:00",
     "fetchedAt": "2026-12-31T12:45:03.371894+00:00",
-    "extraSources": [],
+    "extraSources": [
+      {
+        "name": "Autocar",
+        "url": "https://www.autocar.co.uk/car-news/new-cars/ford-commits-its-own-platforms-amid-tie-ups-renault-and-geely",
+        "language": "en"
+      }
+    ],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:28:16.636274+00:00"
   },
@@ -3032,8 +2964,7 @@
     "countryCode": "US",
     "countryAr": "الولايات المتحدة",
     "brandIds": [
-      "chevrolet",
-      "ford"
+      "chevrolet"
     ],
     "tunerIds": [],
     "carIds": [
@@ -3066,7 +2997,7 @@
     "fetchedAt": "2026-12-31T12:45:03.372072+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:47.245437+00:00"
+    "auditedAt": "2027-01-01T04:29:49.833425+00:00"
   },
   {
     "id": "022328963d792e03",
@@ -3252,58 +3183,6 @@
     "extraSources": [],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:28:51.859368+00:00"
-  },
-  {
-    "id": "0bfc1332a066b6a7",
-    "titleAr": "فورد تتمسك بتطوير منصاتها الخاصة رغم الشراكات مع رينو وجيلي",
-    "titleOriginal": "Ford commits to its own platforms amid tie-ups with Renault and Geely",
-    "summaryAr": "تؤكد فورد التزامها بتطوير منصاتها الهندسية الخاصة للطرازات المستقبلية مثل سيارة برونكو المخصصة لسوق أوروبا رغم التعاون المشترك.",
-    "aiSummaryAr": "فورد لن تتخلى عن تطوير منصاتها الخاصة في المستقبل، مع توفير خيارات محركات متعددة لسيارة برونكو الجديدة الموجهة لأوروبا.",
-    "bodyParagraphsAr": [
-      "أكدت شركة فورد التزامها المستمر بتطوير منصاتها الهندسية الخاصة للمستقبل، وذلك على الرغم من الشراكات الاستراتيجية التي تربطها بشركات مثل رينو وجيلي.",
-      "تظهر التصميمات التخيلية كيف ستكون سيارة برونكو الجديدة الموجهة خصيصاً للسوق الأوروبية، والتي تتميز بتصميمها الجذاب والعملي.",
-      "ستتوفر برونكو الجديدة بعدة خيارات من أنظمة الحركة، مع بنائها بالكامل على منصة فورد الخاصة لضمان الحفاظ على هوية وأداء العلامة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "فورد تواصل تطوير منصاتها الهندسية الخاصة.",
-      "إطلاق برونكو المخصصة لأوروبا بخيارات متعددة للمحركات.",
-      "الاستمرار في استقلال منصات فورد رغم الشراكات."
-    ],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "latest",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 71,
-    "regionIds": [
-      "world",
-      "europe",
-      "uk"
-    ],
-    "countryCode": "WW",
-    "countryAr": "عالمي",
-    "brandIds": [
-      "ford"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": null,
-    "galleryImages": [],
-    "galleryUrls": [],
-    "sourceName": "Autocar",
-    "sourceUrl": "https://www.autocar.co.uk/car-news/new-cars/ford-commits-its-own-platforms-amid-tie-ups-renault-and-geely",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T06:00:00+00:00",
-    "fetchedAt": "2026-12-31T06:55:35.843216+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:56.958578+00:00"
   },
   {
     "id": "94a59fb7f73bf0a0",
@@ -3546,7 +3425,7 @@
     "fetchedAt": "2026-12-31T02:45:59.513909+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:10.645548+00:00"
+    "auditedAt": "2027-01-01T04:30:03.941295+00:00"
   },
   {
     "id": "89b228c9892cbb75",
@@ -3768,7 +3647,33 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-31T00:15:16+00:00",
     "fetchedAt": "2026-12-31T00:39:30.386583+00:00",
-    "extraSources": [],
+    "extraSources": [
+      {
+        "name": "المربع نت",
+        "url": "https://www.almuraba.net/%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7-6/",
+        "language": "ar"
+      },
+      {
+        "name": "المربع نت",
+        "url": "https://www.almuraba.net/%d9%86%d9%8a%d8%b3%d8%a7%d9%86-%d9%88%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7/",
+        "language": "ar"
+      },
+      {
+        "name": "المربع نت",
+        "url": "https://www.almuraba.net/%d8%ae%d9%84%d9%81%d9%8a%d8%a9-%d9%84%d9%83%d8%b2%d8%b3-lfa/",
+        "language": "ar"
+      },
+      {
+        "name": "المربع نت",
+        "url": "https://www.almuraba.net/%d8%aa%d9%8a%d8%b3%d9%84%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9/",
+        "language": "ar"
+      },
+      {
+        "name": "المربع نت",
+        "url": "https://www.almuraba.net/%d9%83%d9%8a%d8%a7-%d8%b3%d8%a8%d9%88%d8%b1%d8%aa%d8%a7%d8%ac-2027/",
+        "language": "ar"
+      }
+    ],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:27:12.112994+00:00"
   },
@@ -3889,7 +3794,7 @@
     "fetchedAt": "2026-12-31T00:39:30.386907+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:47.245463+00:00"
+    "auditedAt": "2027-01-01T04:29:49.833434+00:00"
   },
   {
     "id": "f995f044db4893a3",
@@ -3951,7 +3856,13 @@
     "isAiProcessed": true,
     "publishedAt": "2026-12-30T21:47:00+00:00",
     "fetchedAt": "2026-12-31T00:39:30.386758+00:00",
-    "extraSources": [],
+    "extraSources": [
+      {
+        "name": "Car and Driver",
+        "url": "https://www.caranddriver.com/news/a74818170/tesla-cybercab-resale-penalty/",
+        "language": "en"
+      }
+    ],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:27:12.112998+00:00"
   },
@@ -4285,7 +4196,7 @@
     "fetchedAt": "2026-12-30T21:35:41.368762+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:53.302540+00:00"
+    "auditedAt": "2027-01-01T04:29:57.934536+00:00"
   },
   {
     "id": "01bc99dfb3516897",
@@ -4346,61 +4257,6 @@
     "extraSources": [],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:28:16.636296+00:00"
-  },
-  {
-    "id": "3a06721779682e31",
-    "titleAr": "شروط صارمة وغرامة 50 ألف دولار لبيع سيارة تيسلا سايبركاب",
-    "titleOriginal": "Tesla Cybercab Sales Agreement Includes a $50,000 Resale Penalty",
-    "summaryAr": "تفرض تيسلا شروطاً قاسية على مالكي سايبركاب الجدد تشمل غرامة مالية باهظة عند محاولة البيع وحظر إعارته للآخرين.",
-    "aiSummaryAr": "تأتي سيارة تيسلا سايبركاب ذاتية القيادة بقيود تعاقدية غير مسبوقة تمنع بيعها أو إعارتها دون إذن صريح.",
-    "bodyParagraphsAr": [
-      "تتعامل شركة تيسلا مع إطلاق سيارتها ذاتية القيادة سايبركاب بطريقة تشبه إصدارات النخبة فائقة الحصرية، حيث يتم تسليم الدفعة الأولى حصرياً عبر الدعوات ودون إمكانية الحصول عليها بسهولة.",
-      "كشف اتفاق الشراء الملزم المنشور على موقع تيسلا عن شروط قاسية تتضمن غرامة لا تقل عن 50 ألف دولار لمن يقوم ببيع أو نقل ملكية السيارة دون موافقة خطية مسبقة من الشركة.",
-      "إلى جانب الغرامة المالية، تحتفظ تيسلا بحق تعطيل السيارة عن بُعد وحظر العميل من شراء منتجات مستقبلية، فضلاً عن الاحتفاظ بحق إعادة شراء المركبة بالسعر العادل الذي تحدده.",
-      "يمنع الاتفاق أيضاً إعارة السيارة للأصدقاء أو السماح لأي شخص قيادتها إلا بحضور المالك الفعلي طوال الرحلة، مما يثير تساؤلات حول مفهوم سيارة الأجرة الذاتية.",
-      "يشترط الاتفاق أيضاً التوقيع على بند التحكيم الإجباري الذي يمنع المالكين من رفع دعاوى قضائية جماعية ضد الشركة في المستقبل."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "غرامة 50 ألف دولار عند بيع سايبركاب دون إذن",
-      "حظر إعارة السيارة ومنع مشاركتها مع الأصدقاء",
-      "حق تيسلا في تعطيل السيارة عن بُعد وحظر شراء منتجات جديدة"
-    ],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "latest",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "C",
-    "importanceScore": 4,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "usa"
-    ],
-    "countryCode": "WW",
-    "countryAr": "عالمي",
-    "brandIds": [
-      "tesla"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/tesla-cybercab-69866b6a06829.jpg?crop=1xw:0.888xh;0xw,0.073xh&resize=1200:*",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://hips.hearstapps.com/hmg-prod/images/tesla-cybercab-69866b6a06829.jpg?crop=1xw:0.888xh;0xw,0.073xh&resize=1200:*"
-    ],
-    "sourceName": "Car and Driver",
-    "sourceUrl": "https://www.caranddriver.com/news/a74818170/tesla-cybercab-resale-penalty/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T19:13:44+00:00",
-    "fetchedAt": "2026-12-30T21:35:41.370653+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:56.958595+00:00"
   },
   {
     "id": "bccdad60ad287157",
@@ -4667,10 +4523,7 @@
     ],
     "countryCode": "JP",
     "countryAr": "اليابان",
-    "brandIds": [
-      "mitsubishi",
-      "nissan"
-    ],
+    "brandIds": [],
     "tunerIds": [],
     "carIds": [
       "nissan-patrol"
@@ -4689,7 +4542,7 @@
     "extraSources": [],
     "galleryImages": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:22.607801+00:00"
+    "auditedAt": "2027-01-01T04:30:03.941390+00:00"
   },
   {
     "id": "5dafc6a163005652",
@@ -4808,7 +4661,7 @@
     "readTimeMinutes": 4,
     "galleryImages": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:53.302566+00:00"
+    "auditedAt": "2027-01-01T04:29:57.934548+00:00"
   },
   {
     "id": "bed6986365938bc7",
@@ -5280,7 +5133,7 @@
     "extraSources": [],
     "galleryImages": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:28.415293+00:00"
+    "auditedAt": "2027-01-01T04:30:09.965266+00:00"
   },
   {
     "id": "8c0ccbcd284faa22",
@@ -6088,7 +5941,7 @@
     "extraSources": [],
     "galleryImages": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:51.859302+00:00"
+    "auditedAt": "2027-01-01T04:30:09.965316+00:00"
   },
   {
     "id": "250f37b6778c7462",
@@ -6616,8 +6469,8 @@
     "countryCode": "IT",
     "countryAr": "إيطاليا",
     "brandIds": [
-      "maserati",
-      "alfa-romeo"
+      "alfa-romeo",
+      "maserati"
     ],
     "tunerIds": [],
     "carIds": [],
@@ -6644,69 +6497,7 @@
     "readTimeMinutes": 4,
     "galleryImages": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:59.059795+00:00"
-  },
-  {
-    "id": "727f186a79900a90",
-    "titleAr": "تويوتا تتربع على عرش مبيعات السيارات العالمية في 2026 وسط تراجع كبار المنافسين",
-    "titleOriginal": "تويوتا تحافظ على صدارة مبيعات السيارات العالمية في 2026.. وتراجع ملحوظ لكبار المنافسين",
-    "summaryAr": "تستعد تويوتا لاختتام عام 2026 في صدارة صناعة السيارات العالمية مجدداً رغم التحديات وتراجع المبيعات الإجمالية بنسبة 4%.",
-    "aiSummaryAr": "تقرير إحصائي يبرز صدارة تويوتا لمبيعات السيارات العالمية خلال أول 11 شهراً من 2026، مع نمو قطاع السيارات الكهربائية والهجينة.",
-    "bodyParagraphsAr": [
-      "تستعد تويوتا لاختتام عام 2026 في صدارة صناعة السيارات العالمية مجدداً، رغم التحديات المتزايدة التي تواجهها العلامة اليابانية في عدد من أسواقها الرئيسية، وعلى رأسها الصين، في وقت شهدت فيه معظم كبرى مجموعات السيارات العالمية تراجعاً ملحوظاً في مبيعاتها.",
-      "ووفقاً لأحدث إحصائيات مؤسسة Focus2Move، بلغت مبيعات السيارات والمركبات التجارية الخفيفة عالمياً 78.3 مليون سيارة خلال أول 11 شهراً من 2026، بانخفاض 4% مقارنة بالفترة المماثلة من العام الماضي. وقد احتفظت تويوتا بالمركز الأول عالمياً رغم انخفاض مبيعاتها بنسبة 3.3%، بينما سجلت مجموعة فولكس واجن صاحبة المركز الثاني تراجعاً حاداً بلغ 12.3%.",
-      "حافظت مجموعة هيونداي وكيا على المركز الثالث عالمياً بانخفاض طفيف بلغ 0.9%، بينما جاءت ستيلانتس في المركز الرابع محققة نمواً بنسبة 5.8% لتكون المجموعة الوحيدة بين الكبار التي زادت مبيعاتها. واحتل تحالف رينو ونيسان المركز الخامس، ثم جنرال موتورز في المركز السادس، وجيلي الصينية في المركز السابع.",
-      "على صعيد العلامات الفاخرة والشركات الأخرى، انخفضت مبيعات بي إم دبليو بنسبة 5.1% ومرسيدس بنسبة 11.2%. وفي المقابل، سجلت سوزوكي نمواً لافتاً بنسبة 12.4%، بينما بلغت مبيعات تويوتا منفردة 8.27 مليون سيارة خلال أول 11 شهراً، مقابل 3.78 مليون لفولكس واجن و3.30 مليون لهيونداي.",
-      "شهد سوق السيارات الكهربائية والهايبرد نمواً بنسبة 4.3% ليصل إلى 16.2 مليون سيارة مسجلاً حصة 20.7% من الإجمالي، حيث تصدرت بي واي دي هذا القطاع تليها جيلي وتيسلا، مع تسجيل شيري نمواً هائلاً بـ 50.9% في السيارات الكهربائية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "تويوتا تحافظ على صدارة مبيعات السيارات العالمية في 2026 رغم تراجع مبيعاتها بنسبة 3.3%.",
-      "ستيلانتس المجموعة الوحيدة بين أكبر خمس مجموعات التي حققت نمواً في المبيعات بنسبة 5.8%.",
-      "ارتفاع حصة السيارات الكهربائية والهايبرد إلى 20.7% من إجمالي المبيعات العالمية."
-    ],
-    "keyMetrics": [
-      "78.3 مليون سيارة",
-      "8.27 مليون سيارة",
-      "20.7%"
-    ],
-    "specsTable": [],
-    "categoryId": "latest",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 20,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "toyota"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7-6/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-29T21:31:00+00:00",
-    "fetchedAt": "2026-12-30T20:12:02.972054+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:34.340173+00:00"
+    "auditedAt": "2027-01-01T04:29:57.934573+00:00"
   },
   {
     "id": "f15471af65c55eb5",
@@ -6771,62 +6562,6 @@
     "extraSources": [],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:28:10.645560+00:00"
-  },
-  {
-    "id": "2a6f8b98c55119a7",
-    "titleAr": "تيسلا تطرح تقنية القيادة الذاتية الكاملة في السعودية باشتراك شهري",
-    "titleOriginal": "تيسلا تستعد لطرح تقنية القيادة الذاتية الكاملة في السعودية باشتراك 419 ريال شهرياً",
-    "summaryAr": "تستعد السعودية لتصبح أول دولة خليجية تحصل على تقنية القيادة الذاتية الكاملة من تيسلا، مع بدء تجارب الطرق في الرياض واشتراك شهري يبلغ 419 ريال.",
-    "aiSummaryAr": "تتيح تيسلا تقريباً نظام القيادة الذاتية FSD في السوق السعودي قريباً عبر تحديث برمجي، مع اشتراك شهري يبلغ 419 ريال وضمن ضوابط تنظيمية مشددة.",
-    "whatsNewAr": [
-      "موافقة تنظيمية لطرح تقنية FSD في السعودية كأول دولة خليجية.",
-      "بدء تجارب الطرق الحية في الرياض باشراف وزارة النقل.",
-      "تفعيل الخدمة قريباً عبر تحديث لاسلكي باشتراك 419 ريال شهرياً."
-    ],
-    "keyMetrics": [
-      "SAR 419"
-    ],
-    "categoryId": "tech",
-    "reportType": "official",
-    "stage": "pricing",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 53,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi"
-    ],
-    "countryCode": "SA",
-    "countryAr": "السعودية",
-    "brandIds": [
-      "tesla"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg",
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d8%aa%d9%8a%d8%b3%d9%84%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-29T20:30:50+00:00",
-    "fetchedAt": "2026-12-30T14:34:49.146054+00:00",
-    "extraSources": [],
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:41.455619+00:00",
-    "bodyParagraphsAr": [
-      "تستعد المملكة العربية السعودية لتصبح أول دولة خليجية تتوفر فيها تقنية القيادة الذاتية الكاملة FSD من شركة تيسلا الأمريكية. يأتي هذا الإعلان بعد حصول الشركة على الموافقة التنظيمية اللازمة، تزامناً مع انطلاق أولى مراحل اختبار النظام على الطرق العامة في العاصمة الرياض.",
-      "نشرت تيسلا مقطع فيديو يبرز قدرات النظام على التعامل مع الحركة المرورية في شوارع الرياض، مؤكدة قرب إتاحة التقنية للعملاء عبر تحديثات برمجية لاسلكية. ويبلغ سعر الاشتراك الشهري لهذه الخدمة 419 ريال، بينما أعلنت وزارة النقل والخدمات اللوجستية عن بدء التجارب الأولية بإشراف سائق ووفق أطر تنظيمية معتمدة.",
-      "تهدف مرحلة الاختبار الحالية إلى جمع البيانات والتحقق من جاهزية التقنية للتعامل مع ظروف القيادة المحلية، تمهيداً للتوسع في استخدامها مستقبلاً. وتأتي هذه الخطوة بعد أقل من عامين على دخول تيسلا رسمياً إلى السوق السعودي وتوسيع شبكة مراكزها وخدماتها.",
-      "تعتمد تقنية FSD على كاميرات خارجية وحاسوب ذكاء اصطناعي متطور لتحليل محيط السيارة واتخاذ القرارات اللحظية. ورغم مسمى القيادة الذاتية الكاملة، فإن النسخة المطروحة تتطلب مراقبة مستمرة من السائق واستعداده للتدخل الفوري، وتصنف ضمن المستوى الثاني لمساعدة السائق."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3
   },
   {
     "id": "72b302f9dc94e42e",
@@ -7016,7 +6751,7 @@
     "extraSources": [],
     "galleryImages": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:28.415325+00:00",
+    "auditedAt": "2027-01-01T04:30:03.941363+00:00",
     "bodyParagraphsAr": [
       "بعد تعثر خطط الاندماج السابقة التي ترددت مؤخراً، تشير تقارير صحفية يابانية إلى أن هوندا ونيسان تجددان النقاشات لبحث إقامة شراكة استراتيجية أعمق. تهدف المفاوضات الحالية إلى استكشاف تكامل واسع النطاق قد يصل إلى حد الاندماج الجزئي في الموارد الرأسمالية.",
       "تتعاون الشركتان مسبقاً في تطوير وحدات التحكم الإلكتروني لسيارات الجيل القادم المنتظرة نهاية العقد الحالي. وتركز المباحثات الحالية على نسب الأسهم المتبادلة وتوسيع نطاق التعاون ليشمل قطاع السيارات الكهربائية وبطاريات الطاقة.",
@@ -7585,7 +7320,7 @@
     "fetchedAt": "2026-12-31T02:46:32.565784+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:53.302536+00:00"
+    "auditedAt": "2027-01-01T04:29:57.934529+00:00"
   },
   {
     "id": "f08e009d11a63932",
@@ -8072,66 +7807,6 @@
     "extraSources": [],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:28:04.857415+00:00"
-  },
-  {
-    "id": "bf116e350a6cef52",
-    "titleAr": "دشن الجبر التجارية كيا سبورتاج 2027 فيس ليفت في السعودية",
-    "titleOriginal": "الجبر التجارية تدشن كيا سبورتاج 2027 فيس ليفت بتحديثات جديدة وخيارين للمحركات “صور ومواصفات وأسعار”",
-    "summaryAr": "أطلقت شركة الجبر التجارية كيا سبورتاج L موديل 2027 في السوق السعودي بتحديثات شاملة وخيارين للمحركات وبأسعار تبدأ من 108,761 ريال.",
-    "aiSummaryAr": "طرح كيا سبورتاج 2027 بتصميم جديد وتقنيات متقدمة وخيار محرك تنفس طبيعي 2.0 لتر بجانب محرك التيربو في السوق السعودي.",
-    "bodyParagraphsAr": [
-      "دشنت شركة الجبر التجارية سيارة كيا سبورتاج L موديل 2027 في السوق السعودي، حاملة معها تحديثات منتصف العمر التي شملت التصميم الخارجي والداخلية والتقنيات الحديثة، لتواصل نجاحاتها في فئة سيارات SUV المدمجة.",
-      "تتوفر السيارة لدى الوكيل بثلاث فئات تشمل LX وEX وX-Line، وبأسعار تبدأ من 108,761 ريال شامل ضريبة القيمة المضافة، مع إدخال خيار محرك بنزين بالتنفس الطبيعي سعة 2.0 لتر بقوة 159 حصاناً مع ناقل حركة أوتوماتيكي من 6 سرعات ودفع أمامي.",
-      "تواصل كيا تقديم محرك البنزين سعة 1.5 لتر تيربو بقوة 200 حصان وعزم 253 نيوتن متر، متصل بناقل حركة أوتوماتيكي من 8 سرعات مع خيارات الدفع الأمامي أو الرباعي لتلبية مختلف رغبات العملاء.",
-      "تتزين الفئات العليا مثل X-Line بشاشتين منحنيتين قياس 12.3 إنش، ونظام صوتي فاخر من هارمان كاردون، وتقنية المفتاح الرقمي عبر الهاتف الذكي، إلى جانب منظومة متكاملة لمساعدة السائق تضم مثبت سرعة ذكي وكاميرات محيطية بزاوية 360 درجة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "إطلاق كيا سبورتاج 2027 فيس ليفت رسمياً في السعودية عبر الجبر التجارية.",
-      "إضافة محرك جديد سعة 2.0 لتر بالتنفس الطبيعي بقوة 159 حصاناً.",
-      "توفر السيارة بثلاث فئات وبأسعار تبدأ من 108,761 ريال."
-    ],
-    "keyMetrics": [
-      "108,761 ريال",
-      "2.0 لتر",
-      "159 حصان"
-    ],
-    "specsTable": [],
-    "categoryId": "new_cars",
-    "reportType": "official",
-    "stage": "pricing",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 48,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi"
-    ],
-    "countryCode": "SA",
-    "countryAr": "المملكة العربية السعودية",
-    "brandIds": [
-      "kia"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d9%83%d9%8a%d8%a7-%d8%b3%d8%a8%d9%88%d8%b1%d8%aa%d8%a7%d8%ac-2027/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-28T16:59:52+00:00",
-    "fetchedAt": "2026-12-30T20:07:12.879118+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:34.340208+00:00"
   },
   {
     "id": "0cf22edcb8bb3833",
@@ -9106,7 +8781,9 @@
     "isBackfill": true,
     "publishedAt": "2026-12-27T06:00:00+00:00",
     "fetchedAt": "2027-01-01T02:44:16.739787+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:30:09.965288+00:00"
   },
   {
     "id": "4aada199016501f6",
@@ -9606,7 +9283,7 @@
     "fetchedAt": "2026-12-30T20:02:31.280275+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:29.639317+00:00"
+    "auditedAt": "2027-01-01T04:29:34.685426+00:00"
   },
   {
     "id": "a82d0403d68c0844",
@@ -10037,7 +9714,7 @@
     "fetchedAt": "2026-12-31T02:45:11.786147+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:26:48.542511+00:00"
+    "auditedAt": "2027-01-01T04:29:34.685345+00:00"
   },
   {
     "id": "f2bf0e1d19264f01",
@@ -10201,60 +9878,6 @@
     "extraSources": [],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:27:35.547715+00:00"
-  },
-  {
-    "id": "e1fa01fad2850919",
-    "titleAr": "اختبار عطلة الميلاد: طائرة Pipistrel Velis Electro الكهربائية الخفيفة",
-    "titleOriginal": "Christmas Road Test 2026: The all-electric Pipistrel light aircraft",
-    "summaryAr": "تخوض طائرة Pipistrel Velis Electro الكهربائية ذات المقعدين اختبار الطريق لعطلة عيد الميلاد، كأول طائرة كهربائية بالكامل تحصل على شهادة نوع من وكالة سلامة الطيران الأوروبية.",
-    "aiSummaryAr": "تمثل Pipistrel Velis Electro علامة فارقة في الطيران المستدام بفضل محركها الكهربائي الهادئ وبطارياتها المزدوجة المتصلة على التوازي.",
-    "bodyParagraphsAr": [
-      "يُعد تصغير المنتجات القاعدة الأسهل لتطبيق تقنية الكهرباء، ولذلك بينما يبدو مسار السيارات عديمة الانبعاثات واضحاً نسبياً، تظل الصناعات الأخرى أكثر تعقيداً. ورغم أن وقود الطائرات النفاثة سيظل مستخدماً لعقود قادمة، إلا أن هناك تجارب ناجحة لتبني تقنيات جديدة، وأبرزها طائرة Pipistrel Velis Electro الكهربائية ذات المقعدين والمخصصة للتدريب.",
-      "سجلت هذه الطائرة إنجازاً تاريخياً كونها أول طائرة كهربائية بالكامل تحصل على شهادة النوع من وكالة سلامة الطيران الأوروبية (EASA). وتُستخدم حالياً في مدرسة الطيران التابعة لشركة Saxon Air في مطار نورويتش بالمملكة المتحدة، حيث تشغل الشركة ثلاثة طائرات منها للمساهمة في صياغة قواعد التشغيل لهذا النوع من الطيران المستدام.",
-      "من الناحية الهندسية، تواجه الطائرات تحديات أكبر مقارنة بالسيارات بسبب استحالة تركيب بطاريات ضخمة وزائدة الوزن. وهنا يبرز دور الشركة المصنعة السلوفينية Pipistrel التي تمتلك خبرة تمتد لعقدين في تطوير الطائرات الكهربائية الخفيفة، مستفيدة من نجاح طرازها السابق Virus ومحركاتها الفعالة.",
-      "تعتمد Velis Electro على هيكل من الألومنيوم مع ألواح مركبة، ويبلغ طولها 6.47 متراً وارتفاعها 2.06 متراً مع باع جناحين يبلغ 10.71 أمتار. وتحتوي على محرك تزامني مدمج ومبرد بالسوائل ينتج حتى 77 حصاناً للإقلاع، بالإضافة إلى حزمتي بطاريات ليثيوم آيون سعة 24.8 كيلوواط ساعة متصلتين على التوازي لضمان استمرار الطيران في حال تعطل إحداهما."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "أول طائرة كهربائية بالكامل تحصل على شهادة EASA الأوروبية.",
-      "تعتمد على محرك تزامني بقوة تصل إلى 77 حصاناً.",
-      "تتضمن حزمتي بطاريات مبردة بالسوائل سعة 24.8 كيلوواط ساعة."
-    ],
-    "keyMetrics": [
-      "77 hp",
-      "24.8 kWh",
-      "10.71m wingspan"
-    ],
-    "specsTable": [],
-    "categoryId": "tech",
-    "reportType": "review",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 100,
-    "regionIds": [
-      "world",
-      "europe",
-      "uk"
-    ],
-    "countryCode": "GB",
-    "countryAr": "المملكة المتحدة",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": null,
-    "galleryImages": [],
-    "galleryUrls": [],
-    "sourceName": "Autocar",
-    "sourceUrl": "https://www.autocar.co.uk/car-news/features/christmas-road-test-2026-all-electric-pipistrel-light-aircraft",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-25T06:00:00+00:00",
-    "fetchedAt": "2027-01-01T02:44:16.738764+00:00",
-    "extraSources": []
   },
   {
     "id": "779c9efe9a30ad53",
@@ -10870,67 +10493,6 @@
     "auditedAt": "2026-12-31T13:27:35.547722+00:00"
   },
   {
-    "id": "f80d0f8656beacfd",
-    "titleAr": "قفزة تاريخية لأسهم نيسان وسط تكهنات التحالف مع تويوتا",
-    "titleOriginal": "أسهم نيسان تقفز 15% بعد أنباء التحالف المحتمل مع تويوتا",
-    "summaryAr": "قفزت أسهم نيسان بنحو 15% مسجلة أقوى مكاسبها اليومية منذ عامين، بالتزامن مع أنباء عن محادثات تعاون محتملة مع تويوتا.",
-    "aiSummaryAr": "شهدت أسهم نيسان صعوداً قوياً بنسبة تقارب 15% في الأسواق المالية اليابانية، بدعم من التفاؤل حيال شراكة مرتقبة مع تويوتا لتسريع طرح السيارات الهجينة.",
-    "bodyParagraphsAr": [
-      "استقبلت الأسواق المالية اليابانية أنباء التعاون المحتمل بين عملاق صناعة السيارات تويوتا وشركة نيسان بتفاؤل واسع النطاق حيال مستقبل الأخيرة، حيث سجلت أسهم نيسان قفزة هائلة بلغت نحو 14.55% خلال تداولات يوم الخميس، متجهة نحو تسجيل أقوى مكاسبها اليومية على مدار عامين كاملين.",
-      "يأتي هذا الصعود القوي وسط آمال المستثمرين بأن تساهم الشراكة المرتقبة مع تويوتا، التي تُعد أكبر شركة سيارات في العالم، في تسريع وتيرة تعافي نيسان من أزمتها المالية الحالية وإخراجها من تعثرها التنافسي.",
-      "يتمثل أحد أبرز التحديات التشغيلية التي تواجه نيسان حالياً في تأخرها الملحوظ عن منافسيها اليابانيين في طرح سيارات هايبرد في السوق الأمريكي الحیوي، والذي يشهد طفرة نمو قوية استغلتها تويوتا وهوندا ببراعة خلال الأعوام السابقة.",
-      "قد يتيح التعاون المحتمل مع تويوتا لنيسان فرصة ذهبية لتسريع طرح موديلات هايبرد منافسة والاستفادة القصوى من عقود من الخبرات الهندسية المتراكمة لدى تويوتا، دون تكبد كامل تكاليف تطوير المحركات والتقنيات الهجينة من الصفر.",
-      "على صعيد متصل، أشارت تقارير يابانية إلى تواصل هوندا مع نيسان لبحث توسيع نطاق التعاون بين الشركتين ليشمل شراكة مالية محتملة، بعد انهيار محادثات الاندماج الرسمية بينهما في عام 2025، مما يضع نيسان في قلب شبكة واسعة من التحالفات اليابانية الاستراتيجية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "ارتفاع أسهم نيسان بنحو 14.55% في تداولات الخميس",
-      "محادثات محتملة للتعاون مع تويوتا في مجال المحركات الهجينة",
-      "اتصالات مستمرة لتوسيع الشراكة مع هوندا بعد فشل الاندماج"
-    ],
-    "keyMetrics": [
-      "14.55%"
-    ],
-    "specsTable": [],
-    "categoryId": "prices",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 8,
-    "priorityScore": 20,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "nissan",
-      "toyota"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d9%86%d9%8a%d8%b3%d8%a7%d9%86-%d9%88%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-24T10:53:24+00:00",
-    "fetchedAt": "2026-12-31T02:45:11.786394+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:34.340191+00:00"
-  },
-  {
     "id": "d74fb005a9bae2ec",
     "titleAr": "اختبار حزمة مانثي على بورشه 911 GT3 RS في سيلفرستون",
     "titleOriginal": "Is the £100k Manthey kit worth it? We find out just how much faster it makes a 911 GT3 RS at Silverstone",
@@ -11154,8 +10716,8 @@
     "countryCode": "JP",
     "countryAr": "اليابان",
     "brandIds": [
-      "toyota",
-      "nissan"
+      "nissan",
+      "toyota"
     ],
     "tunerIds": [],
     "carIds": [],
@@ -11174,7 +10736,7 @@
     "fetchedAt": "2026-12-31T02:47:03.535333+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:46.086753+00:00"
+    "auditedAt": "2027-01-01T04:30:03.941375+00:00"
   },
   {
     "id": "ad080688ab239d48",
@@ -11432,7 +10994,7 @@
     "fetchedAt": "2026-12-31T02:45:11.786603+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:18.248437+00:00"
+    "auditedAt": "2027-01-01T04:29:34.685409+00:00"
   },
   {
     "id": "371a884874a70943",
@@ -11751,7 +11313,7 @@
     "fetchedAt": "2026-12-31T02:47:23.687596+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:40.154692+00:00"
+    "auditedAt": "2027-01-01T04:29:43.945344+00:00"
   },
   {
     "id": "b956eef7cf7cfa8c",
@@ -12504,19 +12066,21 @@
   },
   {
     "id": "abc9905ffbbc7617",
-    "titleAr": "معرض صور كلاسيكي لسيارة بويك لي سيبر سبورت كوبيه موديل 1977",
+    "titleAr": "شاهد صور بويك لي سيبر سبورت كوبيه لعام 1977 الكلاسيكية",
     "titleOriginal": "View Photos of 1977 Buick LeSabre Sport Coupe",
-    "summaryAr": "استعرض مجموعة من الصور الخاصة بسيارة بويك لي سيبر سبورت كوبيه لعام 1977 ضمن أرشيف الصور الكلاسيكية.",
-    "aiSummaryAr": "يسلط هذا الأرشيف الضوء على طراز بويك لي سيبر سبورت كوبيه موديل 1977 مع مجموعة من الصور التوثيقية.",
+    "summaryAr": "استعرض مجموعة مميزة من الصور لأرشيف سيارة بويك لي سيبر سبورت كوبيه موديل 1977.",
+    "aiSummaryAr": "تلقي الصور الضوء على التصميم الكلاسيكي المميز لسيارة بويك لي سيبر سبورت كوبيه من إنتاج عام 1977.",
     "bodyParagraphsAr": [
-      "يتناول هذا التقرير استعراضاً مصوراً لسيارة بويك لي سيبر سبورت كوبيه موديل 1977، حيث يعكس التصميم الكلاسيكي الذي قدمته شركة بوي في ذلك الوقت.",
-      "تعتبر هذه السيارة تجسيداً للتوجه التسويقي الذي اعتمدته الشركة في حقبة السبعينيات لتلبية تطلعات عشاق السيارات الكلاسيكية ذات الأبواب السحب."
+      "تعتمد سياسة قسم التسويق في شركة بويك على اللعب بأمان تجمعي وتقليدي، وهو ما يظهر بوضوح في سيارة بويك لي سيبر سبورت كوبيه التي تتماشى تماماً مع اسمها وتوقعات عشاق السيارات الكلاسيكية في تلك الحقبة الزمنية.",
+      "تأتي هذه السيارة الكلاسيكية لتبرز فلسفة التصميم الأمريكية في سبعينيات القرن الماضي، حيث تركز على المساحات الواسعة والحضور القوي على الطرقات مع خطوط تصميمية تعبر عن طراز الكوبيه الرياضي الكلاسيكي.",
+      "تتيح أرشيفات الصور فرصة استثنائية لعشاق السيارات القديمة لتأمل تفاصيل التصميم الخارجي والداخلي لهذه التحفة الكلاسيكية التي لا تزال تحتفظ بمكانتها في ذاكرة عشاق السيارات الأمريكية العريقة."
     ],
-    "fullReportGenerated": false,
+    "fullReportGenerated": true,
     "readTimeMinutes": 2,
     "whatsNewAr": [
-      "استعراض صور توثيقية لطراز بويك لي سيبر سبورت كوبيه 1977",
-      "تسليط الضوء على التصميم الكلاسيكي لهيكل السيارة"
+      "استعراض شامل لصور بويك لي سيبر سبورت كوبيه 1977",
+      "تسليط الضوء على لغة التصميم الكلاسيكية للحقبة",
+      "إبراز تفاصيل الهيكل الخارجي والمقصورة"
     ],
     "keyMetrics": [],
     "specsTable": [],
@@ -12535,9 +12099,11 @@
     "brandIds": [],
     "tunerIds": [],
     "carIds": [],
-    "imageUrl": null,
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/72fa503f-0eb5-4fb7-a687-5ea04b9b98bc.jpg?crop=1xw:0.75xh;0xw,0.045xh&resize=1200:*",
     "galleryImages": [],
-    "galleryUrls": [],
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/72fa503f-0eb5-4fb7-a687-5ea04b9b98bc.jpg?crop=1xw:0.75xh;0xw,0.045xh&resize=1200:*"
+    ],
     "sourceName": "Car and Driver",
     "sourceUrl": "https://www.caranddriver.com/photos/a74761121/1977-buick-lesabre-sport-coupe-archive-test-gallery/",
     "originalLanguage": "en",
@@ -12546,7 +12112,9 @@
     "isBackfill": true,
     "publishedAt": "2026-12-22T22:03:45+00:00",
     "fetchedAt": "2027-01-01T02:44:40.420271+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-01T04:30:09.965311+00:00"
   },
   {
     "id": "9e773d85a2806af4",
@@ -13301,64 +12869,6 @@
     "auditedAt": "2026-12-31T13:26:48.542499+00:00"
   },
   {
-    "id": "071f4220a61ba9f5",
-    "titleAr": "مبيعات السيارات الصينية تقفز بالضعف في أوروبا وتستحوذ على حصة 14% من السوق",
-    "titleOriginal": "مبيعات السيارات الصينية تقفز بالضعف في أوروبا وتستحوذ على حصة 14% من السوق",
-    "summaryAr": "رغم القيود التجارية المتزايدة التي يفرضها الاتحاد الأوروبي على واردات السيارات الصينية، نجحت العلامات الصينية في مضاعفة مبيعاتها بأوروبا خلال نوفمبر 2026 لتصل إلى 160,311 سيارة، وترتفع حصتها السوقية إلى نحو 14%.",
-    "aiSummaryAr": "حققت العلامات الصينية قفزة قياسية بمبيعات السيارات في أوروبا خلال نوفمبر 2026 مدفوعة بالطلب على السيارات الهجينة القابلة للشحن، متجاوزة القيود التجارية الجديدة ومستحوذة على حصة سوقية بلغت 14%.",
-    "bodyParagraphsAr": [
-      "رغم القيود التجارية المتزايدة التي يفرضها الاتحاد الأوروبي على واردات السيارات الصينية، نجحت العلامات الصينية في مضاعفة مبيعاتها بأوروبا خلال نوفمبر 2026 مقارنة بالفترة المماثلة من الماضي، لتصل إلى 160,311 سيارة، وترتفع حصتها السوقية إلى نحو 14%، وهو ثاني أعلى مستوى تسجله على الإطلاق بعد الحصة القياسية البالغة 14.5% في سبتمبر الماضي.",
-      "وجاءت هذه القفزة مدفوعة بصورة رئيسية بالطلب على السيارات الهجينة القابلة للشحن الخارجي، إلى جانب تسريع الشركات الصينية وتيرة تصدير سياراتها إلى أوروبا لتكوين مخزونات كبيرة لدى الوكلاء قبل دخول القيود التجارية الجديدة حيز التنفيذ مطلع ديسمبر. واستحوذت العلامات الصينية على أكثر من 41% من مبيعات السيارات الهجينة القابلة للشحن الخارجي في أوروبا خلال نوفمبر، وهي حصة تتجاوز ضعف ما سجلته قبل عام واحد.",
-      "وبدأ الاتحاد الأوروبي في الأول من ديسمبر تطبيق قيود كمية جديدة على واردات السيارات الهجينة التقليدية والقابلة للشحن الخارجي المصنعة في الصين، مع تحديد سقف يبلغ نحو 86 ألف سيارة خلال الفترة الممتدة من ديسمبر وحتى نهاية فبراير 2027. ولكن شركات السيارات الصينية استبقت تطبيق القيود بشحن كميات إضافية من سياراتها إلى أوروبا، ما سيسمح لها بالحفاظ على مستويات مرتفعة من المبيعات خلال ديسمبر ويناير.",
-      "وتكمن إحدى نقاط الضعف الرئيسية في القيود الأوروبية الجديدة في استهدافها السيارات المصنعة داخل الصين، وليس العلامات الصينية نفسها، ما يمنح هذه الشركات فرصة لتجنب جانب كبير من القيود عبر نقل عمليات الإنتاج إلى أوروبا. وتعمل بي واي دي على تطوير مصنعها الجديد في المجر، بينما تستعد شيري لتوسيع إنتاج سياراتها في برشلونة الإسبانية، إلى جانب مشاريع التصنيع المحلية لشركة ليب موتور في إسبانيا، بالإضافة إلى بيع فولفو حصة أغلبية في مصنعها ببلجيكا لمجموعة جيلي."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 5,
-    "whatsNewAr": [
-      "مضاعفة مبيعات السيارات الصينية في أوروبا خلال نوفمبر لتصل إلى 160,311 سيارة.",
-      "الاستحواذ على حصة 14% من السوق الأوروبي.",
-      "تطبيق قيود كمية جديدة من الاتحاد الأوروبي على الواردات الصينية."
-    ],
-    "keyMetrics": [
-      "160,311 سيارة",
-      "14%",
-      "41%"
-    ],
-    "specsTable": [],
-    "categoryId": "latest",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "A",
-    "importanceScore": 7,
-    "priorityScore": 12,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi"
-    ],
-    "countryCode": "WW",
-    "countryAr": "أوروبا",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d8%a9-4/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-21T16:39:27+00:00",
-    "fetchedAt": "2026-12-31T02:48:45.983336+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:34.340211+00:00"
-  },
-  {
     "id": "9baa8a74372311f6",
     "titleAr": "دليل عملي للتفاوض على سعر السيارة المستعملة بعد الفحص وتقدير الخصم المناسب",
     "titleOriginal": "كيف تتفاوض على سعر السيارة المستعملة بعد الفحص؟ دليل لتقدير الخصم المناسب",
@@ -13808,7 +13318,7 @@
     "fetchedAt": "2026-12-30T20:06:23.750997+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:23.854518+00:00"
+    "auditedAt": "2027-01-01T04:29:34.685413+00:00"
   },
   {
     "id": "12e93a85863dc680",
@@ -14613,7 +14123,7 @@
     "fetchedAt": "2026-12-30T20:02:41.813184+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:06.264900+00:00"
+    "auditedAt": "2027-01-01T04:29:34.685404+00:00"
   },
   {
     "id": "9b9bee5bbdb806b4",
@@ -15103,7 +14613,7 @@
     "fetchedAt": "2026-12-31T02:50:14.580281+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:26:48.542522+00:00"
+    "auditedAt": "2027-01-01T04:29:34.685367+00:00"
   },
   {
     "id": "dfeb86a744eec059",
@@ -16091,8 +15601,7 @@
     "countryCode": "SA",
     "countryAr": "السعودية",
     "brandIds": [
-      "bmw",
-      "polestar"
+      "bmw"
     ],
     "tunerIds": [],
     "carIds": [],
@@ -16111,7 +15620,7 @@
     "fetchedAt": "2026-12-30T20:04:14.626105+00:00",
     "extraSources": [],
     "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:26:54.492097+00:00"
+    "auditedAt": "2027-01-01T04:29:34.685394+00:00"
   },
   {
     "id": "7d6cf3c5a658b613",
@@ -16700,70 +16209,6 @@
     "extraSources": [],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:27:12.112988+00:00"
-  },
-  {
-    "id": "1fdbb04192191f23",
-    "titleAr": "تويوتا تدرس تغيير خطط لكزس LFA واعتماد محرك V8 هايبرد",
-    "titleOriginal": "خلفية لكزس LFA قد تتخلى عن النظام الكهربائي الصافي وتعتمد على محرك V8 هايبرد",
-    "summaryAr": "تدرس تويوتا التحول بمنظومة دفع لكزس LFA الرياضية من الكهرباء الكاملة إلى محرك V8 هايبرد قابل للشحن.",
-    "aiSummaryAr": "تراجع تويوتا خططها الكهربائية لسيارة لكزس LFA وتتجه نحو محرك V8 مزدوج التيربو بنظام هايبرد مستوحى من GR GT.",
-    "bodyParagraphsAr": [
-      "تدرس شركة تويوتا إجراء تغيير جذري على خططها لإعادة إحياء سيارة لكزس LFA الأسطورية، إذ تشير تقارير يابانية جديدة إلى احتمالية التخلي عن منظومة الدفع الكهربائية بالكامل التي استعرضتها لكزس في النسخة الاختبارية قبل نحو عام، لصالح منظومة هايبرد قابلة للشحن الخارجي تعتمد على محرك V8 مزدوج التيربو، في ظل ضعف الطلب على السيارات الكهربائية الرياضية الفاخرة وإعادة تقييم تويوتا لاستثماراتها في هذا القطاع.",
-      "وقد يحظى هذا التحول بترحيب واسع بين عشاق لكزس، خاصة أن إحدى أبرز نقاط الجدل حول عودة LFA كانت مرتبطة بالتخلي عن محركات الاحتراق الداخلي، بعدما ساهم محرك الجيل الأصلي V10 سعة 4.8 لتر، المطور بالتعاون مع ياماها بقوة 553 حصان، في ترسيخ مكانة السيارة بفضل صوته الحاد والمميز عند دورات المحرك المرتفعة.",
-      "وبحسب تقارير مجلة Best Car اليابانية، يأتي هذا التوجه ضمن مراجعة أوسع تجريها تويوتا لمشاريع سياراتها الكهربائية المستقبلية، والتي شملت أيضاً إلغاء خطط تطوير خليفة كهربائي لسيارة لكزس IS على خلفية تباطؤ نمو الطلب، وتأجيل إنشاء مصنع البطاريات المخصص للسيارات الكهربائية.",
-      "ومن أبرز العوامل التي تدعم هذا التغيير اشتراك لكزس LFA في المنصة الهندسية مع سيارة تويوتا GR GT الرياضية، ما يتيح إمكانية استعارة محرك V8 سعة 4.0 لتر المزود بشاحني تيربو، مع دمج منظومة هايبرد قابلة للشحن الخارجي واستخدام بطاريات الحالة الصلبة أو شبه الصلبة، دون تحمل تكاليف تطوير شاسيه جديد بالكامل.",
-      "ولم تؤكد تويوتا أو لكزس صحة هذه التقارير حتى الآن، خاصة أن المجلة اليابانية معروفة بنشر توقعات جريئة، مما يستدعي التعامل بحذر مع هذه المعلومات لحين صدور إعلان رسمي يحسم مصير منظومة الدفع المرتقبة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "احتمالية التخلي عن المنظومة الكهربائية الكاملة في لكزس LFA.",
-      "دراسة اعتماد محرك V8 مزدوج التيربو بنظام هايبرد قابل للشحن.",
-      "الاستفادة من المنصة الهندسية المشتركة مع تويوتا GR GT."
-    ],
-    "keyMetrics": [
-      "553 حصان",
-      "V8",
-      "4.0 لتر"
-    ],
-    "specsTable": [],
-    "categoryId": "new_cars",
-    "reportType": "leak",
-    "stage": "leak",
-    "tier": "A",
-    "importanceScore": 9,
-    "priorityScore": 20,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "lexus"
-    ],
-    "tunerIds": [],
-    "carIds": [
-      "lexus-lfa"
-    ],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d8%ae%d9%84%d9%81%d9%8a%d8%a9-%d9%84%d9%83%d8%b2%d8%b3-lfa/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-11T16:20:00+00:00",
-    "fetchedAt": "2026-12-31T02:45:59.513666+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:34.340204+00:00"
   },
   {
     "id": "39f188de1122ad3e",
