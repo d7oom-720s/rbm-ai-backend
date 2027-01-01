@@ -1,5 +1,633 @@
 [
   {
+    "id": "8b7a1de78a5567d4",
+    "titleAr": "سر الحفاظ على الحمض النووي المتطرف لسيارات لامبورغيني دون مبالغة",
+    "titleOriginal": "This Is How Lamborghini Keeps Its Extreme DNA Without Going Too Far",
+    "summaryAr": "يكشف رئيس التصميم في لامبورغيني ميتجا بوركيرت عن فلسفة العلامة الإيطالية في ابتكار تصاميم متطرفة ومسيطر عليها تستلهم روح الطرازات الأسطورية مثل ميورا وكونتاش.",
+    "aiSummaryAr": "يستعرض التقرير كيف توازن لامبورغيني بين الجرأة المستقبلية والانضباط التصميمي لضمان بقاء سياراتها أيقونات خالدة تثير الجيل الجديد.",
+    "bodyParagraphsAr": [
+      "تعتبر لامبورغيني علامة فريدة في عالم صناعة السيارات، حيث كانت الأولى في ابتكار مفهوم السيارات الخارقة عبر تصميمات متطرفة وأداء مذهل يتطلع دائماً للمستقبل. ورغم محاولات المنافسين المتكررة لسرقة الأضواء، إلا أن غالبيتهم يبالغون في التصميم لدرجة تجعل لامبورغيني تبدو محافظة نسبياً بطريقة مدهشة.",
+      "تستند ميزة لامبورغيني الكبرى إلى تاريخها العريق الممتد منذ ستينيات القرن الماضي؛ إذ بدأت بسيارات السياحة الكبرى قبل أن تُحدث ميورا ثورة في عالم السيارات الرياضية بتصميم برتوني الرائد من توقيع الشاب مارتشيلو غانديني، والذي تضمن فتحات أبواب شبيهة بقرون الثور وفق رؤية فيروتشيو لامبورغيني.",
+      "يؤكد ميتجا بوركيرت، رئيس التصميم في لامبورغيني منذ عام 2016، على ضرورة التحكم في التطرف التصميمي قائلاً: 'يجب أن تكون متطرفاً تحت السيطرة لأن التطرف غير المنضبط ليس جيداً أبداً'. ويعتمد بوركيرت على توجيه لغة التصميم نحو المستقبل مع الحفاظ على العناصر السداسية وأضواء واي شكل في طراز ريڤويلتو.",
+      "تستلهم مقصورة لامبورغيني طابع الطائرات المقاتلة مع مفتاح تشغيل قلاب في المنتصف يضفي نوعاً من الفكاهة والبهجة، حيث يوضح بوركيرت بالقول: 'نحن نبتكر سفينة فضائية تجذب الجيل الناشئ، فعندما تشتري لامبورغيني فلن تمر دون أن يلاحظك أحد تماماً مثلما كان يحدث مع الأسطورة كونتاش'.",
+      "امتدت هذه الفلسفة لتشمل الطرازات العائلية والأداء العالي مثل أوروس إس إي بيرفورمانتي التي كُشف عن تفاصيلها في غودوود، حيث تتميز بنسبها الوحشية ومقصورتها المستوحاة من الطائرات ومقارنتها الهادئة مع أودي آر إس كيو 8، إضافة إلى غطاء محرك مصنوع من ألياف الكربون كمنحوتة فنية بارزة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "تأكيد فلسفة التطرف تحت السيطرة في تصميم سيارات لامبورغيني",
+      "الحفاظ على تفاصيل مقصورة الطائرات المقاتلة ومفتاح التشغيل القلاب",
+      "إبراز مكانة أوروس إس إي بيرفورمانتي كأيقونة تصميمية عائلية خارقة"
+    ],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "supercars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "italy"
+    ],
+    "countryCode": "IT",
+    "countryAr": "إيطاليا",
+    "brandIds": [
+      "lamborghini"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/641590.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/spiess-lamborghini-collection-72.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/lamborghini-temerario-ad-personam-celeste-fedra-4.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/08/lamborghini-miura_p400-1968-1280-21526af035c2ab948dae3911a0776e7520.jpeg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/lamborghini-fenomeno-roadster-outdoor-exterior-8.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/lamborghini-fenomeno-roadster-interior-5.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/04/1976-lamborghini-countach-lp400-periscopio-2-1.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/641590.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/spiess-lamborghini-collection-72.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/lamborghini-temerario-ad-personam-celeste-fedra-4.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/08/lamborghini-miura_p400-1968-1280-21526af035c2ab948dae3911a0776e7520.jpeg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/lamborghini-fenomeno-roadster-outdoor-exterior-8.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/lamborghini-fenomeno-roadster-interior-5.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/04/1976-lamborghini-countach-lp400-periscopio-2-1.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/exclusive-how-lamborghini-keeps-extreme-dna/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T21:00:18+00:00",
+    "fetchedAt": "2027-01-01T21:30:55.277821+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "020a8c77e35c03e7",
+    "titleAr": "أودي تحصل على موافقة رسمية لبدء اختبارات القيادة الذاتية من المستوى الرابع في ألمانيا",
+    "titleOriginal": "Audi Has Approval To Start Level 4 Testing In Germany",
+    "summaryAr": "نالت أودي ترخيصاً من الهيئة الفيدرالية للنقل السياراتي في ألمانيا لاختبار تقنيات القيادة الذاتية من المستوى الرابع على الطرق السريعة وبسرعات تصل إلى 81 ميلاً في الساعة.",
+    "aiSummaryAr": "تخطو أودي خطوة متقدمة نحو القيادة الذاتية بالتعاون مع وحدة كارياد التابعة لمجموعة فولكس فاجن، مما يعزز قدرة السيارات على تولي السيطرة الكاملة في حالات طوارئ السائق.",
+    "bodyParagraphsAr": [
+      "لطالما كانت مسيرة طرح السيارات ذاتية القيادة بالكامل للمستهلكين طويلة ومليئة بالعقبات والتحديات التنظيمية. وفي حين بدأت مرسيدس-بنز اختبار قدرات المستوى الرابع في مواقف السيارات، حصلت أودي مؤخراً على موافقة رسمية من الهيئة الفيدرالية للنقل السياراتي (KBA) في ألمانيا لبدء اختبار تقنياتها المتقدمة للمستوى الرابع على الطرق السريعة المحلية.",
+      "تسمح الموافقة الجديدة لنماذج أودي النموذجية بالقيادة الذاتية بسرعة تصل إلى 81 ميلاً في الساعة (130 كيلومتراً في الساعة)، وذلك باستخدام نظام القيادة الذاتية الذي تطوره العلامة بالاشتراك مع وحدة البرمجيات كارياد التابعة لمجموعة فولكس فاجن.",
+      "يوضح نظام أودي للمستوى الرابع أنه يبني على تقنيات المستوى الثالث السابقة، بحيث لا يقتصر دوره على التعامل مع التسارع والفرامل والتوجيه تحت ظروف محددة فحسب، بل يمتد للاحتفاظ بالسيطرة الكاملة على السيارة إذا تعرض السائق لحالة طوارئ طبية تعجزّه عن التدخل.",
+      "رغم حصولها على ترخيص الهيئة الفيدرالية، إلا أن ذلك لا يعني انتشار سيارات المستوى الرابع من أودي فوراً على الطرق الألمانية، إذ يقتصر الإذن حالياً على بدء الاختبارات في ظروف العالم الحقيقي دون تحديد جدول زمني واضح لإطلاق التقنية للجمهور أو تحديد الطراز الذي سيحصل عليها أولاً، رغم ظهور إشارات لاحتمال استخدام طراز إيه 6 سبورتباك إي-ترون الكهربائي.",
+      "يأتي هذا التطوير ضمن استراتيجية مجموعة فولكس فاجن الشاملة بقيادة فريق ون تيم الذي تأسس في نوفمبر 2026 لتولي تطوير تقنيات القيادة الذاتية لجميع علامات المجموعة بالتعاون مع كارياد، بالتوازي مع جهود أخرى للمجموعة في الصين بالتعاون مع هورايزون روبوتيكس لتطوير تقنيات المستوى الثالث والرابع."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "موافقة الهيئة الفيدرالية الألمانية على اختبار تقنيات المستوى الرابع لأودي",
+      "إمكانية القيادة الذاتية للنماذج التجريبية بسرعة تصل إلى 81 ميلاً في الساعة",
+      "تأسيس فريق ون تيم لتطوير أنظمة القيادة الذاتية الموحدة لمجموعة فولكس فاجن"
+    ],
+    "keyMetrics": [
+      "81 mph",
+      "130 kph"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "audi"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/audi-has-approval-to-start-level-4-testing-in-germany/l-intro-1798567692.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/audi-has-approval-to-start-level-4-testing-in-germany/intro-1798567692.jpg",
+      "https://www.carscoops.com/img/gallery/audi-has-approval-to-start-level-4-testing-in-germany/audi-has-been-working-towards-self-driving-tech-for-years-1798567693.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/audi-has-approval-to-start-level-4-testing-in-germany/l-intro-1798567692.jpg",
+      "https://www.carscoops.com/img/gallery/audi-has-approval-to-start-level-4-testing-in-germany/intro-1798567692.jpg",
+      "https://www.carscoops.com/img/gallery/audi-has-approval-to-start-level-4-testing-in-germany/audi-has-been-working-towards-self-driving-tech-for-years-1798567693.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2359158/audi-level-4-autonomy-germany/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T21:00:00+00:00",
+    "fetchedAt": "2027-01-01T21:30:55.278038+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "16d7d24eeb51fa3d",
+    "titleAr": "تغيير السيارة في السعودية 2027.. كيف تتخذ القرار الأقل تكلفة؟",
+    "titleOriginal": "تغيير السيارة في السعودية 2027.. كيف تتخذ القرار الأقل تكلفة؟",
+    "summaryAr": "المربع نت – مع بداية عام 2027، قد تجد نفسك أمام العديد من الخيارات المغرية لتغيير سيارتك، سواء كنت تفكر في اقتناء أحد الموديلات الجديدة، أو الاستفادة من عروض الوكلاء على موديلات العام السابق، أو البحث عن سيارة مستعملة بمواصفات أفضل. لكن قرا",
+    "aiSummaryAr": "المربع نت – مع بداية عام 2027، قد تجد نفسك أمام العديد من الخيارات المغرية لتغيير سيارتك، سواء كنت تفكر في اقتناء أحد الموديلات الجديدة، أو الاستفادة من عروض الوكلاء على موديلات العام السابق، أو البحث عن سيارة مستعملة بمواصفات أفضل. لكن قرار تغيير السيارة لا ينبغي أن يرتبط بتغير السنة وحده، فقد يكون",
+    "bodyParagraphsAr": [
+      "المربع نت – مع بداية عام 2027، قد تجد نفسك أمام العديد من الخيارات المغرية لتغيير سيارتك، سواء كنت تفكر في اقتناء أحد الموديلات الجديدة، أو الاستفادة من عروض الوكلاء على موديلات العام السابق، أو البحث عن سيارة مستعملة بمواصفات أفضل.",
+      "لكن قرار تغيير السيارة لا ينبغي أن يرتبط بتغير السنة وحده، فقد يكون الاحتفاظ بسيارتك الحالية لعامين إضافيين أكثر جدوى من الناحية الاقتصادية، بينما قد يكلفك تأجيل استبدالها مبالغ كبيرة إذا كانت مقبلة على مرحلة من الإصلاحات المكلفة.",
+      "وتزداد أهمية هذه الحسابات في السعودية ودول الخليج، حيث تتنوع استخدامات السيارات بين التنقلات اليومية لمسافات طويلة، والسفر بين المدن، ورحلات البر، فضلًا عن تأثير الظروف المناخية ودرجات الحرارة المرتفعة على بعض مكونات السيارة.",
+      "وفي السطور التالية، نستعرض 7 مؤشرات تساعدك على تحديد ما إذا كان عام 2027 هو الوقت المناسب لتغيير سيارتك، أم أن تأجيل هذه الخطوة سيكون القرار الأكثر ذكاءً.",
+      "لا يعني تقدم عمر السيارة أو تجاوزها عددًا معينًا من الكيلومترات ضرورة استبدالها، إذ يمكن لبعض السيارات الاستمرار في تقديم أداء جيد لسنوات طويلة مع الالتزام بالصيانة الدورية.",
+      "لكن الأمر يختلف عندما تبدأ الأعطال في الظهور بصورة متكررة، أو تصبح السيارة بحاجة إلى إصلاحات رئيسية خلال فترة زمنية متقاربة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [],
+    "keyMetrics": [],
+    "specsTable": [
+      {
+        "label": "الإصلاح المتوقع",
+        "value": "التأثير المحتمل على قرار الاستبدال"
+      },
+      {
+        "label": "إصلاح المحرك أو استبداله",
+        "value": "ارتفاع تكلفة الإصلاح واحتمالية تأثر الاعتمادية"
+      },
+      {
+        "label": "إصلاح ناقل الحركة «القير»",
+        "value": "تكلفة مرتفعة بحسب نوع الناقل وطبيعة العطل"
+      },
+      {
+        "label": "إصلاح منظومة التكييف بالكامل",
+        "value": "أهمية كبيرة في ظل حرارة الصيف الخليجي"
+      },
+      {
+        "label": "استبدال مكونات نظام التعليق",
+        "value": "ارتفاع المصروفات عند تآكل عدة أجزاء"
+      },
+      {
+        "label": "إصلاح الأعطال الكهربائية المتكررة",
+        "value": "صعوبة توقع المصروفات المستقبلية"
+      },
+      {
+        "label": "استبدال بطارية السيارة الهجينة",
+        "value": "ضرورة تقييم التكلفة والضمان المتبقي"
+      },
+      {
+        "label": "العامل",
+        "value": "تأثيره المحتمل على إعادة البيع"
+      },
+      {
+        "label": "انتهاء الضمان المصنعي",
+        "value": "تراجع جاذبية السيارة لبعض المشترين"
+      },
+      {
+        "label": "ارتفاع الممشى بصورة كبيرة",
+        "value": "زيادة توقعات الصيانة المستقبلية"
+      },
+      {
+        "label": "طرح جيل جديد من السيارة",
+        "value": "تغير الطلب على الجيل السابق"
+      },
+      {
+        "label": "انخفاض أسعار السيارات الجديدة المماثلة",
+        "value": "ضغط محتمل على أسعار المستعمل"
+      },
+      {
+        "label": "تغير مستوى توافر قطع الغيار",
+        "value": "التأثير على رغبة المشترين في اقتناء السيارة"
+      },
+      {
+        "label": "ظهور أعطال تحتاج إلى إصلاحات كبيرة",
+        "value": "انخفاض السعر الذي يقبل المشتري دفعه"
+      },
+      {
+        "label": "عناصر العرض",
+        "value": "ما ينبغي التحقق منه"
+      },
+      {
+        "label": "الخصم النقدي",
+        "value": "السعر النهائي مقارنة بالعروض الأخرى"
+      }
+    ],
+    "categoryId": "latest",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 38,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi"
+    ],
+    "countryCode": "SA",
+    "countryAr": "السعودية",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2027/01/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-2027-01-01T222935.847-1.jpg",
+    "galleryImages": [
+      "https://www.almuraba.net/wp-content/uploads/2027/01/Chery-Arrizo-7-Blue-Sedan-Showcase.png"
+    ],
+    "galleryUrls": [
+      "https://www.almuraba.net/wp-content/uploads/2027/01/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-2027-01-01T222935.847-1.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/Chery-Arrizo-7-Blue-Sedan-Showcase.png"
+    ],
+    "sourceName": "المربع نت",
+    "sourceUrl": "https://www.almuraba.net/%d8%aa%d8%ba%d9%8a%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-2027/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": false,
+    "publishedAt": "2027-01-01T20:44:08+00:00",
+    "fetchedAt": "2027-01-01T21:30:55.277588+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "b2d377f5eda69345",
+    "titleAr": "فورد F-150 لميتد بمحرك رابتور: صفقة مستعملة تتفوق على Ranger Lariat",
+    "titleOriginal": "Ford’s Limited-Trim F-150 With The Raptor’s Engine Costs Less Used Than A New Ranger Lariat",
+    "summaryAr": "تتوفر فورد F-150 لميتد لعامي 2018 و2019 بنفس محرك V6 عالي الأداء الخاص بطراز رابتور، وبأسعار مستعملة تقل عن سيارة Ranger Lariat الجديدة.",
+    "aiSummaryAr": "يستعرض التقرير خيارًا ذكيًا لعشاق الشاحنات بالحصول على أداء رابتور بمحرك V6 داخل مقصورة فاخرة وبسعر مستعمل منخفض، مع مقارنة استهلاك الوقود والتكاليف.",
+    "bodyParagraphsAr": [
+      "تعد فورد F-150 رابتور واحدة من أبرز شاحنات البيك أب المخصصة للطرق الوعرة، إلا أن تكلفتها المرتفعة التي تتجاوز 100,000 دولار والاستخدام اليومي على الطرق المعبدّة قد لا يناسبان جميع السائقين نظراً لاحتياج نظام التعليق لصيانة مكلفة.",
+      "وهنا تبرز الجسد الخفي أو ما يُعرف بـ sleeper truck، حيث لم يكن محرك V6 الخاص بالجيل الثاني من رابتور حكراً على نسخة الصحراء، بل توفر في طراز F-150 لميتد لعامي 2018 و2019 ليمنح المستخدم أداءً عالياً مع مقصورة فاخرة.",
+      "تقدم نسخة لميتد الاستخدام اليومي والراحة الفاخرة على حساب بعض تجهيزات الطرق الوعرة مثل الصفائح الواقية وممتصات الصدمات من نوع FOX، لتجمع بين قوة رابتور ومقصورة تنافس كاديلاك إسكاليد.",
+      "تشير بيانات السوق ومتابعة الأسعار إلى أن سعر طراز F-150 لميتد لعام 2019 يبلغ حالياً نحو 33,146 دولاراً، وهو ما يمثل نصف سعره الأساسي الأصلي البالغ 67,135 دولاراً عند الإصدار.",
+      "في المقابل، يبلغ سعر طراز فورد Ranger Lariat الجديد لعام 2027 نحو 43,955 دولاراً، وتتميز باستهلاك أفضل للوقود بمعدل 23 ميلًا لكل غالون مقارنة بـ 16 ميلًا لكل غالون لطراز لميتد."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "محرك V6 الخاص برابتور متوفر في طراز F-150 لميتد لعامي 2018 و2019",
+      "انخفاض أسعار لميتد المستعملة لتصل إلى نحو 33,146 دولاراً",
+      "مقارنة استهلاك الوقود والتكاليف مع فورد Ranger Lariat"
+    ],
+    "keyMetrics": [
+      "33,146 USD",
+      "67,135 USD",
+      "43,955 USD"
+    ],
+    "specsTable": [
+      {
+        "label": "Engine",
+        "value": "3.5-Liter Twin-Turbo 6-Cylinder"
+      },
+      {
+        "label": "Power",
+        "value": "450 hp"
+      },
+      {
+        "label": "Torque",
+        "value": "510 lb-ft"
+      },
+      {
+        "label": "0-60 mph",
+        "value": "5.1 Seconds"
+      },
+      {
+        "label": "Max Towing Capacity",
+        "value": "11,000 lbs"
+      }
+    ],
+    "categoryId": "prices",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "ford"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/10/cropped-19fordf-150limited_03_hr.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/02/3-ford-ranger_raptor-2019-hd.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/10/cropped-19fordf-150limited_06_hr.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2026-ford-ranger-exterior-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2019_ford_f-150_crew-cab-pickup_limited_detail_oem_1_1280x855.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/10/cropped-19fordf-150limited_03_hr.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/02/3-ford-ranger_raptor-2019-hd.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/10/cropped-19fordf-150limited_06_hr.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2026-ford-ranger-exterior-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2019_ford_f-150_crew-cab-pickup_limited_detail_oem_1_1280x855.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/used-ford-f-150-with-raptor-engine-costs-less-than-new-ranger-lariat/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T20:05:18+00:00",
+    "fetchedAt": "2027-01-01T21:30:55.278408+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "ac1d9de88aa0c937",
+    "titleAr": "أخبار السيارات في أسبوع: الجبر التجارية تدشن كيا سبورتاج 2027 فيس ليفت بتحديثات جديدة وخيارين للمحركات",
+    "titleOriginal": "أخبار السيارات في أسبوع: الجبر التجارية تدشن كيا سبورتاج 2027 فيس ليفت بتحديثات جديدة وخيارين للمحركات",
+    "summaryAr": "المربع نت – وقعت الكثير من الأحداث خلال الأسبوع الماضي؛ لذا سنتعرف سويًا على أخبار السيارات في أسبوع، بدءًا من خبر (الجبر التجارية تدشن كيا سبورتاج 2027 فيس ليفت بتحديثات جديدة وخيارين للمحركات)، ومرورًا بخبر (تويوتا تحافظ على صدارة مبيعات",
+    "aiSummaryAr": "المربع نت – وقعت الكثير من الأحداث خلال الأسبوع الماضي؛ لذا سنتعرف سويًا على أخبار السيارات في أسبوع، بدءًا من خبر (الجبر التجارية تدشن كيا سبورتاج 2027 فيس ليفت بتحديثات جديدة وخيارين للمحركات)، ومرورًا بخبر (تويوتا تحافظ على صدارة مبيعات السيارات العالمية في 2026.. وتراجع ملحوظ لكبار المنافسين)، و",
+    "bodyParagraphsAr": [
+      "المربع نت – وقعت الكثير من الأحداث خلال الأسبوع الماضي؛ لذا سنتعرف سويًا على أخبار السيارات في أسبوع ، بدءًا من خبر (الجبر التجارية تدشن كيا سبورتاج 2027 فيس ليفت بتحديثات جديدة وخيارين للمحركات)، ومرورًا بخبر (تويوتا تحافظ على صدارة مبيعات السيارات العالمية في 2026.. وتراجع ملحوظ لكبار المنافسين)، ووصولًا إلى خبر (ملاك تيسلا سايبركاب يخضعون لقيود غير مسبوقة.. وغرامة 50 ألف دولار عند بيع السيارة دون موافقة الشركة).",
+      "في هذه المقالة، سنلقي نظرة على أبرز هذه الأحداث التي وقع في عالم السيارات خلال الفترة من 26 ديسمبر إلى 1 يناير 2027، ونستعرض أهم تفاصيلها، فما هي أحدث السيارات التي تم اختبارها؟ وما هي التطورات التي شهدها سوق السيارات مؤخرًا؟.",
+      "دشنت شركة الجبر التجارية سيارة كيا سبورتاج L موديل 2027 في السوق السعودي، والتي حصلت على تحديثات منتصف العمر شملت التصميم الخارجي والداخلية والتقنيات، إلى جانب توسيع خيارات المحركات لتلبية احتياجات شريحة أكبر من العملاء في المملكة.",
+      "وتعد سبورتاج واحدة من أنجح موديلات كيا على مدار تاريخها، إذ نجحت في استقطاب أكثر من 8 ملايين عميل حول العالم منذ تدشين جيلها الأول في 1993، وتواصل العلامة الكورية تعزيز تنافسية السيارة في فئة سيارات SUV المدمجة التي تشهد منافسة متزايدة في السوق السعودي.",
+      "وتتوفر كيا سبورتاج L 2027 لدى الجبر التجارية بثلاث فئات هي LX وEX وX-Line، بأسعار تبدأ من 108,761 ريال شامل ضريبة القيمة المضافة..وأحد أبرز التحديثات التي تميز سبورتاج 2027 في السوق السعودي هو إضافة خيار محرك بنزين بالتنفس الطبيعي سعة 2.0 لتر بقوة 159 حصان، متصل بناقل حركة أوتوماتيكي من 6 سرعات مع الدفع الأمامي.",
+      "ويمنح المحرك الجديد العملاء خياراً إضافياً لمن يفضلون بساطة المحركات بالتنفس الطبيعي، بينما تواصل كيا تقديم محرك البنزين سعة 1.5 لتر تيربو بقوة 200 حصان وعزم دوران يبلغ 253 نيوتن متر، متصل بناقل حركة أوتوماتيكي من 8 سرعات مع خيارات الدفع الأمامي أو الرباعي..وتتيح هذه التشكيلة للعملاء الاختيار بين محرك تقليدي يلائم احتياجات القيادة اليومية، ومحرك تيربو أكثر قوة مع إمكانية الحصول على نظام الدفع الرباعي."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "latest",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "A",
+    "importanceScore": 6,
+    "priorityScore": 46,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi"
+    ],
+    "countryCode": "SA",
+    "countryAr": "السعودية",
+    "brandIds": [
+      "kia"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2027/01/WEB.jpg",
+    "galleryImages": [
+      "https://www.almuraba.net/wp-content/uploads/2027/01/WEB-1536x864.webp?v=20261016",
+      "https://www.almuraba.net/wp-content/uploads/2026/12/77f76bbe-a0c6-4b79-91d4-ff05878f2b21.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-2027-01-01T222935.847-1.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/Chery-Arrizo-7-Blue-Sedan-Showcase.png"
+    ],
+    "galleryUrls": [
+      "https://www.almuraba.net/wp-content/uploads/2027/01/WEB.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/WEB-1536x864.webp?v=20261016",
+      "https://www.almuraba.net/wp-content/uploads/2026/12/77f76bbe-a0c6-4b79-91d4-ff05878f2b21.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-2027-01-01T222935.847-1.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/Chery-Arrizo-7-Blue-Sedan-Showcase.png"
+    ],
+    "sourceName": "المربع نت",
+    "sourceUrl": "https://www.almuraba.net/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a3%d8%b3%d8%a8%d9%88%d8%b9-129/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": false,
+    "publishedAt": "2027-01-01T20:00:00+00:00",
+    "fetchedAt": "2027-01-01T21:30:55.277154+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "fbc38efff23a15b9",
+    "titleAr": "مشروع مجنون: تعديل سيارة مازدا مياتا بمحرك كونيغسيغ الجبار بقوة 1,100 حصان",
+    "titleOriginal": "Someone's Actually Building A Koenigsegg-Swapped Miata!",
+    "summaryAr": "يقوم ستيف هاميلتون ببناء سيارة مازدا مياتا فريدة من نوعها عبر تزويدها بمحرك في 8 توين توربو سعة 5.0 لتراً مستخرجاً من سيارة كونيغسيغ ريجيرا.",
+    "aiSummaryAr": "يُمثل هذا المشروع الجريء دمجاً هندسياً خارقاً بين هيكل مياتا الكلاسيكي ومحرك كونيغسيغ الخارق بقوة تتجاوز 1,100 حصان لتجربة فريدة من نوعها.",
+    "bodyParagraphsAr": [
+      "تعتبر عمليات تبديل المحركات في سيارات مازدا مياتا بمثابة مزيج مثالي يشبه زبدة الفول السوداني والشيكولاتة، لكن المشروع الأخير يذهب إلى أبعد حدود الجنون عبر إضافة محرك في 8 بقوة 1,100 حصان مأخوذ من سيارة كونيغسيغ ريجيرا.",
+      "يقود هذا المشروع الجريء ستيف هاميلتون من مجموعة هاميلتون كولكشن، والذي امتلك صدفة محركاً توين توربو في 8 سعة 5.0 لتراً بعد حادثة تدمير وإعادة بناء شهيرة لسيارة ريجيرا. وكان التحدي الأول هو العثور على سيارة مياتا من الجيل الأول باللون الأسود ومقصورة جملية لمطابقة سيارة كريستيان فون كونيغسيغ المفضلة.",
+      "بعد تفكيك سيارة مازدا مياتا الأصلية وإزالة محركها رباعي الأسطوانات سعة 1.8 لتراً وناقل الحركة القديم، بدأ التحدي الهندسي الصعب في تركيب محرك كونيغسيغ الضخم داخل الهيكل الصغير، تضمن تنظيف ممرات السحب الممتلئة بالرمل وتوفير ملحقات هندسية متوافقة مستفيدة من تقارب هندسة كتلة محرك كونيغسيغ مع محركات فورد موديلار في 8.",
+      "رغم أن محرك ريجيرا الأصلي يعتمد على محركات يِسا المحورية ليصل إجمالي القوة إلى أكثر من 1,750 حصاناً، إلا أن هذا المشروع يركز على توفير متعة القيادة المطلقة بقوة صافية تبلغ 1,100 حصان من المحرك التوين توربو.",
+      "انتهت المرحلة الأولى من الفيديو باختبار تركيب المحرك داخل جسد مياتا بنجاح، بانتظار استكمال المشروع النهائي الذي يثبت مرة أخرى قدرة مازدا مياتا على استقبال أغرب محركات التعديل من الروتري إلى محركات في 12 وكونيغسيغ."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "مشروع تعديل خارق يدمج محرك كونيغسيغ ريجيرا في هيكل مازدا مياتا",
+      "استخراج محرك توين توربو في 8 بقوة 1,100 حصان لتركيبه في السيارة الصغيرة",
+      "الاستفادة من هندسة فورد موديلار في 8 لتوفير الملحقات والقطع المناسبة للمحرك"
+    ],
+    "keyMetrics": [
+      "1,100 hp",
+      "5.0L",
+      "1,750 hp"
+    ],
+    "specsTable": [],
+    "categoryId": "tuning",
+    "reportType": "tuning",
+    "stage": "production",
+    "tier": "B",
+    "importanceScore": 8,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "SE",
+    "countryAr": "السويد",
+    "brandIds": [
+      "koenigsegg"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/koenigsegg-gemera-10.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/koegnigsegg-miata-d29a58fdbbf3854f88bf684612e03992.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/1991-mazda-mx-5-miata-na-british-racing-green.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/koenigsegg-gemera-10.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/koegnigsegg-miata-d29a58fdbbf3854f88bf684612e03992.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/1991-mazda-mx-5-miata-na-british-racing-green.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/koenigsegg-v8-swapped-miata-hamilton-collection/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T19:09:17+00:00",
+    "fetchedAt": "2027-01-01T21:30:55.278228+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "45e74a902097a31e",
+    "titleAr": "تعديل خارق من SVE لكاديلاك إسكاليد بقوة تصل إلى 1,000 حصان",
+    "titleOriginal": "SVE Is Making An Escalade More Powerful And More Rare Than The V",
+    "summaryAr": "تطلق شركة Specialty Vehicle Engineering حزمة تعديلات فائقة لكاديلاك إسكاليد لعام 2027 بقوة تنتج من 800 إلى 1,000 حصان ضمن إنتاج محدود بـ 50 وحدة فقط.",
+    "aiSummaryAr": "تسلط المقالة الضوء على حزمة التعديلات الخارقة من SVE التي ترفع قوة كاديلاك إسكاليد لتصل إلى أربعة أرقام متجاوزة نسخة إسكاليد-V القياسية.",
+    "bodyParagraphsAr": [
+      "تعتبر كاديلاك إسكاليد-V سيارة دفع رباعي ضخمة وفريدة بقوة تقارب 700 حصان، إلا أن شركة Specialty Vehicle Engineering تقدم حلولاً لأولئك الذين يطلبون مستويات أعلى من القوة والأداء الخارق.",
+      "تقدم الشركة حزمتين تعديلتين لعام 2027 تشملان الطراز القياسي أو نسخة ESV الأطول، حيث يولد الإصدار الأول 800 حصان عبر محرك V8 معاد بناءً بالكامل مع شاحن هواء فائق وبقسماط ألومنيوم مطروق وكتلة محرك زرقاء.",
+      "أما الإصدار الأعلى فيأتي بسعة محرك تبلغ 6.8 لترات بفضل تعديل المرفاس لزيادة الشوط، مما يرفع إجمالي القدرة الحصانية إلى 1,000 حصان كاملة.",
+      "تقتصر التعديلات الخارجية والداخلية على عجلات مخصصة وشارات على غطاء المحرك، إلى جانب تطريز مساند الرأس والحصير بلوجو الشركة ولوحة توضح رقم الإنتاج.",
+      "تقتصرSVE على إنتاج 50 نسخة فقط هذا العام، ولم تكشف الشركة عن السعر الرسمي، مما يتطلب التواصل المباشر لمعرفته مقارنة بسعر إسكاليد-V البالغ 103,900 دولار."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "حزمة تعديل بقوة 800 حصان وبمحرك سعة 6.2 لتر معاد بناؤه",
+      "إصدار فائق بقوة 1,000 حصان وبسعة محرك تبلغ 6.8 لترات",
+      "إنتاج محدود يقتصر على 50 وحدة فقط لعام 2027"
+    ],
+    "keyMetrics": [
+      "1,000 hp",
+      "800 hp",
+      "6.8L"
+    ],
+    "specsTable": [],
+    "categoryId": "tuning",
+    "reportType": "tuning",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "cadillac"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2027/01/2025_escalade_bg_4-1-a790705a20ea980f359b2dc6745b3a8b.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2027/01/2025_escalade_bg_2-28388003cf7fcfed8b1675148b35575a.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2027/01/2025_escalade_bg_1-da529aa2a1d55dd39b9d39bbfcd92680.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2027/01/2025_escalade_bg_3-8344bfc37963552cae94866fe4859be6.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2027/01/2025_escalade_bg_4-1-a790705a20ea980f359b2dc6745b3a8b.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2027/01/2025_escalade_bg_2-28388003cf7fcfed8b1675148b35575a.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2027/01/2025_escalade_bg_1-da529aa2a1d55dd39b9d39bbfcd92680.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2027/01/2025_escalade_bg_3-8344bfc37963552cae94866fe4859be6.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/sve-makes-1000hp-escalade-january-2026/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T19:00:18+00:00",
+    "fetchedAt": "2027-01-01T21:30:55.278570+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "431cb831bc00e863",
+    "titleAr": "تأجيل مشروع السيارات الطائرة في الصين وتحول المهندسين نحو برنامج A868",
+    "titleOriginal": "China's Flying Car Dream Just Hit A Major Roadblock",
+    "summaryAr": "نفت شركة Aridge وجود عمليات تسريح واسعة النطاق، بينما تأخر إطلاق الطراز الطائر X3-F عن موعده المستهدف لعام 2026، ليتجه التركيز نحو تطوير برنامج A868 بستة مقاعد.",
+    "aiSummaryAr": "يبرز هذا التطور التحولات الاستراتيجية لشركات التقنية والسيارات في الصين، حيث تم إعادة توجيه الجهود الهندسية نحو مشاريع أكثر واقعية مثل برنامج A868 بدلاً من الجدول الزمني السابق للسيارة الطائرة.",
+    "bodyParagraphsAr": [
+      "واجه قطاع السيارات الطائرة وتقنيات التنقل المتقدمة في الصين تحديات جديدة تمثلت في تأجيل الموعد المستهدف لإطلاق الطراز X3-F حتى لا يكون جاهزاً في عام 2026 كما كان مخططاً له مسبقاً، مما يعكس صعوبة الالتزام والجداول الزمنية الطموحة.",
+      "وفي ظل هذه التحديات، نفت الجهات المعنية في شركة Aridge التقارير التي تحدثت عن وجود عمليات تسريح واسعة النطاق داخل المؤسسة، مؤكدة استمرار العمل ولكن برؤية تنظيمية جديدة ومختلفة.",
+      "وعلى صعيد العمليات الهندسية، تم تحويل التركيز بشكل ملحوظ نحو برنامج الطراز الجديد A868 المكون من ستة مقاعد، والذي يبدو أنه يحظى بالأولوية الحالية لضمان نجاح تجاري أقرب للواقع.",
+      "تؤكد هذه التطورات أن قطاع التقنية الصينية يمر بمرحلة إعادة تقييم للمشاريع المستقبلية، مفضلاً التركيز على المنصات الأكثر استقراراً وقابلية للتنفيذ التجاري على المدى القريب."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [
+      "تأجيل إطلاق الطراز الطائر X3-F عن موعده المستهدف في 2026",
+      "نفي وجود عمليات تسريح واسعة النطاق داخل شركة Aridge",
+      "تحول المهندسين للتركيز على برنامج A868 المكون من ستة مقاعد"
+    ],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "china"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/ZnleZ2/s3/xpeng-aeroht-land-aircraft-carrier.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/ZnleZ2/s3/xpeng-aeroht-land-aircraft-carrier.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820595/xpeng-aridge-job-cuts-certification/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T19:00:00+00:00",
+    "fetchedAt": "2027-01-01T21:30:55.278739+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "f5f30489bc6bbdda",
+    "titleAr": "قصة تأسيس DealerNet كأول سوق رقمي للسيارات عبر الإنترنت في منتصف التسعينيات",
+    "titleOriginal": "The Dawn of Car Sales on the World Wide Web Is a Fascinating Story from Not That Long Ago",
+    "summaryAr": "يستعرض كتاب First Click قصة مارتن رود الذي أسس DealerNet.com عام 1994 ليصبح أول سوق رقمي للسيارات عبر الإنترنت في العالم.",
+    "aiSummaryAr": "توثق هذه القصة البدايات الأولى لتجارة السيارات عبر الإنترنت في صيف عام 1994، وكيف واجه المؤسس تحديات تقنية ومالية هائلة قبل انتهاء الرحلة السريعة.",
+    "bodyParagraphsAr": [
+      "يعود بنا التاريخ إلى صيف عام 1994 حين أدرك مارتن رود، وهو وكيل لسيارات نيسان وفولفوفي مدينة سياتل بالقرب من وادي السيليكون، أن شبكة الإنترنت العالمية ستغير كلياً طريقة بحث الشارين عن السيارات ومقارنة الأسعار.",
+      "قام رود بتأسيس موقع DealerNet.com الذي اعتبر بمثابة اختبار تجريبي للإنترنت وأول سوق رقمي للسيارات في العالم، مستخدماً حواسيب بدائية وموصولة ببعضها داخل مكاتب وكالته ومعارضها.",
+      "شهد المشروع نمواً متسارعاً بعد عقد شراكات مع شركات تصنيع سيارات محلية وعالمية، واستخدام الصور الرقمية المحدثة بدلاً من الرسوم البيانية البسيطة، ليحقق نجاحاً باهراً في مؤتمر اتحاد الوكلاء NADA عام 1995.",
+      "وعلى الرغم من الاستثمار الذاتي بمبلغ 400,000 دولار والدعم الجماهيري الكبير، انتهت رحلة DealerNet السريعة بعد نحو عام ونصف فقط من انطلاقها الفعلي في يونيو 1995 بسبب الضغوط المالية وتقلبات العصر التقني."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "تأسيس موقع DealerNet.com كأول سوق رقمي للسيارات عام 1994",
+      "استثمار مارتن رود بمبلغ 400,000 دولار من أمواله الخاصة في المشروع",
+      "انتهاء رحلة الشركة السريعة بعد نحو عام من الإطلاق الرسمي في يونيو 1995"
+    ],
+    "keyMetrics": [
+      "USD 400k"
+    ],
+    "specsTable": [],
+    "categoryId": "prices",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "C",
+    "importanceScore": 5,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/ca96f2836aad0842495a20b2d61690bf697be69e.png",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/ca96f2836aad0842495a20b2d61690bf697be69e.png"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/features/a74803302/first-click-story-of-dealernet-book-review/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T19:00:00+00:00",
+    "fetchedAt": "2027-01-01T21:30:55.278910+00:00",
+    "extraSources": []
+  },
+  {
     "id": "f2f8732ca82a0d64",
     "titleAr": "1990 Honda Accord: Common Problems, Price In 2027, And What Maintenance To Expect",
     "titleOriginal": "1990 Honda Accord: Common Problems, Price In 2027, And What Maintenance To Expect",
@@ -5216,539 +5844,5 @@
     "extraSources": [],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:28:28.415331+00:00"
-  },
-  {
-    "id": "be1f369787c9dd3f",
-    "titleAr": "فورد تطور شكلاً جديداً للبيكب بتكلفة مواد أقل بنسبة 20% ولكن ليس لأمريكا",
-    "titleOriginal": "Ford Engineered A Pickup With A 20% Lower Material Bill Than the Ranger, But It's Not Coming To The USA",
-    "summaryAr": "تعمل فورد على تطوير شاحنة بيكب جديدة تحمل اسم Frontline بتكلفة مواد أقل بنسبة 20% مقارنة بطراز رينجر المعتاد، وموجهة للأسواق العالمية المتاحة في المكسيك والشرق الأوسط.",
-    "aiSummaryAr": "تخطط فورد لإطلاق بيكب عملية بأسعار معقولة تحت اسم Frontline لأسواق محددة خارج الولايات المتحدة مع التركيز على خفض تكاليف الإنتاج.",
-    "bodyParagraphsAr": [
-      "مع ارتفاع أسعار الشاحنات الجديدة في الولايات المتحدة، تزايد الاهتمام بمشروع فورد الجديد المخصص للأسواق العالمية. وتستهدف فورد خفض التكاليف الأساسية لمواد شاحنتها القادمة Frontline بنسبة 20% مقارنة بشاحنة رينجر الحالية.",
-      "من المقرر طرح شاحنة Frontline في عام 2027، وهي موجهة خصيصاً للمزارعين وأصحاب الأعمال الحرفية وشركات الأساطيل الذين يبحثون عن سيارة عملية وبسيطة لأعمالهم اليومية، متوفرة بنسخ ذات مقود أيمن وأيسر.",
-      "تركز فورد في هذا المشروع على توفير أصل تجاري يولد الأرباح بدلاً من التركيز المفرط على تقنيات الترفيه المعقدة أو المواد الفاخرة داخل المقصورة، مع ضمان الاعتمادية العالية.",
-      "من خلال الاعتماد على شراكاتها الاستراتيجية مثل تعاونها مع شركة Jiangling Motors في الصين، تسعى فورد لتبسيط عملية الإنتاج وخفض التعقيدات الهندسية لتوفير شاحنة عملية تلبي احتياجات الأسواق المستهدفة بأسعار تنافسية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "تطوير شاحنة Frontline بتكلفة مواد أقل بنسبة 20% مقارنة برينجر.",
-      "موجهة لأسواق تشمل المكسيك وجنوب إفريقيا والشرق الأوسط والفلبيين.",
-      "التركيز على العملانية وتلبية احتياجات قطاع الأعمال بحلول عام 2027."
-    ],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "latest",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "C",
-    "importanceScore": 4,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "WW",
-    "countryAr": "عالمي",
-    "brandIds": [
-      "ford"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/ford-frontline-teaser.jpg",
-    "galleryImages": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/08/cropped-2025-ford-maverick-lariat_04.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/04/2025-ford-ranger.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/bac218c2-be0c-4e13-ac07-041ca0e7c7ea.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/b032fd88-a27f-4cc2-9643-6e8b754f1e54.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/ford-fathom-prototype-4.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/ford-frontline-teaser.jpg",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/08/cropped-2025-ford-maverick-lariat_04.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/04/2025-ford-ranger.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/bac218c2-be0c-4e13-ac07-041ca0e7c7ea.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/b032fd88-a27f-4cc2-9643-6e8b754f1e54.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/ford-fathom-prototype-4.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/ford-frontline-pickup-lower-material-cost-ranger/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T20:06:18+00:00",
-    "fetchedAt": "2026-12-30T21:35:41.370463+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:28.415334+00:00"
-  },
-  {
-    "id": "2243d2c91bc3f04b",
-    "titleAr": "مشروع مجنون: تعديل مازدا مياتا بمحرك كوينسيج V8 بقوة تتجاوز 1100 حصان",
-    "titleOriginal": "This YouTuber Is Building A Mazda Miata With A Koenigsegg V8",
-    "summaryAr": "يقوم صانع المحتوى Steve Hamilton بانتزاع محرك Koenigsegg Regera وتثبيته في سيارة مازدا MX-5 مياتا.",
-    "aiSummaryAr": "يُعد هذا المشروع أحد أغرب وأجرأ عمليات تعديل المحركات في التاريخ، حيث يدمج هندسة الهايبركار السويدية مع هيكل سيارة مكشوفة خفيفة الوزن.",
-    "bodyParagraphsAr": [
-      "في مشروع استثنائي يوصف بأنه تعديل العمر، يعمل ستيف هاميلتون من The Hamilton Collection على أخذ محرك سيارة كوينسيج ريجيرا التي تعرضت لحادث، وزرعه في هيكل مازدا MX-5 مياتا.",
-      "السيارة المتبرعة هي ريجيرا دمرها صانع المحتوى WhistlinDiesel في اختبار متانة، وقرر هاميلتون التخلص من المنظومة الهجينة والاحتفاظ بمحرك V8 سعة 5.0 لتر بقوة مستهدفة تبلغ 1,100 حصان.",
-      "تبلغ قيمة المحرك وحده حوالي 500,000 دولار، وقد تم اختيار جيل مياتا NA أسود اللون خصيصاً لمطابقة سيارة مؤسس الشركة كريستيان فون كوينسيج.",
-      "تطلبت عملية التعديل إزالة محرك مازدا الأصلي وناقل الحركة، واستخدام لوحة مفاصل مستوحاة من محركات فورد Coyote لتركيب ناقل حركة يدوي من 6 سرعات.",
-      "على الرغم من التحديات الهندسية الكبيرة وصغر نفق ناقل الحركة في المياتا، فقد نجح الفريق في إجراء تجربة توافق أولية تثبت قدرة الهيكل الصغير على استيعاب المحرك الجبار."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "نقل محرك Koenigsegg V8 سعة 5.0 لتر إلى هيكل Mazda Miata",
-      "استهداف قوة لا تقل عن 1,100 حصان بدون المنظومة الهجينة",
-      "تزويد السيارة بناقل حركة يدوي من 6 سرعات بدلاً من نظام الدفع المباشر"
-    ],
-    "keyMetrics": [
-      "5.0L",
-      "1,100 hp",
-      "$500,000"
-    ],
-    "specsTable": [],
-    "categoryId": "tuning",
-    "reportType": "official",
-    "stage": "production",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 56,
-    "regionIds": [
-      "world",
-      "europe",
-      "usa"
-    ],
-    "countryCode": "SE",
-    "countryAr": "السويد",
-    "brandIds": [
-      "mazda",
-      "koenigsegg"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.carscoops.com/img/gallery/this-youtuber-is-building-a-mazda-miata-with-a-koenigsegg-v8/l-intro-1798621478.jpg",
-    "galleryImages": [
-      "https://www.carscoops.com/img/gallery/this-youtuber-is-building-a-mazda-miata-with-a-koenigsegg-v8/intro-1798621478.jpg"
-    ],
-    "galleryUrls": [
-      "https://www.carscoops.com/img/gallery/this-youtuber-is-building-a-mazda-miata-with-a-koenigsegg-v8/l-intro-1798621478.jpg",
-      "https://www.carscoops.com/img/gallery/this-youtuber-is-building-a-mazda-miata-with-a-koenigsegg-v8/intro-1798621478.jpg"
-    ],
-    "sourceName": "Carscoops",
-    "sourceUrl": "https://www.carscoops.com/2359729/koenigsegg-regera-mazda-miata-swap/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T20:00:00+00:00",
-    "fetchedAt": "2026-12-30T21:35:41.368762+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2027-01-01T04:29:57.934536+00:00"
-  },
-  {
-    "id": "01bc99dfb3516897",
-    "titleAr": "مرسيدس G-Wagen كلاسيكية من Carlex Design تتجاوز 700 ألف دولار",
-    "titleOriginal": "This Retro Mercedes G-Wagen Costs More Than $700,000",
-    "summaryAr": "كشفت Carlex Design عن نسخة معدلة كلاسيكية من مرسيدس-AMG G63 بتصميم عتيق ومقصورة من جلد التمساح الأزرق.",
-    "aiSummaryAr": "تجمع هذه النسخة المعدلة بين الفخامة الكلاسيكية المطلقة والتعديلات اليدوية الباهظة لتستهدف جامعي السيارات الفاخرة بسعر يتخطى 700,000 دولار.",
-    "bodyParagraphsAr": [
-      "أطلقت شركة التعديل الشهيرة Carlex Design أحدث ابداعاتها المبنية على طراز مرسيدس-AMG G63، والتي تتميز بتوجه تصميمي كلاسيكي فريد يبتعد عن اللمسات العصرية المعتادة.",
-      "تتزين السيارة الخارجية بإضافات عتيقة تشمل إطارات ذات جدار أبيض اللون، مماحينحها طابعاً مستوحى من سيارات النصف الأول من القرن العشرين.",
-      "وفي المقصورة الداخلية، اعتمدت الشركة على مواد فائقة الفخامة تتصدرها مقاعد وفرش من جلد التمساح الأزرق الفاخر والمعالج بدقة يدوية عالية.",
-      "ينعكس هذا المستوى من الحرفية والتفرد على السعر النهائي للسيارة، حيث يبلغ سعرها أكثر من 700,000 دولار أمريكي لتنضم إلى قائمة الطرازات الأكثر حصرية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 2,
-    "whatsNewAr": [
-      "تعديلات خارجية كلاسيكية تشمل إطارات بجدار أبيض",
-      "مقصورة داخلية بفرش كامل من جلد التمساح الأزرق",
-      "سعر إجمالي يتجاوز 700,000 دولار أمريكي"
-    ],
-    "keyMetrics": [
-      "$700,000+"
-    ],
-    "specsTable": [],
-    "categoryId": "tuning",
-    "reportType": "tuning",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 58,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "germany"
-    ],
-    "countryCode": "DE",
-    "countryAr": "ألمانيا",
-    "brandIds": [
-      "mercedes-benz"
-    ],
-    "tunerIds": [
-      "mercedes-amg"
-    ],
-    "carIds": [],
-    "imageUrl": "https://cdn.motor1.com/images/mgl/wlknKV/s3/carlex-design-mercedes-amg-g63-icon-bleu-retromod.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://cdn.motor1.com/images/mgl/wlknKV/s3/carlex-design-mercedes-amg-g63-icon-bleu-retromod.jpg"
-    ],
-    "sourceName": "Motor1",
-    "sourceUrl": "https://www.motor1.com/news/820519/carlex-mercedes-amg-g63-icon-bleu/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T20:00:00+00:00",
-    "fetchedAt": "2026-12-30T21:35:41.368551+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:16.636296+00:00"
-  },
-  {
-    "id": "bccdad60ad287157",
-    "titleAr": "فيراري تطور نظام احتراق متقدم لضمان بقاء محركات الـ V12 في المستقبل",
-    "titleOriginal": "Ferrari Already Working On The V12 Engine Of The Future, And This Technology Will Keep It Alive",
-    "summaryAr": "تعمل فيراري على تطوير تقنية اشتعال غرفة مسبقة جديدة تجمع بين بساطة النظام السلبي ودقة النظام النشط لمواجهة اللوائح البيئية الصارمة.",
-    "aiSummaryAr": "تسعى فيراري لضمان استمرار محركات الاحتراق الداخلي وتحديداً الـ V12 عبر نظام احتراق بغرفة مسبقة مزود بفتحة تهوية مبتكرة تقلل الغازات المتبقية.",
-    "bodyParagraphsAr": [
-      "بينما تتجه صناعة السيارات بخطى حثيثة نحو الكهربة الكاملة، تؤكد فيراري أن محركات الاحتراق الداخلي لا تزال تلعب دوراً حاسماً في السيارات الرياضية نظراً لوزنها الخفيف وأصواتها وخصائصها الممتعة، فضلاً عن أهميتها في المهام الشاقة. ولفهم مستقبل هذه المحركات، تجدر الإشارة إلى تقنية الاشتعال بالغرفة المسبقة، حيث يمتلئ جزء صغير فوق غرفة الاحتراق بالهواء والوقود ويشتعل بواسطة شمعة الاحتراق لإشعال الخليط الرئيسي بسرعة.",
-      "تنقسم هذه التقنية تقليدياً إلى نوعين؛ الأول هو النظام السلبي المعمول به في طرازات مثل مازراتي MC20 وبى إم دبليو M3 وM4، والذي يتميز بالبساطة وسهولة مطابقة معايير الانبعاثات رغم معاناته أحياناً من الغازات المتبقية. أما النوع الثاني فهو النظام النشط الذي يعتمد على حقن إضافي مباشر للوقود داخل الغرفة المسبقة لزيادة الدقة وقابلية الضبط.",
-      "في هذا السياق، تقدم فيراري تصميماً هجيناً يهدف إلى الجمع بين بساطة النظام السلبي ودقة ونقاء النظام النشط من خلال فتحة تهوية صغيرة تؤدي من ممر الحاقن إلى الغرفة المسبقة. ونتيجة لذلك، يذهب معظم الوقود إلى الغرفة الرئيسية بينما يُوجّه جزء منه مباشرة إلى الغرفة المسبقة دون الحاجة لنظام حقن معقد ومكلف.",
-      "تؤكد فيراري أن نظامها الجديد يتغلب على مشكلة الغازات المتبقية التي تواجه الأنظمة السلبية التقليدية، فضلاً عن توافقه مع مختلف أعداد وترتيبات الاسطوانات سواء كانت تنفس طبيعي أو شحن توربيني. وتجدر الإشارة إلى أن فوائد تقنية الغرفة المسبقة تتجاوز تحسين الانبعاثات واستهلاك الوقود لتشمل تقليل مخاطر الصعق والاحتراق المبكر للمحرك.",
-      "علاوة على ذلك، تفتح هذه التقنية آفاقاً مثيرة للاهتمام مثل إمكانية استخدام الهيدروجين كوقود للاحتراق، حيث ترى فيراري أن نظام الغرفة المسبقة قد يوفر أداءً يضاهي محركات الهيدروجين الحالية التي تعتمد على الحقن المتاخر، مما يمهد الطريق لمستقبل مستدام لمحركات الاحتراق."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "تصميم جديد للغرفة المسبقة يجمع بين بساطة النظام السلبي ودقة النظام النشط.",
-      "تجاوز مشكلة الغازات المتبقية في نظام العادم التي تعاني منها الأنظمة السلبية التقليدية.",
-      "إمكانية استخدام النظام مع محركات الهيدروجين واختلاف ترتيبات الاسطوانات."
-    ],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "tech",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "A",
-    "importanceScore": 9,
-    "priorityScore": 34,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "italy"
-    ],
-    "countryCode": "IT",
-    "countryAr": "إيطاليا",
-    "brandIds": [
-      "ferrari"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/01/2023-ferrari-purosangue-engine.jpg",
-    "galleryImages": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/drawing-us20260412689a1-20261224-d00003-9e124b21cbf71fc4494614bddfb524dd.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/drawing-us20260412689a1-20261224-d00005-6e9d93c9b58018f0275576f076caf3e0.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/01/2023-ferrari-purosangue-engine.jpg",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/drawing-us20260412689a1-20261224-d00003-9e124b21cbf71fc4494614bddfb524dd.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/drawing-us20260412689a1-20261224-d00005-6e9d93c9b58018f0275576f076caf3e0.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/patent-ferrari-improves-pre-chamber-ignition-december-2026/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-30T19:00:17+00:00",
-    "fetchedAt": "2026-12-30T20:10:01.647688+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:53.302525+00:00"
-  },
-  {
-    "id": "4a404019875058d4",
-    "titleAr": "رينو تستبعد تقنية موسعات المدى لسياراتها الكهربائية الصغيرة",
-    "titleOriginal": "Renault Rules Out Range Extenders For Its Smallest EVs",
-    "summaryAr": "أكدت رينو أن طرازاتها الكهربائية الأصغر حجماً مثل رينو 4 ورينو 5 وتوينغو ستبقى عاملة بالبطاريات حصرياً دون اعتماد موسعات المدى.",
-    "aiSummaryAr": "يربط الرئيس التنفيذي لرينو فابريس كامبوليف تقنية موسعات المدى بالسيارات الأكبر حجماً في أوروبا، متمسكاً بالاعتماد الكامل على البطاريات للطرازات المدنية.",
-    "bodyParagraphsAr": [
-      "أعلن الرئيس التنفيذي لشركة رينو، فابريس كامبوليف، أن الشركة استبعدتماماً استخدام تقنية موسعات المدى في أصغر سياراتها الكهربائية المخصصة للمدن.",
-      "تأتي هذه الخطوة لتؤكد أن طرازات رينو المرتقبة مثل رينو 4 ورينو 5 بالإضافة إلى توينغو الجديدة، ستعتمد حصرياً على طاقة البطاريات البحتة.",
-      "ورغم انتشار تقنيات الهجينة وموسعات المدى في بعض الأسواق، ترى رينو أن هذه الحلول تناسب المركبات الأكبر حجماً في السوق الأوروبية أكثر من السيارات المدنية الصغيرة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "رينو تستبعد موسعات المدى لسياراتها الصغيرة.",
-      "طرازات رينو 4 ورينو 5 وتوينغو ستكون كهربائية بالكامل.",
-      "التركيز على البطاريات البحتة للاستخدام المدني."
-    ],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "latest",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "C",
-    "importanceScore": 4,
-    "priorityScore": 4,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "WW",
-    "countryAr": "عالمي",
-    "brandIds": [
-      "renault"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://cdn.motor1.com/images/mgl/JONEjA/s3/renault-4-e-tech-plein-sud-2026-im-test.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://cdn.motor1.com/images/mgl/JONEjA/s3/renault-4-e-tech-plein-sud-2026-im-test.jpg"
-    ],
-    "sourceName": "Motor1",
-    "sourceUrl": "https://www.motor1.com/news/820407/renault-range-extender-plans-small/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T19:00:00+00:00",
-    "fetchedAt": "2026-12-30T21:35:41.371195+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:34.340153+00:00"
-  },
-  {
-    "id": "ce314da4cafdcc7f",
-    "titleAr": "بورشه تؤكد إطلاق النسخة الكهربائية الجديدة من بوستر بفئة GTS",
-    "titleOriginal": "Porsche Confirms the New Electric Boxster Will Launch with a GTS Trim",
-    "summaryAr": "أكدت بورشه رسمياً طرح النسخة الكهربائية القادمة من طراز بوستر بفئة GTS الرياضية.",
-    "aiSummaryAr": "تستعد بورشه للكشف الكامل عن الجيل الكهربائي الجديد كلياً من 718 في فبراير 2027 مع التركيز على الأداء العالي.",
-    "whatsNewAr": [
-      "تأكيد إطلاق النسخة الكهربائية بفئة GTS الرياضية.",
-      "تثبيت منفذ الشحن في وسط المصد الخلفي.",
-      "تسارع الفئة الأقوى من الصفر إلى 60 ميلاً في أقل من 3 ثوانٍ."
-    ],
-    "keyMetrics": [
-      "800 فولت",
-      "أقل من 3.0 ثانية",
-      "78,000 دولار"
-    ],
-    "categoryId": "new_cars",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 32,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "germany"
-    ],
-    "countryCode": "DE",
-    "countryAr": "ألمانيا",
-    "brandIds": [
-      "porsche"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/0d93f08d-1aa2-4d77-b130-349f534638c4.png",
-    "galleryUrls": [
-      "https://hips.hearstapps.com/hmg-prod/images/0d93f08d-1aa2-4d77-b130-349f534638c4.png"
-    ],
-    "sourceName": "Car and Driver",
-    "sourceUrl": "https://www.caranddriver.com/news/a74818652/2028-porsche-718-boxster-gts-electric-confirmed/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T18:28:36+00:00",
-    "fetchedAt": "2026-12-30T18:40:08.002989+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "تستعد سيارة بورشه 718 الرياضية لخوض تحول جذري عبر استبدال محركات البوكسر التقليدية بمنظومة حركة كهربائية بالكامل، مع الاحتفاظ ببعض التقاليد السابقة في أسماء الفئات الشهيرة.",
-      "وظهر مؤخراً مقطع فيديو قصير ضمن سلسلة «قصة بوستر عيد الميلاد» على يوتيوب ليكشف عن شعار GTS مثبت بوضوح على غطاء منفذ الشحن الذي يتوسط المصد الخلفي للسيارة الرياضية القادمة.",
-      "وعلى الرغم من كتمان بورشه لمعظم التفاصيل الفنية مثل القدرة الحصانية وسعة البطارية والمدى، إلا أن تأكيد فئة GTS يشير إلى وجود خيارات أداء عالية ومتنوعة تلبي تطلعات عشاق العلامة.",
-      "تعتمد النسخة الكهربائية ذات الدفع الخلفي على بطارية بجهد 800 فولت مستقرة خلف مقعد الراكب، وتعد الشركة بأن تصل النسخة الأقوى إلى سرعة 60 ميلاً في الساعة خلال أقل من 3 ثوانٍ.",
-      "من المقرر الكشف الرسمي عن بورشه 718 بوستر الكهربائية في 23 فبراير 2027، وسط توقعات بأن تبدأ الأسعار تقريباً من 78,000 دولار."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:53.302543+00:00"
-  },
-  {
-    "id": "2ddd5c082792a602",
-    "titleAr": "تدرج القوة والأداء: ترتيب أفضل طرازات شيفروليه كورفيت لعام 2027",
-    "titleOriginal": "Best Corvette Models For 2027 Ranked: From Sweet Spot To Absolute Excess",
-    "summaryAr": "تستعرض شيفروليه تشكيلة طرازات كورفيت لعام 2027 بمحركات V8 ومنصة مركزية المحرك تقدم مستويات أداء مذهلة تتنوع بين القيادة اليومية والسيارات الخارقة.",
-    "aiSummaryAr": "تتنوع خيارات كورفيت C8 لعام 2027 بين طراز ZR1X الهجين فائق الأداء وطرازات Stingray القياسية وعالية القيمة.",
-    "bodyParagraphsAr": [
-      "تواصل الجيل الحالي من شيفروليه كورفيت C8 الاعتماد على محركات V8 عبر كامل تشكيلته، مستندة إلى منصة مركزية المحرك تنافس النخبة الأوروبية والسيارات الرياضية الفائقة.",
-      "يتصدر طراز كورفيت ZR1X الجديد قائمة أفضل سيارات كورفيت لعام 2027 بنظام دفع كلي ومحرك V8 سعة 5.5 لتر بشاحن توربيني ومحرك كهربائي يولدان معاً قوة مجمعة تبلغ 1,250 حصاناً، وبسعر تبديلي يبدأ من أكثر من 230,000 دولار.",
-      "إلى جانب الفئة الفائقة، تعتبر كورفيت ستينغري القياسية خياراً استثنائياً بقيمة مذهلة، حيث تستمد قوتها من محرك LS6 V8 التنفس الطبيعي سعة 6.7 لتر يولد 535 حصاناً وعزم دوران يبلغ 520 رطل-قدم، بسعر يبدأ من أقل من 100,000 دولار.",
-      "تعود طرازات غراند سبورت لتجمع بين متعة القيادة القصوى وأعلى مستويات الراحة والفخامة، معتمدة على محرك LS6 V8 الأكبر حجماً ونظام عادم رباعي المخارج يعزز الطابع الرياضي الصاخب للسيارة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "إطلاق طراز كورفيت ZR1X بقوة 1,250 حصاناً ودفع كلي",
-      "تثبيت أسعار ومواصفات طرازات كورفيت لعام 2027 رسمياً",
-      "استمرار الاعتماد على محركات V8 الشهيرة من جنرال موتورز"
-    ],
-    "keyMetrics": [
-      "1,250 حصان",
-      "5.5 لتر V8",
-      "230,000 دولار"
-    ],
-    "specsTable": [],
-    "categoryId": "supercars",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "A",
-    "importanceScore": 9,
-    "priorityScore": 21,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "chevrolet"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/corvette-rear-main.png",
-    "galleryImages": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/02/chevrolet-corvette_c8_stingray-2020-1280-65967c7e0b0856d74cc97752d2e87bb3a9.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/corvette-rear-main.png",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/02/chevrolet-corvette_c8_stingray-2020-1280-65967c7e0b0856d74cc97752d2e87bb3a9.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/best-corvette-2027/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "isBackfill": true,
-    "publishedAt": "2026-12-30T18:00:18+00:00",
-    "fetchedAt": "2026-12-30T20:11:43.214914+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:10.645572+00:00"
-  },
-  {
-    "id": "6e399d8d6741eb43",
-    "titleAr": "تعديلات مذهلة من Jaos لخمس سيارات دفع رباعي يابانية معرض طوكيو",
-    "titleOriginal": "Five Japanese SUVs Are Getting Major Off-Road Upgrades For Tokyo",
-    "summaryAr": "استعرضت شركة التعديل Jaos قدراتها بتعديلات مخصصة للطرق الوعرة تشمل ميتسوبيشي باجيرو، نيسان باترول، واثنين من طرازات تويوتا لاند كروزر ولكسوس GX550h. تأتي هذه الحزم لتمنح هذه الأيقونات اليابانية حضوراً خارقاً وقدرات ميدانية استثنائية.",
-    "aiSummaryAr": "قدمت شركة التعديل حزماً مخصصة للطرق الوعرة لأسماء بارزة في عالم الدفع الرباعي الياباني استعداداً لمعرض طوكيو. يمثل هذا الخبر وجهة ملهمة لعشاق التعديل والرحلات البرية.",
-    "whatsNewAr": [
-      "ماذا حدث؟ شركة Jaos تكشف عن حزم تعديل للطرق الوعرة.",
-      "ما الجديد؟ استهداف باترول ولاند كروزر وباجيرو ولكسوس بتعديلات فريدة."
-    ],
-    "keyMetrics": [],
-    "categoryId": "tuning",
-    "reportType": "tuning",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 24,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [
-      "nissan-patrol"
-    ],
-    "imageUrl": "https://cdn.motor1.com/images/mgl/lE4AyW/s3/jaos-off-road-suvs-tokyo.jpg",
-    "galleryUrls": [
-      "https://cdn.motor1.com/images/mgl/lE4AyW/s3/jaos-off-road-suvs-tokyo.jpg"
-    ],
-    "sourceName": "Motor1",
-    "sourceUrl": "https://www.motor1.com/news/820415/jaos-tokyo-suv-builds/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T18:00:00+00:00",
-    "fetchedAt": "2026-12-30T18:40:08.003071+00:00",
-    "extraSources": [],
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2027-01-01T04:30:03.941390+00:00"
-  },
-  {
-    "id": "5dafc6a163005652",
-    "titleAr": "تسلا تطلق حزمة إطارات مخصصة للحلبات لطراز Model 3 Performance",
-    "titleOriginal": "Tesla Launches a Track-Focused Tire Option for the Model 3 Performance",
-    "summaryAr": "أطلقت تسلا ولأول مرة حزمة إطارات مخصصة للحلبات لطراز Model 3 Performance.",
-    "aiSummaryAr": "توفر إطارات بيريلي الجديدة أداءً استثنائياً على الحلبات مع تأثير محدود للغاية على مدى القيادة الرسمي.",
-    "whatsNewAr": [
-      "إطلاق إطارات بيريلي تروفيو آر المخصصة للحلبات.",
-      "توفر الحزمة مع مجموعة إضافية من العجلات ومستشعرات الضغط.",
-      "تعديلات برمجية في وضعية الحلبة لتحسين التماسك."
-    ],
-    "keyMetrics": [
-      "4,950 دولار",
-      "235/35R-20",
-      "275/30R-20"
-    ],
-    "categoryId": "tech",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "usa"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "tesla"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/12d1b3e8-67bd-46c4-9406-b1f9cdfb3026.jpg",
-    "galleryUrls": [
-      "https://hips.hearstapps.com/hmg-prod/images/12d1b3e8-67bd-46c4-9406-b1f9cdfb3026.jpg"
-    ],
-    "sourceName": "Car and Driver",
-    "sourceUrl": "https://www.caranddriver.com/news/a74772323/tesla-model-3-performance-track-tire-option/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T17:00:00+00:00",
-    "fetchedAt": "2026-12-30T18:40:08.003191+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "تتيح تسلا وللمرة الأولى إطارات موجهة خصيصاً للحلبات لطراز Model 3 Performance، حيث تأتي إطارات بيريلي بي زيرو تروفيو آر إلكترو بنفس مقاسات الإطارات القياسية الحالية.",
-      "تتوفر الإطارات الجديدة ضمن حزمة بسعر 4,950 دولاراً، وتأتي مثبتة على مجموعة ثانية من العجلات مع مستشعرات ضغط الإطارات لتسهيل عملية التبديل بين الاستخدام اليومي والقيادة على الحلبات.",
-      "تتميز هذه الإطارات بهيكل مخصص يحمل علامة T0 الخاصة بتسلا، بينما قامت الشركة بتعديل أنظمة وضعية الحلبة للاستفادة القصوى من مستوى التماسك العالي.",
-      "أكدت التجربة الفعلية على حلبة لايتنينغ لب أن الزيادة في التماسك هائلة وواضحة فوراً، مما يعزز القدرات الديناميكية للسيارة بشكل ملحوظ مقارنة بالإصدارات السابقة.",
-      "رغم الأداء الرياضي الفائق، فإن مدى القيادة المتوقع يتأثر بحدود طفيفة لا تتعدى أميالاً قليلة مقارنة بالنسخ المعتمدة على إطارات الصيف العادية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:53.302545+00:00"
   }
 ]
