@@ -1,5 +1,394 @@
 [
   {
+    "id": "edaf0cc2c6df0942",
+    "titleAr": "مقارنة شاملة بين BMW الفئة الثالثة والخامسة: فارق الـ 11,000 دولار وأكثر",
+    "titleOriginal": "BMW 3 Series vs 5 Series: The $11,000 Difference Is Even Bigger Than You Think",
+    "summaryAr": "مقارنة تفصيلية بين الجيلين الحالي والقادم من الفئة الثالثة Neue Klasse والفئة الخامسة من BMW مع فروقات الأسعار والمحركات.",
+    "aiSummaryAr": "تستعرض المقارنة الاختلافات الهندسية والتصميمية وسعر الترقية لمنصة Neue Klasse الجديدة كلياً في الفئة الثالثة مقابل خيارات المحركات الأوسع في الفئة الخامسة.",
+    "bodyParagraphsAr": [
+      "إذا كنت تبحث عن شراء سيارة سيدان من BMW في الوقت الحالي، فإن طرازين من أكثر سياراتها مبيعاً يقدمان تشكيلات متنوعة ومميزة. وبينما تستعد الشركة لتجديد طرازاتها عبر تحديث Neue Klasse، يتولد انقسام داخل التشكيلة بين السيارات التي حصلت على التحديث وتلك التي لم تحصل عليه بعد.",
+      "تعد الفئة الثالثة مثالاً واضحاً على ذلك؛ فمع الكشف عن طراز 2027 الجديد، تواصل BMW عرض جيل 2026 على موقعها حتى نفاد المخزون المتبقي، بينما لم تحصل الفئة الخامسة على المقصورة والتصميم الخارجي الجديد بعد، مما يعني دخولها عام 2027 بنفس التصميم المعهود مع توفير خيارات محركات إضافية.",
+      "تبلغ تكلفة الترقية إلى لغة تصميم Neue Klasse للفئة الثالثة نحو 1,900 دولار للطراز الأساسي 330، بينما يبلغ سعر نظام الدفع الرباعي xDrive زيادة قدرها 2,000 دولار للطرازات المعنية، و2,300 دولار لطراز 530i، في حين يتوفر طراز 540i بنظام xDrive حصرياً.",
+      "ميكانيكياً، تعتمد الفئة الثالثة بتصميمها الجديد كلياً على محرك BMW الأيقوني B48 رباعي الأسطوانات بقوة متطابقة مع النظام الهجين الخفيف بجهد 48 فولت، وهو نفس المحرك الموجود في الفئة الخامسة الأساسية، بينما يتطلب الحصول على محرك الست أسطوانات المستقيم B48 سعة 3.0 لتر بقوة 375 حصاناً الانتقال إلى طراز 540i.",
+      "تحصل الإصدارات الرياضية مثل M350 على محرك من ست أسطوانات يولد 437 حصاناً لتقترب تدريجياً من مستويات أداء الفئة M3 العريقة، مما يضع المشترين أمام خيارات متباينة بين الأداء التقليدي والتوجه التقني الحديث."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "تقديم منصة Neue Klasse للفئة الثالثة لعام 2027",
+      "فارق سعر قدره 1,900 دولار للترقية الأساسية للفئة الثالثة",
+      "طراز 540i يعتمد على محرك سداسي الأسطوانات بقوة 375 حصاناً"
+    ],
+    "keyMetrics": [
+      "$11,000",
+      "$1,900",
+      "375 hp"
+    ],
+    "specsTable": [
+      {
+        "label": "BMW 3 Series",
+        "value": "BMW 5 Series"
+      },
+      {
+        "label": "2026 330i: $48,000",
+        "value": "530i: $61,100"
+      },
+      {
+        "label": "2027 330: $49,900",
+        "value": "530i xDrive: $63,400"
+      },
+      {
+        "label": "2026 330i xDrive: $50,000",
+        "value": "540i xDrive: $68,400"
+      },
+      {
+        "label": "Model",
+        "value": "330i & 330"
+      },
+      {
+        "label": "Engine",
+        "value": "2.0L Turbo Inline-4 Mild Hybrid"
+      },
+      {
+        "label": "Transmission",
+        "value": "8- speed Automatic"
+      },
+      {
+        "label": "Horsepower",
+        "value": "255 hp"
+      },
+      {
+        "label": "Torque",
+        "value": "295 lb-ft"
+      },
+      {
+        "label": "Drivetrain",
+        "value": "RWD"
+      },
+      {
+        "label": "Length",
+        "value": "185.7 in"
+      },
+      {
+        "label": "Width",
+        "value": "71.9 in"
+      },
+      {
+        "label": "Height",
+        "value": "56.8 in"
+      },
+      {
+        "label": "Wheelbase",
+        "value": "112.5 in"
+      }
+    ],
+    "categoryId": "comparisons",
+    "reportType": "review",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 8,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "bmw"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/di26-000474185-1.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-bmw-m340-exterior-studio-4.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/03/2026-bmw-5-series-hybrid3.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-bmw-m340-engine.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-bmw-3-series-and-i3-on-road.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-bmw-m340-exterior-studio-1.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/03/2026-bmw-5-series-hybrid12.jpg?q=49&fit=crop&w=875&h=540&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/di26-000474185-1.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-bmw-m340-exterior-studio-4.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/03/2026-bmw-5-series-hybrid3.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-bmw-m340-engine.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-bmw-3-series-and-i3-on-road.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-bmw-m340-exterior-studio-1.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/03/2026-bmw-5-series-hybrid12.jpg?q=49&fit=crop&w=875&h=540&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/bmw-3-series-vs-5-series-2027/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T00:00:18+00:00",
+    "fetchedAt": "2027-01-01T00:43:29.950014+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "31a40783adcebe47",
+    "titleAr": "أداء خارق على حلبة نوربورغرينغ: أسرع 7 سيارات SUV احتراقية",
+    "titleOriginal": "Audi Has Held The Record For 2 Years: 7 Rapid SUVs Ranked By Their Nürburgring Lap Time",
+    "summaryAr": "نظرة على أبرز السيارات الرياضية متعددة الاستخدامات التي سجلت أرقاماً قياسية مذهلة على حلبة نوربورغرينغ الألمانية العريقة.",
+    "aiSummaryAr": "تستعرض القائمة قدرات السيارات الرياضية متعددة الاستخدامات في قهر حلبة نوربورغرينغ بفضل أنظمة التعليق المتقدمة والمحركات الجبارة.",
+    "bodyParagraphsAr": [
+      "في الماضي، كانت سيارات السباق والرياضية الخالصة وحدها هي من تجرؤ على مواجهة المنعطفات بالغة الصعوبة في حلبة نوربورغرينغ نوردشلايف، الحلبة الألمانية التي تمتد لمسافة 12.9 ميل وتكتسب سمعة كونها إحدى أشرس حلبات سباق الطرق على كوكب الأرض.",
+      "بفضل التطور الهائل في أنظمة الكبح والتعليق، أدى ظهور فئة سيارات الـ SUV عالية الأداء إلى دفع المصنعين لخوض التحدي بهذه الوحوش المخصصة للطرقات وتسجيل أزمنة لفة تاريخية تنافس السيارات الرياضية البحتة.",
+      "من بين تلك السيارات، برزت رينج روفر سبورت SVR لعام 2014 بفضل محركها الـ V8 السوبرشارجد سعة 5.0 لتر بقوة 542 حصاناً، إلى جانب هيكلها المصنوع من الألمنيوم الخفيف ونظام التعليق الهوائي المكيف ومكابح بريمبو، لتسجل زمناً قوياً بلغ 8:14 دقيقة حول الحلبة.",
+      "وعلى صعيد متصل، تعد أودي RS Q8 واحدة من أبرز الأسماء المهيمنة على الحلبة، مستفيدة من تقنيات هندسية متطورة وأنظمة دفع متفوقة تضعها في قمة تصنيفات الأداء العالي للسيارات الرياضية متعددة الاستخدامات.",
+      "وفي السياق ذاته، تألقت بورشه كايين توربو S لعام 2015 بمحركها الـ V8 المزدوج التيربو سعة 4.8 لتر بقوة 570 حصاناً وعزم 590 رطل-قدم، لتنجح في كسر حاجز الثمان دقائق بتسجيل زمن قدره 7:59.74 ثانية بفضل أنظمة التحكم الديناميكي المتقدمة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تصنيف لأسرع سيارات الـ SUV ذات محركات الاحتراق الداخلي على نوربورغرينغ",
+      "رينج روفر سبورت SVR تسجل 8:14 دقيقة في عام 2014",
+      "بورشه كايين توربو S تكسر حاجز الثمان دقائق بزمن 7:59.74 ثانية"
+    ],
+    "keyMetrics": [
+      "12.9-mile",
+      "542 hp",
+      "8:14"
+    ],
+    "specsTable": [],
+    "categoryId": "tests",
+    "reportType": "review",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "audi"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "audi-rsq8"
+    ],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/glc-63-main.png",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2015-range-rover-sport-svr.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2015-range-rover-sport-svr-seats.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2015-range-rover-sport-svr-engine.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2015-range-rover-sport-svr-side.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2015-range-rover-sport-svr-rear.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2015-porsche-cayenne-turbo-side.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/glc-63-main.png",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2015-range-rover-sport-svr.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2015-range-rover-sport-svr-seats.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2015-range-rover-sport-svr-engine.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2015-range-rover-sport-svr-side.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2015-range-rover-sport-svr-rear.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2015-porsche-cayenne-turbo-side.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/ranked-audi-nurburgring-lap-time-tops-combustion-suvs/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T23:01:19+00:00",
+    "fetchedAt": "2027-01-01T00:43:29.950162+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "8b6043f534b59dcc",
+    "titleAr": "بورشه 911 توربو Slantnose المملوكة لـ مات ليبلانك تباع بـ 1.66 مليون دولار",
+    "titleOriginal": "Matt LeBlanc's Former Slantnose Porsche Just Sold For $1.665 Million",
+    "summaryAr": "بيعت نسخة نادرة من بورشه 911 توربو موديل 1984 بمبلغ 1.665 مليون دولار عبر مزاد رقمي، محققة ارتفاعًا هائلًا بعد فشل بيعها سابقًا.",
+    "aiSummaryAr": "قفزة سعرية دراماتيكية لسيارة بورشه 911 توربو موديل 1984 Slantnose المملوكة سابقًا لنجم مسلسل أصدقاء مات ليبلانك، حيث بيعت بمبلغ 1.665 مليون دولار عبر منصة Bring A Trailer بعد أربعة أشهر فقط من عدم بيعها في مزاد مونتيري.",
+    "bodyParagraphsAr": [
+      "تشهد أسواق مزادات السيارات تقلبات غريبة ومذهلة بين الحين والآخر، وخير مثال على ذلك سيارة بورشه 911 توربو موديل 1984 التي كانت مملوكة للنجم التلفزيوني ومقدم برنامج Top Gear السابق مات ليبلانك. ظهرت السيارة في البداية خلال شهر أغسطس في مزاد Mecum ضمن فعاليات أسبوع مونتيري للسيارات وسط حضور العشرات من الأثرياء.",
+      "تتميز هذه النسخة بعداد مسافات يشير إلى أقل من 1,000 ميل، مع هيكل Slantnose المصنوع حسب الطلب وخلفية ذات قيمة شهرة عالية. رسا المزاد حينها عند مبلغ 650,000 دولار، لكن السهل رُفض لكون السعر المستهدف أعلى من ذلك، لتظل السيارة بلا بيع.",
+      "بعد أربعة أشهر فقط، ظهرت النسخة نفسها على منصة المزادات الرقمية Bring A Trailer بدون سعر احتياطي، لتُباع بملغ يقارب 1.67 مليون دولار، مسجلة زيادة قدرها 1.1 مليون دولار مقارنة بسعر المزاد الأول في أغسطس.",
+      "تُعد هذه السيارة واحدة من بين 34 نسخة فقط أُنتجت بهذا الشكل لسنة المطارح 1984، وهو تصميم استوحته بورشه من سيارة السباق 935 وأدمجت عليه المصابيح المنبثقة من طراز 944. ولم تكن بورشه تتيح هذا النمط للعملاء العاديين حتى عام 1987، لكن المشترين ذوي الجيوب العميقة استطاعوا طلبه عبر برنامج Sonderwunsch للطلبات الخاصة.",
+      "تستمد السيارة قوتها من محرك سداسي الأسطوانات مسطح سعة 3.3 لتر مزود بشاحن هواء مبرد، وكان يولد في الأصل نحو 296 حصاناً وعزم دوران يبلغ 304 رطل-قدم. تنتقل الطاقة إلى المحور الخلفي عبر ناقل حركة يدوي من أربع سرعات وترس تفاضلي محدود الانزلاق بنسبة 40%، وتجلس على عجلات Fuchs مع توفر مجموعة إضافية من عجلات BBS ذهبية المركز.",
+      "تتألق السيارة بطلاء Guards Red ومقاعد رياضية من الجلد الأسود، إلى جانب نظام معلومات وترفيه حديث من بورشه كلاسيك يدعم نظام Apple CarPlay، مما يجعلها صفقة تاريخية نادرة بكل المقاييس."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "بيع النسخة بـ 1.665 مليون دولار عبر منصة Bring A Trailer",
+      "ارتفاع السعر بمقدار 1.1 مليون دولار مقارنة بمزاد أغسطس السابق",
+      "عداد مسافات أقل من 1,000 ميل مع تاريخ ملكية لمات ليبلانك"
+    ],
+    "keyMetrics": [
+      "$1.665M",
+      "296 hp",
+      "3.3L"
+    ],
+    "specsTable": [],
+    "categoryId": "latest",
+    "reportType": "auction",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 8,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "porsche"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/matt-leblancs-former-slantnose-porsche-just-sold-for-1-665-million/l-intro-1797949158.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/matt-leblancs-former-slantnose-porsche-just-sold-for-1-665-million/intro-1797949158.jpg",
+      "https://www.carscoops.com/img/gallery/matt-leblancs-former-slantnose-porsche-just-sold-for-1-665-million/what-makes-this-car-so-special-1797949159.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/matt-leblancs-former-slantnose-porsche-just-sold-for-1-665-million/l-intro-1797949158.jpg",
+      "https://www.carscoops.com/img/gallery/matt-leblancs-former-slantnose-porsche-just-sold-for-1-665-million/intro-1797949158.jpg",
+      "https://www.carscoops.com/img/gallery/matt-leblancs-former-slantnose-porsche-just-sold-for-1-665-million/what-makes-this-car-so-special-1797949159.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2357687/matt-leblanc-former-slantnose-porsche-sold-over-million/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T23:00:00+00:00",
+    "fetchedAt": "2027-01-01T00:43:29.950335+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "4807483409be8653",
+    "titleAr": "بوجاتي تؤكد تطوير عدة طرازات جديدة تزامناً مع الاستعداد لتسليم «توربيون»",
+    "titleOriginal": "بوجاتي تؤكد تطوير عدة سيارات جديدة بالتوازي مع استعدادها لبدء تسليم توربيون",
+    "summaryAr": "كشفت بوجاتي ريماك عن العمل على تطوير عدة طرازات جديدة بالتوازي مع تجهيز مصنع مولشيم لبدء تسليم «توربيون» الخارقة عام 2027.",
+    "aiSummaryAr": "تتجه بوجاتي لتوسيع تشكيلتها بموديلات جديدة كلياً إلى جانب «توربيون» المزودة بمحرك V16 هايبرد، مستفيدة من التوسع في توظيف الكوادر وتحديث مصنعها التاريخي.",
+    "bodyParagraphsAr": [
+      "لا تقتصر خطط بوجاتي للمرحلة المقبلة على إطلاق سيارتها الخارقة الجديدة توربيون، إذ كشف الرئيس التنفيذي لشركة بوجاتي ريماك، ماتي ريماك، عن تطوير عدة طرازات جديدة بالتوازي، مع استعداد العلامة الفرنسية لزيادة وتيرة الإنتاج وتوسيع قاعدة موظفيها بشكل ملحوظ خلال الفترة المقبلة.",
+      "وتأتي تصريحات ريماك بعد فترة من الهدوء النسبي التي شهدتها بوجاتي منذ انتهاء إنتاج آخر سياراتها المزودة بمحرك W16 في يونيو الماضي، لتنتهي بذلك حقبة امتدت لأكثر من عقدين وشملت مجموعة من أشهر السيارات الخارقة في التاريخ، وعلى رأسها فيرون وشيرون وميسترال.",
+      "وأوضح ريماك أن بوجاتي استغلت الأشهر الماضية لإعادة تجهيز مصنعها التاريخي في مدينة مولشيم الفرنسية استعداداً لإنتاج توربيون، والتي تختلف جذرياً عن سابقاتها من الناحية الهندسية. وتعتمد السيارة الجديدة على محرك V16 بالتنفس الطبيعي بالتعاون مع محركات كهربائية ضمن نظام هايبرد قابل للشحن بالقابس الكهربائي، مع بنية كهربائية بجهد 800 فولت.",
+      "ومن المتوقع بدء تسليم توربيون للعملاء خلال الفترة الأولى من عام 2027، مع خطط لزيادة معدلات الإنتاج تدريجياً. وأكد ماتي ريماك أن الشركة تعمل حالياً على تطوير عدة طرازات جديدة في الوقت نفسه، وهو أحد الأسباب الرئيسية وراء الزيادة الكبيرة في أعداد موظفيها.",
+      "وتشير التوقعات إلى إمكانية تطوير نسخة مكشوفة السقف من توربيون، بالإضافة إلى نسخ أكثر تطرفاً مخصصة للحلبات وإصدارات حصرية، فضلاً عن تكهنات حول احتمالية دخول قطاع سيارات الـ SUV فائقة الفخامة والأداء أو تطوير أول سيارة خارقة كهربائية بالكامل."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تطوير عدة طرازات جديدة بالتوازي مع توربيون",
+      "تحديث مصنع مولشيم ببنية كهربائية بجهد 800 فولت",
+      "بدء تسليم توربيون للعملاء في أوائل عام 2027"
+    ],
+    "keyMetrics": [
+      "800V"
+    ],
+    "specsTable": [],
+    "categoryId": "supercars",
+    "reportType": "official",
+    "stage": "production",
+    "tier": "A",
+    "importanceScore": 9,
+    "priorityScore": 38,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi",
+      "europe",
+      "france"
+    ],
+    "countryCode": "FR",
+    "countryAr": "فرنسا",
+    "brandIds": [
+      "bugatti"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2027/01/bugatti-world-premiere-presskit-1-1.jpg",
+    "galleryImages": [
+      "https://www.almuraba.net/wp-content/uploads/2027/01/2009-bugatti-16c-galibier-1.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/bugatti-16c-galibier.jfif_.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/bugatti-world-premiere-presskit.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.almuraba.net/wp-content/uploads/2027/01/bugatti-world-premiere-presskit-1-1.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/2009-bugatti-16c-galibier-1.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/bugatti-16c-galibier.jfif_.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/bugatti-world-premiere-presskit.jpg"
+    ],
+    "sourceName": "المربع نت",
+    "sourceUrl": "https://www.almuraba.net/%d8%a8%d9%88%d8%ac%d8%a7%d8%aa%d9%8a-%d8%aa%d9%88%d8%b1%d8%a8%d9%8a%d9%88%d9%86-6/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T22:20:00+00:00",
+    "fetchedAt": "2027-01-01T00:43:29.949804+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "81b16f00a0f69b57",
+    "titleAr": "أفضل شاحنات بيك أب بمحرك رباعي الأسطوانات لعام 2027",
+    "titleOriginal": "Best 4-Cylinder Pickup Trucks For 2027 | Top 4-Cylinder Trucks | 2027 Ratings",
+    "summaryAr": "تتألق شاحنات مثل جي إم سي كانيون وشيفروليه كولورادو كأفضل خيارات البيك أب رباعية الأسطوانات لعام 2027 بفضل محركات TurboMax القوية وتقنياتها العالية.",
+    "aiSummaryAr": "استعراض لأبرز شاحنات البيك أب بمحركات رباعية الأسطوانات لعام 2027، حيث تتصدر جي إم سي كانيون وشيفروليه كولورادو القائمة بفضل محرك TurboMax المحدث بقوة 350 حصاناً وقدرة قطر متفوقة تصل إلى 7,700 رطل.",
+    "bodyParagraphsAr": [
+      "أثبتت صانعات السيارات قدرتهن على استخراج طاقة هائلة من المحركات رباعية الأسطوانات لا تقل عن تلك التي تقدمها المحركات سداسية الأسطوانات في الماضي، مع الحفاظ على كفاءة واستهلاك اقتصادي وموثوقية عالية. وتُعد هذه الفئة من الشاحنات مثالية للاستخدامات المتوسطة دون الحاجة لمحركات عملاقة.",
+      "تتصدّق شاحنة جي إم سي كانيون قائمة أفضل الشاحنات رباعية الأسطوانات لعام 2027، حيث تجمع بين قدرات الطرق الوعرة وصلابة الهيكل الفولاذي وقدرة القطر المذهلة والمقصورة الفاخرة. وتستمد قوتها من محرك General Motors المسمى TurboMax، وهو محرك سعة 2.7 لتر مزود بشاحن توربيني رباعي الأسطوانات يولد 350 حصاناً و450 رطل-قدم من عزم الدوران.",
+      "تتفوق كانيون على منافساتها مثل تويوتا تاكوما وهوندا ريدجلاين بقدرة قطر قصوى تبلغ 7,700 رطل. كما توفر فئات متنوعة تبدأ من فئة Elevation الأساسية بسعر يبدأ من 39,900 دولار، مروراً بفئات AT4 وAT4X المخصصة للطرق الوعرة، وصولاً إلى فئة Denali الفاخرة التي تبلغ تكفلتها 54,300 دولار قبل الخيارات رسوم الوجهة.",
+      "تأتي شيفروليه كولورادو في مرتبة الوصيف كنسخة شقيقة لكانيون ومبنية على نفس المنصة ونفس محرك TurboMax المحدث لعام 2027 والذي يولد أيضاً 350 حصاناً و450 رطل-قدم من عزم الدوران، مع الحفاظ على قدرة قطر تبلغ 7,700 رطل.",
+      "توفر شيفروليه ست فئات مختلفة تبدأ من فئة WT بسعر 33,500 دولار وفئة Custom بسعر 34,645 دولار، إلى جانب فئات الطرق الوعرة المتدرجة مثل TrailBoss بعجلات 32 بوصة ورفعة مصنع بقبار 2 بوصة، وفئة Z71، وتتوج التشكيلة بفئة ZR2 بسعر 50,800 دولار مع عجلات 33 بوصة ورفعة بقبار 3 بوصات ونظام تعليق مضبوط خصيصاً."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تصدر جي إم سي كانيون وشيفروليه كولورادو القائمة بمحركات TurboMax المحدثة",
+      "قوة تبلغ 350 حصاناً وعزم دوران 450 رطل-قدم للشاحنتين",
+      "قدرة قطر قصوى تصل إلى 7,700 رطل مع خيارات فئات متعددة"
+    ],
+    "keyMetrics": [
+      "350 hp",
+      "450 lb-ft",
+      "7,700 lbs"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/04/gmc-canyon-at4x-aev-edition-5.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/04/gmc-canyon-at4x-aev-edition-5.jpg"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/cars/4-cylinder-trucks/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T21:30:17+00:00",
+    "fetchedAt": "2027-01-01T00:43:29.950505+00:00",
+    "extraSources": []
+  },
+  {
     "id": "1b0880fe4d520769",
     "titleAr": "السيارة الرياضية الكهربائية FIPA SC01 تنخفض بمقدار ألف دولار يومياً",
     "titleOriginal": "Italy’s New Electric Sports Car Is Getting $1,000 Cheaper Every Day",
@@ -5052,283 +5441,5 @@
     "galleryImages": [],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:27:59.059778+00:00"
-  },
-  {
-    "id": "a817ad7be85e909c",
-    "titleAr": "جولة عرب جي تي تكشف حقيقة ثقة المشتري العربي في سيارات سو إيست",
-    "titleOriginal": "هل تكسب سيارات سو إيست ثقة المشتري العربي؟ جولتنا في 6 دول لنكشف لكم التفاصيل",
-    "summaryAr": "أجرى فريق عرب جي تي جولة ميدانية في 6 دول عربية لاختبار خدمات ما بعد البيع لسيارات سو إيست وتقييم أداء طراز S08 DM الهجيني.",
-    "aiSummaryAr": "الجولة كشفت عن حجم الاستثمار اللوجستي لقطع الغيار في دبي وشراكات إقليمية قوية تدعم ثقة المستهلك العربي.",
-    "whatsNewAr": [
-      "جولة ميدانية لعرب جي تي في 6 دول عربية لتقييم سو إيست",
-      "افتتاح مجمع إقليمي ضخم لقطع الغيار في دبي بمساحة 13,000 متر مربع",
-      "اختبار تقنية تفريغ الطاقة V2L في طراز S08 DM بقطر"
-    ],
-    "keyMetrics": [
-      "6 دول",
-      "13,000 متر مربع",
-      "355 حصاناً"
-    ],
-    "categoryId": "reviews",
-    "reportType": "review",
-    "stage": "dealer",
-    "tier": "B",
-    "importanceScore": 5,
-    "priorityScore": 10,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi",
-      "uae"
-    ],
-    "countryCode": "SA",
-    "countryAr": "السعودية",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://arabgt.com/wp-content/uploads/2026/12/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D9%88-%D8%A5%D9%8A%D8%B3%D8%AA.jpg",
-    "galleryUrls": [
-      "https://arabgt.com/wp-content/uploads/2026/12/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D9%88-%D8%A5%D9%8A%D8%B3%D8%AA.jpg"
-    ],
-    "sourceName": "عرب جي تي",
-    "sourceUrl": "https://arabgt.com/اخبار-سيارات/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa/%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ad%d8%b1%d8%b1%d9%8a%d9%86/%d9%87%d9%84-%d8%aa%d9%83%d8%b3%d8%a8-%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%b3%d9%88-%d8%a5%d9%8a%d8%b3%d8%aa-%d8%ab%d9%82%d8%a9-%d8%a7%d9%84%d9%85%d8%b4%d8%aa%d8%b1%d9%8a-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%9f-%d8%ac%d9%88%d9%84%d8%a9-%d9%85%d9%8a%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d9%81%d9%8a-6-%d8%af%d9%88%d9%84-%d8%aa%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T10:53:54+00:00",
-    "fetchedAt": "2026-12-30T18:40:08.003357+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "انطلق فريق عرب جي تي في جولة ميدانية عبر 6 دول عربية لبحث مدى ثقة المشتري العربي في علامة سو إيست وتقييم منظومة خدمات ما بعد البيع وتوفر قطع الغيار وتجربة الطراز الهجيني S08 DM.",
-      "بدأت الجولة من المجمع الإقليمي في المنطقة الحرة بجبل علي في دبي على مساحة 13,000 متر مربع لضمان توفير المخزون المتكامل للقطع الاستهلاكية والهيكلية وتقليل فترات الانتظار للمستهلكين.",
-      "تعتمد العلامة على شبكات وكلاء كبرى تشمل إيليت جروب في الإمارات ومجموعة الملا في الكويت، حيث حققت الأخيرة نجاحاً بارزاً تمثل في بيع الدفعة الأولى من طراز S08 DM بالكامل خلال أقل من شهر.",
-      "في العاصمة القطرية الدوحة، خضعت سيارة سو إيست S08 DM لاختبار عملي أظهر ميزة تقنية تفريغ الطاقة الخارجية V2L بقدرة 3.3 كيلوواط لتحويل السيارة إلى مصدر طاقة متنقل لتشغيل الأجهزة في التخييم.",
-      "تعتمد منظومة الدفع في S08 DM على محرك بنزين 1.5 لتر تيربو ومحرك كهربائي وبطارية سعة 18.4 كيلوواط ساعة لتوليد 355 حصاناً وعزم 525 نيوتن متر مع مدى إجمالي يصل إلى 900 كيلومتر."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:18.248424+00:00"
-  },
-  {
-    "id": "3f703fd760f1c8b8",
-    "titleAr": "فورد تختبر موستانج GT بهدوء تلميحاً لتحديث محرك V8 سعة 5.0 لتر",
-    "titleOriginal": "Ford Is Quietly Testing The Mustang GT, Hinting At A 5.0-Liter V8 Update",
-    "summaryAr": "رصد نماذج أولية لفورد موستانج GT بالقرب من ديربورن وديترويت يرجح وجود اختبارات مستمرة لتحديثات مرتقبة.",
-    "aiSummaryAr": "تواصل فورد اختبار نماذج موستانج GT مما يعطي إشارات قوية لعشاق السيارات الرياضية الأمريكية عن تحديثات قادمة لمحرك V8 الشهير.",
-    "whatsNewAr": [
-      "ماذا حدث؟ رصد نماذج أولية لفورد موستانج GT في مناطق الاختبار.",
-      "ما الجديد؟ تلميحات قوية حول تحديثات محرك V8 سعة 5.0 لتر دون تأكيد رسمي بعد."
-    ],
-    "keyMetrics": [
-      "5.0L",
-      "V8"
-    ],
-    "categoryId": "tests",
-    "reportType": "spy",
-    "stage": "spy",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "ford"
-    ],
-    "tunerIds": [],
-    "carIds": [
-      "ford-mustang-gt"
-    ],
-    "imageUrl": "https://cdn.motor1.com/images/mgl/ojJKLE/s3/ford-mustang-dark-horse-coyote-5.0-liter-v8.jpg",
-    "galleryUrls": [
-      "https://cdn.motor1.com/images/mgl/ojJKLE/s3/ford-mustang-dark-horse-coyote-5.0-liter-v8.jpg"
-    ],
-    "sourceName": "Motor1",
-    "sourceUrl": "https://www.motor1.com/news/820436/ford-mustang-gt-prototype-testing/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T10:40:00+00:00",
-    "fetchedAt": "2026-12-30T15:43:02.235021+00:00",
-    "extraSources": [],
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:28.415317+00:00"
-  },
-  {
-    "id": "0e48318e08140ff7",
-    "titleAr": "فتح باب حجز أفاتر T09 بمدى ضخم وشحن خارق",
-    "titleOriginal": "أفاتر تفتح باب الحجز على T09.. شحن 70% بـ5 دقائق ومدى 702 كلم",
-    "summaryAr": "فتحت أفاتر باب الحجز على سيارتها الجديدة T09 في الصين تمهيداً لطرحها رسمياً خلال الربع الأول من عام 2027.",
-    "aiSummaryAr": "تتوفر أفاتر T09 بنسخ كهربائية وهجينة مع تقنيات شحن فائقة وسعة تتسع لستة ركاب.",
-    "whatsNewAr": [
-      "فتح باب الحجز رسمياً على سيارة أفاتر T09 في الصين.",
-      "دعم تقنية شحن خارقة تتيح شحن 70% من البطارية في خمس دقائق.",
-      "توفر السيارة بنسخ كهربائية وهجينة بثلاثة صفوف من المقاعد."
-    ],
-    "keyMetrics": [
-      "702 كم مدى السير",
-      "113 كيلوواط ساعة سعة البطارية",
-      "74,600 دولار أمريكي"
-    ],
-    "categoryId": "tech",
-    "reportType": "official",
-    "stage": "orders",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 40,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi",
-      "uae",
-      "china"
-    ],
-    "countryCode": "CN",
-    "countryAr": "الصين",
-    "brandIds": [
-      "changan"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://arabgt.com/wp-content/uploads/2026/12/%D8%A3%D9%81%D8%A7%D8%AA%D8%B1-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AD%D8%AC%D8%B2-%D8%B9%D9%84%D9%89-t09--%D8%B4%D8%AD%D9%86-70-%D8%A8%D9%805-%D8%AF%D9%82%D8%A7%D8%A6%D9%82-%D9%88%D9%85%D8%AF%D8%A7%D9%87%D8%A7-%D9%8A%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-700-%D9%83%D9%84%D9%85.jpg",
-    "galleryUrls": [
-      "https://arabgt.com/wp-content/uploads/2026/12/%D8%A3%D9%81%D8%A7%D8%AA%D8%B1-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AD%D8%AC%D8%B2-%D8%B9%D9%84%D9%89-t09--%D8%B4%D8%AD%D9%86-70-%D8%A8%D9%805-%D8%AF%D9%82%D8%A7%D8%A6%D9%82-%D9%88%D9%85%D8%AF%D8%A7%D9%87%D8%A7-%D9%8A%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-700-%D9%83%D9%84%D9%85.jpg"
-    ],
-    "sourceName": "عرب جي تي",
-    "sourceUrl": "https://arabgt.com/اخبار-سيارات/%d8%ac%d8%af%d9%8a%d8%af-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa/%d8%a3%d9%81%d8%a7%d8%aa%d8%b1-%d8%aa%d9%81%d8%aa%d8%ad-%d8%a8%d8%a7%d8%a8-%d8%a7%d9%84%d8%ad%d8%ac%d8%b2-%d8%b9%d9%84%d9%89-t09-%d8%b4%d8%ad%d9%86-70-%d8%a8%d9%805-%d8%af%d9%82%d8%a7%d8%a6%d9%82-%d9%88%d9%85%d8%af%d9%89-702-%d9%83%d9%84%d9%85/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T10:31:24+00:00",
-    "fetchedAt": "2026-12-30T14:34:49.147308+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "فتحت علامة أفاتر الصينية، المدعومة من شانجان وهواوي وCATL، باب الحجز رسمياً على سيارتها الرياضية متعددة الاستخدامات الجديدة T09 في السوق الصينية، على أن يتم إطلاقها في الربع الأول من عام 2027، بينما لم تحدد الشركة بعد موعد طرحها في الأسواق العربية.",
-      "تنتمي السيارة لفئة المركبات الرياضية متعددة الاستخدامات وتتسع لستة ركاب موزعة على ثلاثة صفوف، مع توفرها بنسخ كهربائية بالكامل وأخرى هجينة قابلة للشحن الخارجي PHEV، وتستهدف فئة سعرية تقدر بنحو 500 ألف يوان صيني أي ما يعادل 74,600 دولار أمريكي.",
-      "تُعد T09 أول سيارة تستخدم الجيل الثالث من بطاريات Qilin التي طورتها CATL بسعة 113 كيلوواط ساعة، مما يوفر مدى سير كهربائياً يصل إلى 702 كيلومتر بمعيار CLTC، مع قدرة شحن خارقة تصل إلى 70 بالمئة خلال خمس دقائق فقط.",
-      "تعتمد النسخ الهجينة على منظومة Kunlun 3.0 وبطارية بسعة 71.2 كيلوواط ساعة لتوفر مدى كهربائياً يبلغ 402 كيلومتر، مع إمكانية شحن البطارية من 30 إلى 80 بالمئة في غضون 14 دقيقة.",
-      "تأتي السيارة بأبعاد رحبة يبلغ طولها 5,285 ملم وعرضها 2,025 ملم وارتفاعها 1,810 ملم مع قاعدة عجلات بطول 3,150 ملم، وزودت بنظام توجيه للعجلات الخلفية وتعليق هوائي مزدوج الحجرات.",
-      "تعتمد المقصورة على نظام تشغيل HarmonyOS ونظام هواوي Qiankun ADS 5+ لمساعدة السائق بأربعة مستشعرات ليدار، إلى جانب شاشات متطورة ونظام صوتي يضم 31 سماعة من هواوي."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:26:54.492084+00:00"
-  },
-  {
-    "id": "b9f78f546555ce7b",
-    "titleAr": "معركة الهاتشباك الكهربائية: رينو 5 تواجه فيات غراندا باندا",
-    "titleOriginal": "2026's best £20k electric car? Renault 5 vs Fiat Grande Panda",
-    "summaryAr": "تتنافس رينو 5 وفيات غراندا باندا الجديدتين على لقب أفضل سيارة كهربائية اقتصادية بأسعار تبدأ حول 20 ألف جنيه إسترليني.",
-    "aiSummaryAr": "تمثل هاتين السيارتين خط الدفاع الأوروبي الأبرز لمواجهة المد الكاسح للسيارات الكهربائية الصينية رخيصة الثمن، مع التركيز على التصميم الجذاب والقيمة العالية.",
-    "whatsNewAr": [
-      "مواجهة مباشرة بين أبرز سيارتين كهربائيتين قادمتين لأوروبا",
-      "تنافس حاد في فئة السيارات الاقتصادية دون التنازل عن الشخصية الفريدة"
-    ],
-    "keyMetrics": [
-      "£20k"
-    ],
-    "categoryId": "comparisons",
-    "reportType": "review",
-    "stage": "reveal",
-    "tier": "C",
-    "importanceScore": 5,
-    "priorityScore": 32,
-    "regionIds": [
-      "world",
-      "europe",
-      "uk",
-      "france"
-    ],
-    "countryCode": "FR",
-    "countryAr": "فرنسا",
-    "brandIds": [
-      "renault",
-      "fiat"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": null,
-    "galleryUrls": [],
-    "sourceName": "Autocar",
-    "sourceUrl": "https://www.autocar.co.uk/car-news/new-cars/2026s-best-%C2%A320k-electric-car-renault-5-vs-fiat-grande-panda",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T10:00:00+00:00",
-    "fetchedAt": "2026-12-30T14:34:49.148944+00:00",
-    "extraSources": [],
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:51.859302+00:00"
-  },
-  {
-    "id": "250f37b6778c7462",
-    "titleAr": "مرسيدس GLB موديل 2027 تحط رحالها في الكويت بأسعار تبدأ من 19,900 دينار",
-    "titleOriginal": "مرسيدس GLB موديل 2027 تصل الكويت بسعر يبدأ من نحو 20 ألف دينار",
-    "summaryAr": "أعلنت مرسيدس بنز عن وصول سيارتها الجديدة كلياً GLB موديل 2027 إلى السوق الكويتية بأسعار تبدأ من 19,900 دينار كويتي.",
-    "aiSummaryAr": "تتوفر مرسيدس GLB الجديدة بفئات متعددة وتجهيزات متطورة تشمل أحدث أنظمة الملاحة والرفاهية.",
-    "whatsNewAr": [
-      "وصول مرسيدس GLB موديل 2027 الجديدة كلياً إلى الكويت.",
-      "تتوفر السيارة بأسعار تبدأ من 19,900 دينار كويتي.",
-      "تجهيز المقصورة بنظام MBUX Superscreen وثلاث شاشات متطورة."
-    ],
-    "keyMetrics": [
-      "19,900 دينار كويتي السعر الابتدائي",
-      "16 مكبر صوت للصوت المحيطي",
-      "850 واط قوة النظام الصوتي"
-    ],
-    "categoryId": "prices",
-    "reportType": "official",
-    "stage": "dealer",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 66,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi",
-      "uae"
-    ],
-    "countryCode": "KW",
-    "countryAr": "الكويت",
-    "brandIds": [
-      "mercedes-benz"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://arabgt.com/wp-content/uploads/2026/12/%D9%85%D8%B1%D8%B3%D9%8A%D8%AF%D8%B3-glb-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%83%D9%84%D9%8A%D8%A7%D9%8B-%D8%AA%D8%B5%D9%84-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA.jpg",
-    "galleryUrls": [
-      "https://arabgt.com/wp-content/uploads/2026/12/%D9%85%D8%B1%D8%B3%D9%8A%D8%AF%D8%B3-glb-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%83%D9%84%D9%8A%D8%A7%D9%8B-%D8%AA%D8%B5%D9%84-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA.jpg"
-    ],
-    "sourceName": "عرب جي تي",
-    "sourceUrl": "https://arabgt.com/اخبار-سيارات/%d8%ac%d8%af%d9%8a%d8%af-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa/%d9%85%d8%b1%d8%b3%d9%8a%d8%af%d8%b3-glb-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d8%b5%d9%84-%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa-%d8%a8%d8%b3%d8%b9%d8%b1-%d9%8a%d8%a8%d8%af%d8%a3-%d9%85%d9%86-%d9%86%d8%ad%d9%88-20-%d8%a3%d9%84%d9%81-%d8%af%d9%8a%d9%86%d8%a7%d8%b1/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T09:44:19+00:00",
-    "fetchedAt": "2026-12-30T14:34:49.144343+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "أعلنت مرسيدس بنز رسمياً عن وصول سيارتها الرياضية متعددة الاستخدامات الجديدة كلياً GLB موديل 2027 إلى السوق الكويتية، حيث تبدأ الأسعار من 19,900 دينار كويتي لتلبي تطلعات عشاق الفخامة العملية.",
-      "تتوفر السيارة في السوق الكويتي عبر فئتين رئيسيتين هما GLB 200 وGLB 220 4MATIC المزودة بنظام الدفع الرباعي، مع تركيز القائمة الحالية على خيارات محركات البنزين.",
-      "تأتي السيارة بتصميم خارجي يحمل خطوطاً زاويّة وشبکاً أمامياً مزوداً بإضاءة محيطية، إلى جانب خيارات متعددة للتجهيزات تشمل حزم التعديل الرياضية Progressive وAMG Line إضافة إلى الحزمة الليلية.",
-      "تتألق المقصورة الداخلية بمنظومة MBUX Superscreen التي تضم حتى ثلاث شاشات متطورة، تشمل شاشة خاصة للراكب الأمامي قياس 14 إنشاً ونظام تشغيل MB.OS الحديث.",
-      "تشمل التجهيزات العملية والترفيهية صفاً ثالثاً من المقاعد يتسع لشخصين وسقوفاً زجاجية بانورامية، فضلاً عن نظام صوتي محيطي ثلاثي الأبعاد من Burmester يضم 16 مكبر صوت بقوة 850 واط.",
-      "تضم السيارة تقنيات متقدمة للسلامة ومساعدة السائق تشمل حزمة MB.DRIVE وأنظمة التعرف على الوجه لفتح الملفات الشخصية، ونظام الدخول الذكي دون مفتاح."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:26:54.492088+00:00"
   }
 ]
