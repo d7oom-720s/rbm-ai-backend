@@ -1,5 +1,312 @@
 [
   {
+    "id": "3a051acb2bd9bf18",
+    "titleAr": "ستيلانتس تتخلى بالكامل عن حصتها في مشروع بطاريات StarPlus Energy مقابل 812 مليون دولار",
+    "titleOriginal": "Stellantis Is Selling Its Entire Stake In An Indiana Battery Venture For $812 Million",
+    "summaryAr": "تبيع ستيلانتس حصتها البالغة 49% في مشروع StarPlus Energy المشترك مع سامسونج SDI لإنتاج البطاريات في إنديانا مقابل 812 مليون دولار نقداً.",
+    "aiSummaryAr": "تعكس هذه الخطوة تحول استراتيجية ستيلانتس نحو تنويع خيارات المحركات وتقليص الاستثمار المباشر في إنتاج البطاريات بالولايات المتحدة وسط إعادة هيكلة شاملة.",
+    "bodyParagraphsAr": [
+      "أعلنت شركة ستيلانتس عن انسحابها الكامل من قطاع إنتاج بطاريات السيارات الكهربائية في أمريكا الشمالية، من خلال بيع حصتها البالغة 49% في مشروع StarPlus Energy المشترك لصالح شريكتها سامسونج SDI.",
+      "تتم الصفقة بقيمة 812 مليون دولار نقداً ومن المخطط إتمامها في عام 2027 بعد الحصول على الموافقات التنظيمية اللازمة، وذلك بعد استثمارات سابقة ضخمة شملت حزمة قروض حكومية فدرالية.",
+      "كان المصنع الواقع في إنديانا يستهدف خلق 2,800 وظيفة وإنتاج بطاريات كافية لتشغيل نحو 670,000 سيارة سنوياً بحزم طاقة تبلغ 100 كيلوواط ساعي للواحدة.",
+      "خططت سامسونج SDI لتوجيه القدرة الإنتاجية الإضافية للمصنع نحو أنظمة تخزين الطاقة الثابتة ببطاريات فوسفات حديد الليثيوم لدعم البنية التحتية بدلاً من سيارات الركاب.",
+      "أكد أنطونيو فيلوزا، الرئيس التنفيذي لستيلانتس، أن الشركة تعتزم تركيز استثماراتها على محفظة أوسع من منظومات الدفع تشمل محركات الاحتراق الداخلي والهجينة والسيارات الكهربائية بالكامل ومدى الإطالة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "بيع حصة ستيلانتس البالغة 49% في مشروع StarPlus Energy لشركة سامسونج SDI.",
+      "الصفقة بقيمة 812 مليون دولار نقداً وتغلق في 2027.",
+      "تحول المصنع لتصنيع أنظمة تخزين الطاقة الثابتة بدلاً من بطاريات السيارات."
+    ],
+    "keyMetrics": [
+      "$812M",
+      "49%",
+      "100 kWh"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "news",
+    "stage": "production",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/stellantis-is-selling-its-entire-stake-in-an-indiana-battery-venture-for-812-million/l-intro-1798815483.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/stellantis-is-selling-its-entire-stake-in-an-indiana-battery-venture-for-812-million/a-different-business-plan-1798815485.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/stellantis-is-selling-its-entire-stake-in-an-indiana-battery-venture-for-812-million/l-intro-1798815483.jpg",
+      "https://www.carscoops.com/img/gallery/stellantis-is-selling-its-entire-stake-in-an-indiana-battery-venture-for-812-million/a-different-business-plan-1798815485.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2361617/stellantis-selling-joint-venture-stake-battery-factory/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T15:24:42+00:00",
+    "fetchedAt": "2027-01-01T15:41:53.494231+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "a173a644d542d55a",
+    "titleAr": "نظرة على أبرز الإصدارات والتوجهات المرتقبة في عالم السيارات لعام 2027",
+    "titleOriginal": "The Case for Optimism",
+    "summaryAr": "يستعرض تقرير Car and Driver أبرز السيارات والتقنيات المرتقبة في 2027، تشمل عودة جاكوار بسيارة Type 01 ومحركات جنرال موتورز الجديدة ومركبات فاخرة.",
+    "aiSummaryAr": "يسلط التقرير الضوء على التحولات الإيجابية والسيارات الرياضية الفاخرة والشاحنات الثقيلة التي ستصل الأسواق، لتقديم نظرة تفاؤلية لعشاق السيارات وسط التحديات الحالية.",
+    "bodyParagraphsAr": [
+      "تستعد صناعة السيارات لاستقبال مجموعة من الطرازات والابتكارات المثيرة خلال عام 2027، بدءاً من عودة علامة جاكوار بطراز Type 01 الكهربائي بأربعة أبواب وقوة ثلاثية المحركات تبلغ 1015 حصاناً وبسعر يبدأ شمال 130 ألف دولار.",
+      "تشمل القائمة طراز جينيسيس GV90 Neolun الكهربائي الفاخر بأبواب خلفية متعاكسة ومقصورة مستوحاة من سيارات رولز رويس الفاخرة، إضافة إلى سيارات نقل رائع وميني فان مثل مرسيدس-بنز VLE المتوقع وصولها في النصف الثاني من 2027.",
+      "على صعيد الشاحنات الثقيلة، صممت جنرال موتورز محرك ديزل جديداً كلياً V-8 سعة 8.3 لتر بشاحن توربيني يولد 555 حصاناً وعزم دوران يبلغ 1230 رطل-قدم لطرازات شيفروليه سيلفرادو HD وجي إم سي سييرا HD لتصل قدرة القطر إلى 38,000 رطل.",
+      "تتضمن التורים الجديدة شاحنات صغيرة اقتصادية من تويوتا وفورد، إلى جانب دخول سيارات كلاسيكية مثل ديهاتسو كوبين وسامارت رودستر قانونياً إلى السوق الأمريكية بفضل إعفاء الـ 25 عاماً.",
+      "يشهد قطاع السيارات الرياضية والكهربائية تطورات في البنية التحتية للشحن مع محطات تصل قدرتها إلى 750 كيلوواط، إلى جانب عودة بطولة العالم للراليات WRC إلى الولايات المتحدة لأول مرة منذ نحو 40 عاماً."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "عودة جاكوار بطراز Type 01 بقوة 1015 حصاناً.",
+      "محرك ديزل جديد من جنرال موتورز بقوة 1230 رطل-قدم من العزم.",
+      "عودة بطولة العالم للراليات WRC إلى الولايات المتحدة في تكساس."
+    ],
+    "keyMetrics": [
+      "1,015 hp",
+      "8.3L",
+      "1,230 lb-ft"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/42d3e3c9-7c9a-4388-9fa6-591a76924366.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/42d3e3c9-7c9a-4388-9fa6-591a76924366.jpg"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/features/a74824313/the-case-for-optimism/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T15:00:00+00:00",
+    "fetchedAt": "2027-01-01T15:41:53.494365+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "cc00ade1b82b1518",
+    "titleAr": "تويوتا 4Runner ومرسيدس الفئة-G تحصدان أفضل قيم إعادة بيع للسيارات الرياضية متعددة الاستخدامات لعام 2027",
+    "titleOriginal": "The SUV With The Best Resale Value Going Into 2027",
+    "summaryAr": "كشفت تقييمات كيلي بلو بوك عن تصدر تويوتا 4Runner ومرسيدس الفئة-G لقوائم الاحتفاظ بالقيمة بنسب تصل إلى 58% و55.0% بعد خمس سنوات.",
+    "aiSummaryAr": "يستعرض هذا التقرير تحليلاً شاملًا لأفضل السيارات الرياضية متعددة الاستخدامات احتفاظاً بقيمتها السوقية حتى عام 2027 وفقاً لبيانات كيلي بلو بوك، مع التركيز على تفوق تويوتا 4Runner ومفاجأة مرسيدس G-Class الفاخرة.",
+    "bodyParagraphsAr": [
+      "تعتبر خسارة القيمة عند إعادة البيع أحد أكبر الهواجس المالية التي تواجه مالكي السيارات الجدد، وغالباً ما يتم تجاهلها حتى يوم استبدال السيارة. ولتسهيل عملية الشراء، نشرت مؤسسة كيلي بلو بوك (KBB) تقييماتها لأفضل السيارات الرياضية متعددة الاستخدامات (SUV) احتفاظاً بقيمتها السوقية مع إطلالة عام 2027، حيث تحافظ الطرازات الرائدة على نسبة عالية من أسعارها الأصلية.",
+      "تعتلي تويوتا 4Runner لعام 2026 عرش الفئة كأفضل سيارة SUV من حيث الاحتفاظ بالقيمة في الولايات المتحدة، بنسبة استبقاء تبلغ 58% من سعرها الأساسي بعد مرور خمس سنوات. وتأتي هذه السيارة بسعر يبدأ من 43,490 دولاراً، وتعتمد على هيكل خشبي صلب (body-on-frame) منحها قدرات أصلية على الطرق الوعرة متفوقة على المنافسين الذين يعتمدون على الهياكل المدمجة.",
+      "تستمد تويوتا 4Runner قوتها من خيارين لمحركات رباعية الأسطوانات سعة 2.4 لتراً مع شاحن توربيني وناقل حركة أوتوماتيكي من 8 سرعات؛ حيث يولد محرك i-FORCE القياسي 278 حصاناً و317 رطل-قدم من عزم الدوران، بينما ينتج النسخة الهجين i-FORCE MAX قوة 326 حصاناً و465 رطل-قدم. وتشمل الفئات المخصصة للطرق الوعرة طراز Trailhunter بسعر 68,590 دولاراً وطراز TRD Pro بسعر 68,870 دولاراً مع نظام تعليق متطور.",
+      "على صعيد السيارات الفاخرة، تشكل مرسيدس-بنز الفئة-G لعام 2026 استثناءً بارزاً بفضل احتفاظها بنسبة 55.0% من قيمتها بعد خمس سنوات وفقاً لتقييمات KBB، متصدرة فئة سيارات الدفع الرباعي الفاخرة كبيرة الحجم. ويعود هذا الثبات السعري إلى شح المعروض في السوق الأمريكي وغياب التخفيضات من قبل الوكلاء، إلى جانب طابعها الأيقوني وقدراتها الأسطورية.",
+      "تعتمد مرسيدس G 550 على محرك سداسي الأسطوانات سعة 3.0 لترات تيربو مع نظام هجين خفيف بقوة 443 حصاناً، بينما ترتقي نسخة AMG G 63 المزودة بمحرك V8 سعة 4.0 لترات توين تيربو بالقوة إلى 577 حصاناً لتتسارع من الصفر إلى 60 ميل في الساعة خلال 4.2 ثانية. كما تتوفر النسخة الكهربائية بالكامل G 580 بأربعة محركات بقوة 579 حصاناً و859 رطل-قدم من عزم الدوران.",
+      "وفي الفئة المدمجة، تسجل هوندا CR-V لعام 2026 حضوراً قوياً بنسبة استبقاء تبلغ 53.2% بعد خمس سنوات، وبسعر يبدأ من 31,520 دولاراً للنسخة القياسية ذات الدفع الأمامي، مما يؤكد أن خيارات الاحتفاظ بالقيمة تتوفر بمختلف الشرائح السعرية."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "تصدر تويوتا 4Runner القائمة بنسبة احتفاظ بالقيمة بلغت 58% بعد خمس سنوات.",
+      "مرسيدس G-Class تسجل 55.0% كأفضل سيارة دفع رباعي فاخرة كبيرة الحجم.",
+      "تنوع الخيارات الميكانيكية بين محركات التيربو والهجينة والكهربائية بالكامل."
+    ],
+    "keyMetrics": [
+      "58% value",
+      "55.0% value",
+      "443 hp"
+    ],
+    "specsTable": [],
+    "categoryId": "prices",
+    "reportType": "news",
+    "stage": "pricing",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "gulf",
+      "saudi"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026_lexus_rx_350_premiumawd_copper_14-1.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/2025_toyota_4runner_trdsport_1-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/2024-2026-mercedes-benz-g-class-21.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/12/23-2026-honda-cr-v-trailsport-hybrid_cropped_processed_by_imagy.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026_lexus_rx_350h_luxury_iridium_12-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/2024-porsche-macan-electric2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/05/b-p_car_mag_0216_15_titelgeschichte_07.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026_lexus_rx_350_premiumawd_copper_14-1.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/2025_toyota_4runner_trdsport_1-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/2024-2026-mercedes-benz-g-class-21.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/12/23-2026-honda-cr-v-trailsport-hybrid_cropped_processed_by_imagy.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026_lexus_rx_350h_luxury_iridium_12-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/2024-porsche-macan-electric2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/05/b-p_car_mag_0216_15_titelgeschichte_07.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/best-resale-value-suv-2027/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T14:00:18+00:00",
+    "fetchedAt": "2027-01-01T15:41:53.494556+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "534721d18c7b2794",
+    "titleAr": "نيسان ليف تثبت كفاءتها وتجتاز اختبار الـ Moose الصعب بجدارة",
+    "titleOriginal": "Watch The Nissan Leaf Drift Through The Moose Test Like A Boss",
+    "summaryAr": "نجحت نيسان ليف في اجتياز اختبار المناورة والطوارئ الشهير المعروف باسم Moose Test بسرعة 77 كم/ساعة بفضل تحكمها المتوقع.",
+    "aiSummaryAr": "تثبت نيسان ليف الاقتصادية قدرات تحكم ديناميكية عالية باجتيازها اختبار المناورة الإسباني، مما يعزز مطالبات طرح نسخة نيزمو الرياضية عالمياً.",
+    "bodyParagraphsAr": [
+      "تغلبت سيارة نيسان ليف الكهربائية الاقتصادية ذات الدفع الأمامي على الصورة النمطية المرتبطة بانجراف المقدمة عبر اجتياز اختبار المناورة الطارئة المعروف باختبار الأيائل بنجاح لافت.",
+      "تم اختبار السيارة بواسطة القناة الإسبانية km77 عند سرعة دخول بلغت 77 كم/ساعة أو ما يعادل 48 ميلًا في الساعة، وهو الحد الأدنى المطلوب لاجتياز الاختبار مع الحفاظ على استقرار السيارة وعدم الانقلاب.",
+      "أظهرت اللقطات انزلاقًا طفيفًا للجزء الخلفي في جولة استعراضية خفيفة مع اصطدام محدود بالأقماع، إلا أن السائق أشاد بالاستجابة التوقعية العالية والقدرة على التحكم الشامل.",
+      "سجلت السيارة زمنًا بلغ 24.4 ثانية في اختبار التسارع المتعرج، متطابقة بذلك مع عدة سيارات كهربائية منافسة مثل رينو 5 وفولفو C40 وبي واي دي دلفين سيرف.",
+      "تؤكد هذه النتائج وجود طابع ممتع ومرن داخل الهيكل الاقتصادي للسيارة، مما يرفع سقف التوقعات حول نسخة نيزمو الرياضية المتوفرة حاليًا في اليابان وتمنيات وصولها إلى السوق الأمريكي."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "اجتياز نيسان ليف لاختبار المناورة الطارئة بسرعة 77 كم/ساعة",
+      "تسجيل زمن 24.4 ثانية في اختبار Slalom المتعرج",
+      "إبراز القدرات الديناميكية الكامنة للنسخة الكهربائية الاقتصادية"
+    ],
+    "keyMetrics": [
+      "77 km/h",
+      "48 mph",
+      "24.4s"
+    ],
+    "specsTable": [],
+    "categoryId": "tests",
+    "reportType": "review",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 12,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "ES",
+    "countryAr": "إسبانيا",
+    "brandIds": [
+      "nissan"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2027/01/2027-01-01-01-04-17-www-youtube-com-6100d6e5f4a9-ccf0743222024b6b52f0d152f3095f13.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/10/2026-nissan-leaf30.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/260722-01_leaf_nismo_02.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2027/01/2027-01-01-01-04-17-www-youtube-com-6100d6e5f4a9-ccf0743222024b6b52f0d152f3095f13.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/10/2026-nissan-leaf30.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/260722-01_leaf_nismo_02.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/nissan-leaf-passes-moose-test-january-2027/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T13:00:17+00:00",
+    "fetchedAt": "2027-01-01T15:41:53.493929+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "4f1c2fc6b42b2432",
+    "titleAr": "سوبارو تودع إمبريزا في السوق الياباني بعد مسيرة امتدت 35 عاماً",
+    "titleOriginal": "Subaru Is Killing The Impreza In Japan After 35 Years",
+    "summaryAr": "تستعد سوبارو لوقف إنتاج طراز إمبريزا المخصص للسوق الياباني في صيف عام 2027 وسط تحول التركيز نحو فئة سيارات الدفع الرباعي.",
+    "aiSummaryAr": "تنهي سوبارو حقبة تاريخية استمرت ثلاثة عقود ونصف لطراز إمبريزا في اليابان، مع إتاحة المخزون الحالي مؤقتاً لصالح السيارات الرياضية متعددة الاستخدامات.",
+    "bodyParagraphsAr": [
+      "أعلنت شركة سوبارو رسمياً عن خططها لإنهاء إنتاج طراز إمبريزا الشهير المخصص للسوق الياباني بحلول صيف عام 2027، لتسدل الستار على مسيرة طويلة امتدت لمدة 35 عاماً.",
+      "سيستمر وكلاء الشركة في بيع المخزون المتوفر لدى المتاجر لفترة مؤقتة بعد توقف خطوط الإنتاج ريثما يتم استهلاك الوحدات المتبقية في الأسواق.",
+      "يعكس هذا القرار الاستراتيجي التحول المتسارع لشركة سوبارو نحو إعطاء الأولوية لقطاع سيارات الدفع الرباعي والمركبات العائلية المرتفعة التي تشهد طلباً أعلى.",
+      "مثلت إمبريزا عبر أجيالها المتعاقبة ركيزة أساسية في تاريخ الصانع الياباني وعالم رياضة المحركات والراليات بفضل أنظمة الدفع الرباعي المتماثل الشهيرة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [
+      "تحديد صيف 2027 موعداً نهائياً لوقف إنتاج إمبريزا في اليابان",
+      "الاعتماد على مخزون المعارض لتغطية الطلب لفترة مؤقتة",
+      "إعادة توجيه التركيز نحو قطاع سيارات الدفع الرباعي"
+    ],
+    "keyMetrics": [
+      "35 years"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "production",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 12,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan",
+      "gulf",
+      "saudi"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "subaru"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/YAbnZe/s3/subaru-impreza-sti-performance-edition-jdm.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/YAbnZe/s3/subaru-impreza-sti-performance-edition-jdm.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820593/subaru-impreza-japan-production-end/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T13:00:00+00:00",
+    "fetchedAt": "2027-01-01T15:41:53.494082+00:00",
+    "extraSources": []
+  },
+  {
     "id": "5b0a87b5a2446f5a",
     "titleAr": "لينكون كونتيننتال الفاخرة تباع بسعر أقل من تويوتا هايلاندر مستعملة",
     "titleOriginal": "Lincoln's Discontinued 400-HP Twin-Turbo Luxury Sedan Now Costs Less Than A Used Toyota Highlander",
