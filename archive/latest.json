@@ -1,5 +1,149 @@
 [
   {
+    "id": "1c88f080ee03b628",
+    "titleAr": "فارق سعر مثير للاهتمام بين GMC Sierra HD Denali Ultimate وطراز AT4X",
+    "titleOriginal": "GMC's $99,395 Sierra HD Denali Ultimate Costs $1,200 Less Than The Diesel AT4X Off-Roader",
+    "summaryAr": "يبلغ سعر طراز GMC Sierra 2500HD Denali Ultimate الفاخر 99,395 دولاراً، وهو أقل بـ 1,200 دولار من نسخة AT4X المخصصة للطرق الوعرة والمزودة بمحرك ديزل.",
+    "aiSummaryAr": "تكشف تسعيرة عام 2027 عن مفارقة سعرية حيث تتفوق تكلفة طراز الدفع الرباعي المخصص للطرق الوعرة عند تزويده بمحرك ديزل على النسخة الفاخرة الرائدة.",
+    "bodyParagraphsAr": [
+      "تقسّم جنرال موتورز تشكيلة شاحناتها البيك أب بين علامتي شيفروليه وجي إم سي، حيث تشترك الشاحنات في الهياكل ومنظومات الحركة، لكن شاحنات جي إم سي تتميز بمستويات فخامة أعلى وأسعار أغلى. ويحصل مشتري طراز 2027 GMC Sierra 2500HD على قدرات هائلة للقطر والتحميل الثقيل مع مقصورة غنية بالمواد الفاخرة وأحدث التقنيات.",
+      "حصلت طرازات Sierra 2500HD و3500HD لعام 2027 على خيارات محركات جديدة تشمل محرك V8 بنزين سعة 6.6 لتر بقوة 412 حصاناً وعزم دوران يبلغ 472 رطل-قدم، ومحرك توربوديزل Duramax V8 سعة 8.3 لتر بقوة 555 حصاناً وعزم دوران هائل يبلغ 1,230 رطل-قدم، متصلة بناقل حركة أوتوماتيكي من 10 سرعات من أليسون.",
+      "تتوزع هذه المحركات على تشكيلة سيرام الكبيرة، وتتصدرها فئتا Denali Ultimate الفاخرة وAT4X المخصصة للمغامرات الوعرة. ويبدأ سعر Denali Ultimate من 99,395 دولاراً، بينما يرتفع سعر نسخة AT4X المزودة بمحرك الديزل لتصل إلى 100,595 دولاراً، وقد يقترب السعر من 110,000 دولار مع إضافة حزمة AEV Edition.",
+      "تتميز Denali Ultimate بمقصورة فاخرة تضم مقاعد من الجلد الفاخر مع لمسات من خشب بالداو، وشاشات رقمية متقدمة تشمل لوحة عدادات قياس 12.3 بوصة وشاشة ترفيه قياس 13.4 بوصة وشاشة عرض رئيسية قياس 15 بوصة، إلى جانب نظام صوتي فاخر من Bose بـ 12 مكبر صوت وتقنيات مساعدة القيادة المتقدمة.",
+      "في المقابل، يبدأ سعر AT4X المخصصة للطرق الوعرة من 89,195 دولاراً مع محرك البنزين القياسي، ويتطلب الحصول على محرك الديزل Duramax سعة 8.3 لتر دفع مبلغ إضافي قدره 11,400 دولار، مع تجهيزات تعليق مخصصة للمناطق الوعرة تشمل نظام تعليق مرفوع بمقدار 1.5 بوصة ومخادد Multimatic DSSV."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "إضافة محرك بنزين V8 جديد سعة 6.6 لتر ومحرك توربوديزل Duramax سعة 8.3 لتر.",
+      "تسعير Denali Ultimate الفاخرة عند 99,395 دولاراً.",
+      "نسخة AT4X المزودة بمحرك ديزل تتجاوز سعر الفئة الفاخرة لتصل إلى 100,595 دولاراً."
+    ],
+    "keyMetrics": [
+      "555 hp",
+      "1,230 lb-ft",
+      "$99,395"
+    ],
+    "specsTable": [],
+    "categoryId": "prices",
+    "reportType": "official",
+    "stage": "pricing",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 55,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "gmc"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-gmc-sierra-hd-2500_titanium-rush.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-gmc-sierra-hd-hero-2-denali-ultimate.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/my26-sierra-hd-mov-gallery-exterior-4-1920x960-26pgsrhd91424.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026_gmc_sierra-2500hd_crew-cab-pickup_at4_fq_oem_2_1280x855.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2025_gmc_sierra-2500hd_crew-cab-pickup_at4x_s_oem_1_1280x855.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026_gmc_sierra-2500hd_crew-cab-pickup_at4x_d_oem_1_1280x855.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2027-gmc-sierra-hd-denali-ultimate.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-gmc-sierra-hd-2500_titanium-rush.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2027-gmc-sierra-hd-hero-2-denali-ultimate.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/my26-sierra-hd-mov-gallery-exterior-4-1920x960-26pgsrhd91424.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026_gmc_sierra-2500hd_crew-cab-pickup_at4_fq_oem_2_1280x855.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2025_gmc_sierra-2500hd_crew-cab-pickup_at4x_s_oem_1_1280x855.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026_gmc_sierra-2500hd_crew-cab-pickup_at4x_d_oem_1_1280x855.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2027-gmc-sierra-hd-denali-ultimate.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/2027-gmc-sierra-2500hd-denali-ultimate-versus-diesel-at4x-price-features/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2027-01-01T02:06:17+00:00",
+    "fetchedAt": "2027-01-01T02:44:16.739039+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "3704d566135cdbc2",
+    "titleAr": "جينيسيس تتوسع بقوة في أسواق الفخامة بينما تتراجع العلامات الألمانية",
+    "titleOriginal": "Genesis Is Out Here Building Standalone Palaces While German Luxury Brands Cut Budgets",
+    "summaryAr": "تسجل جينيسيس نمواً ملحوظاً في المبيعات والانتشار العالمي بينما تواجه العلامات الألمانية الفاخرة انكماشاً واضحاً في مبيعاتها العالمية وخاصة في الصين.",
+    "aiSummaryAr": "نمو مبيعات جينيسيس في أمريكا والعالم مقابل تراجع جماعي لعلامات بي إم دبليو ومرسيدس وأودي وبورش بسبب التحول نحو السيارات الكهربائية المحلية في الصين.",
+    "bodyParagraphsAr": [
+      "تشهد سوق السيارات الفاخرة تحولات جذرية، حيث سجلت شركات مثل بي إم دبليو ومرسيدس-بنز وأودي وبورش انكماشاً في المبيعات العالمية خلال النصف الأول من عام 2026، وكانت الخسائر الأكبر في السوق الصيني الذي تحول نحو السيارات الكهربائية المحلية المزودة ببرمجيات متقدمة.",
+      "على الجانب الآخر، تواصل العلامة الكورية جينيسيس تحقيق نجاحات ملحوظة ونمو مستمر، حيث سجلت زيادة بنسبة 10% في مبيعاتها بالولايات المتحدة خلال عام 2025 لتصل إلى 82,331 وحدة، مع استمرار الزخم في النصف الأول من عام 2026 وارتفاع المبيعات بنسبة 5%.",
+      "وسعت جينيسيس شبكة وكلائها ومراكزها المستقلة لتصل إلى نحو 84 مرفق بيع بالتجزئة بحلول فبراير 2026، وتستهدف التوسع في أكثر من 40 سوقاً عالمياً وتحقيق مبيعات بقيمة 350,000 وحدة بحلول عام 2030، مع افتتاح أولى وكالاتها المخصصة في المملكة المتحدة وهولندا.",
+      "يعتمد نجاح تجربة جينيسيس على فلسفة 'سون-نيم' الكورية التي تركز على ضيافة الضيوف المميزين وتصميم صالات عرض مفتوحة ودافئة، إلى جانب الكشف عن طرازات وتصاميم مستقبلية مثل ماغما جي تي ونيولون لتعزيز حضورها في قطاع الأداء العالي."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "انكماش مبيعات العلامات الألمانية الفاخرة عالمياً وفي الصين",
+      "نمو متواصل لمبيعات جينيسيس في أمريكا وتوسعها الأوروبي",
+      "اعتماد جينيسيس على فلسفة ضيافة فريدة وفئات أداء جديدة"
+    ],
+    "keyMetrics": [
+      "10% نمو",
+      "82,331 وحدة",
+      "350,000 وحدة"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 14,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "south_korea"
+    ],
+    "countryCode": "KR",
+    "countryAr": "كوريا الجنوبية",
+    "brandIds": [
+      "genesis"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/genesis-gv90.png",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/di26-000473829-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/800-gv60magma-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/12/2023-genesis-g80k.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/06/genesis-magma-x-convertible-titanium-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/original-6053-g70prestigegraphite71-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026-genesis-gv80-2-7.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/genesis-gv90.png",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/di26-000473829-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/800-gv60magma-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/12/2023-genesis-g80k.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/06/genesis-magma-x-convertible-titanium-2.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/original-6053-g70prestigegraphite71-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026-genesis-gv80-2-7.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/genesis-the-rise-while-german-manufacturers-struggle/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2027-01-01T01:05:17+00:00",
+    "fetchedAt": "2027-01-01T02:44:25.461094+00:00",
+    "extraSources": []
+  },
+  {
     "id": "edaf0cc2c6df0942",
     "titleAr": "مقارنة شاملة بين BMW الفئة الثالثة والخامسة: فارق الـ 11,000 دولار وأكثر",
     "titleOriginal": "BMW 3 Series vs 5 Series: The $11,000 Difference Is Even Bigger Than You Think",
@@ -5323,123 +5467,5 @@
     "galleryImages": [],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:27:18.248417+00:00"
-  },
-  {
-    "id": "6b88f5b03a62c480",
-    "titleAr": "نيسان سيلفيا تعود للحياة كأيقونة اختبارية باسم ARCA",
-    "titleOriginal": "نيسان سيلفيا تعود للحياة كسيارة عصرية اختبارية من إبداع طلاب الشركة",
-    "summaryAr": "كشف طلاب كلية نيسان التقنية في اليابان عن سيارة اختبارية رياضية تحمل اسم ARCA وتستلوح إرث طراز سيلفيا الكلاسيكي.",
-    "aiSummaryAr": "المشروع الطلابي يستند إلى منصة نيسان Z الحالية ويستعين بمكونات من طرازات مختلفة تمهيداً لعودة محتملة لاسم سيلفيا إلى الأسواق.",
-    "whatsNewAr": [
-      "الكشف عن سيارة نيسان ARCA الاختبارية من إبداع الطلاب",
-      "الاستعانة بهندسة نيسان Z ومكونات من أريا وتيدا",
-      "الاستعداد لعرض السيارة في معرض طوكيو للسيارات المعدلة 2027"
-    ],
-    "keyMetrics": [
-      "15-17 يناير 2027"
-    ],
-    "categoryId": "new_cars",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 46,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "nissan"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/Nissan-ARCA-Built-by-Nissan-Coll-2-1-scaled.webp?v=20261016",
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/Nissan-ARCA-Built-by-Nissan-Coll-2-1-scaled.webp?v=20261016"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d9%86%d9%8a%d8%b3%d8%a7%d9%86-%d8%b3%d9%8a%d9%84%d9%81%d9%8a%d8%a7/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T11:13:13+00:00",
-    "fetchedAt": "2026-12-30T14:34:49.147198+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "في خطوة تعيد إشعال حماس عشاق السيارات الرياضية، كشفت مجموعة من طلاب كلية نيسان التقنية في اليابان عن مشروع جديد يعيد تصور طراز سيلفيا الشهير بلغة تصميمية عصرية، مستندين في ذلك إلى الجيل الحالي من نيسان Z.",
-      "يحمل هذا المشروع اسم ARCA، وهي كلمة لاتينية تشير إلى وعاء لحفظ الكنوز تعبيراً عن الذكريات التي يمثله هذا العمل للطلاب المشاركين في تطويره ضمن برنامج صيانة وتعديل السيارات بالسنة الرابعة.",
-      "احتفظ الطلاب بالهندسة الأساسية لنيسان Z التي تعتمد على محرك أمامي ونظام دفع خلفي، مع إعادة تصميم الهيكل الخارجي بخطوط حادة وزوايا تستوحي ملامح سيلفيا الكلاسيكية، إلى جانب استخدام مصابيح أمامية من نيسان أريا وبعض ألواح هيكل نيسان تيدا.",
-      "تتمتع المقصورة الداخلية بطابع فاخر يظهر في التطريزات المتباينة والمواد الناعمة الشبيهة بالمخمل، حيث استهدف الطلاب تقديم فئة Touring الفاخرة، ومن المقرر عرض السيارة رسمياً في معرض طوكيو للسيارات المعدلة بين 15 و17 يناير 2027.",
-      "رغم أن مشروع ARCA لا يرتبط بخطط نيسان الإنتاجية بشكل رسمي، فإن احتمالية عودة سيلفيا أصبحت أقرب في ظل توجه الشركة لتوسيع تشكيلتها الرياضية وإحياء أسمائها التاريخية مثل سكايلاين وإكستيرا."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:18.248420+00:00"
-  },
-  {
-    "id": "d3543744ab8cc136",
-    "titleAr": "بورش تخطط لإحياء طراز 930 الأيقوني بتصميم ذيل الحوت وناقل حركة يدوي PDK",
-    "titleOriginal": "Porsche May Build A Modern 930 'Whaletail' With A PDK Manual: Report",
-    "summaryAr": "تخطط بورش لإطلاق نسخة اختبارية حديثة مستوحاة من طراز 930 توربو التاريخي مع ناقل حركة يدوي مبتكر.",
-    "aiSummaryAr": "التقرير يوضح توجه بورش نحو توفير نظام نقل حركة مزدوج القابض مع وضعية يدوية محاكاة لطرازاتها المقبلة.",
-    "whatsNewAr": [
-      "التحضير لنسخة حديثة مستوحاة من بورش 930 توربو",
-      "تطوير ناقل حركة PDK M/T بمحاكاة يدوية",
-      "خطط لطراز 911 توربو تورينغ وتحديثات GT3 RS"
-    ],
-    "keyMetrics": [
-      "1,974 وحدة",
-      "3.6 لتر",
-      "641 حصاناً"
-    ],
-    "categoryId": "supercars",
-    "reportType": "leak",
-    "stage": "leak",
-    "tier": "A",
-    "importanceScore": 8,
-    "priorityScore": 32,
-    "regionIds": [
-      "world",
-      "europe",
-      "usa",
-      "germany"
-    ],
-    "countryCode": "DE",
-    "countryAr": "ألمانيا",
-    "brandIds": [
-      "porsche"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.carscoops.com/img/gallery/porsche-may-build-a-modern-930-whaletail-with-a-pdk-manual-report/l-intro-1798613333.jpg",
-    "galleryUrls": [
-      "https://www.carscoops.com/img/gallery/porsche-may-build-a-modern-930-whaletail-with-a-pdk-manual-report/l-intro-1798613333.jpg"
-    ],
-    "sourceName": "Carscoops",
-    "sourceUrl": "https://www.carscoops.com/2359708/porsche-modern-930-whaletail-pdk-manual/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T11:00:00+00:00",
-    "fetchedAt": "2026-12-30T14:34:49.147771+00:00",
-    "extraSources": [],
-    "bodyParagraphsAr": [
-      "تستعد عائلة بورش 911 لاستقبال إضافات جديدة ومثيرة تشمل تفسيراً عصرياً لطراز 930 توربو الشهير بتصميم ذيل الحوت، مع خطط لإنتاج عدد محدودة يبلغ 1,974 وحدة احتفاءً بسنة الكشف عن السيارة الأصلية.",
-      "من المتوقع أن تستمد السيارة طاقتها من محرك توربو سداسي الأسطوانات سعة 3.6 لتر لتتوسط الفئة بين كاريرا GTS وتوربو S، مع تزويدها بتعديلات خارجية مميزة تشمل الرفارف والعجلات وخيارات الألوان.",
-      "تتمثل أبرز الابتكارات في الاعتماد على ناقل الحركة الجديد PDK M/T الذي يمنح السائق وضعية يدوية محاكاة مع دواسة قابض وذع نقل تقليدي، وهو مطور خصيصاً للتعامل مع قيود المنظومات الهجينة.",
-      "تتضمن خطط بورش المستقبلية إطلاق نسخة توربو تورينغ بدفع خلفي في عام 2027، إلى جانب تحديثات جذرية مرتقبة لسيارة GT3 RS بالانتقال إلى المحركات المزودة بشاحن توربيني بقوة تصل إلى 641 حصاناً.",
-      "سيقترن المحرك الجديد المطور بمعايير متقدمة بنظام إشعال غرفة مسبقة مزدوج الشراسة وقدرة بلوغ سرعة دوران قصوى تصل إلى 8,500 دورة في الدقيقة مع تحسينات شاملة على الديناميكا الهوائية والتعليق."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "galleryImages": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:59.059778+00:00"
   }
 ]

@@ -1,13 +1,13 @@
 {
-  "runAt": "2026-12-31T02:54:28.410979+00:00",
-  "added": 66,
+  "runAt": "2027-01-01T02:44:40.454500+00:00",
+  "added": 5,
   "remainingCandidates": 0,
-  "dupesSkipped": 163,
-  "excluded": 13,
-  "multiImageAdded": 39,
-  "avgImagesBatch": 2.68,
-  "totalArchived": 211,
-  "activeBrands": 49,
+  "dupesSkipped": 244,
+  "excluded": 6,
+  "multiImageAdded": 2,
+  "avgImagesBatch": 2.8,
+  "totalArchived": 250,
+  "activeBrands": 46,
   "totalBrands": 78,
   "blockedSources": [
     "عرب جي تي (ERR)"
