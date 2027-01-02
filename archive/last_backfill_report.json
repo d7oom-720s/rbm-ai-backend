@@ -1,12 +1,12 @@
 {
-  "runAt": "2027-01-01T02:44:40.454500+00:00",
-  "added": 5,
+  "runAt": "2027-01-02T02:37:47.614299+00:00",
+  "added": 4,
   "remainingCandidates": 0,
-  "dupesSkipped": 244,
-  "excluded": 6,
+  "dupesSkipped": 249,
+  "excluded": 2,
   "multiImageAdded": 2,
-  "avgImagesBatch": 2.8,
-  "totalArchived": 250,
+  "avgImagesBatch": 3.5,
+  "totalArchived": 278,
   "activeBrands": 46,
   "totalBrands": 78,
   "blockedSources": [

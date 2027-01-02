@@ -1,5 +1,306 @@
 [
   {
+    "id": "e72c80b0f426cf70",
+    "titleAr": "شيري ستوكمان الهجينة بقدرة 469 حصانًا تواجه تحديات في الحمولة أمام فورد رينجرز وتويوتا هايلكس",
+    "titleOriginal": "China's 469-HP Diesel Hybrid Pickup Still Can't Beat The Ford Ranger And Toyota Hilux In One Key Department",
+    "summaryAr": "تستعد شيري الصينية لدخول سوق الشاحنات في أستراليا بشاحنة ستوكمان الهجينة بالقابس، لكنها تواجه تحديات في سعة الحمولة مقارنة بالمنافسين.",
+    "aiSummaryAr": "تعتمد شيري ستوكمان على محرك ديزل هجيني بقوة 469 حصانًا وعزم دوران 590 رطل-قدم، لكن وزن النظام الهجيني يحد من قدرتها الاستيعابية مقارنة بفورد رينجرز وتويوتا هايلكس.",
+    "bodyParagraphsAr": [
+      "تعتبر الشاحنات قطاعًا ضخمًا في الولايات المتحدة، بينما تحظى بشعبية هائلة في أستراليا أيضًا؛ حيث كانت فورد رينجر السيارة الأكثر مبيعًا هناك في عام 2025 بتسجيل 56,555 تسليمًا، بينما احتلت تويوتا هايلكس المركز الثالث بتحقيق 51,297 وحدة.",
+      "تستعد شركة شيري الصينية الآن لإدخال طراز ستوكمان إلى سوق الشاحنات التنافسي بشدة في أستراليا، وتعتمد الشاحنة على مجموعة قوة هجينة فريدة تتكون من محرك ديزل توربيني هجيني بالقابس يمكنه دفع السيارة ميكانيكيًا والعمل كمولد للبطارية في الوقت ذاته.",
+      "ظهرت ستوكمان في الأصل كنموذج عرضته علامة ريلي التابعة لشيري في معرض تشنغدو للسيارات 2025، واستعرضتها الشركة للصحافة الأسترالية أوائل عام 2026 بهدف إنتاج نسخة تجارية قبل نهاية العام، إلا أن الخطط تأجلت لتستهدف شيري طرحها للبيع في فبراير 2027.",
+      "تجمع شيري ستوكمان بين محرك ديزل توربيني رباعي الأسطوانات سعة 2.5 لتر ومحرك كهربائي لتوليد قوة إجمالية تبلغ 469 حصانًا وعزم دوران يبلغ 590 رطل-قدم، مع مدى كهربائي مقدر بنحو 60 ميلًا (96 كيلومترًا) في اختبار WLTC.",
+      "تأ حصرياً بناقل حركة هجيني مخصص 4DHT من أربعة سرعات، مع نظام دفع رباعي يضم أوضاع 4H و4L والدفع الرباعي الذكي، وأقفال تفاضلية أمامية ومركزية وخلفية، بالإضافة إلى سبعة أوضاع قيادة تشمل الاقتصادي والعادي والرياضي والثلجي والطيني والرملي والصخري.",
+      "رغم القوة الهائلة التي تجعلها الأقوى على الورق في الفئة، تواجه شيري تحديًا حقيقيًا في سعة الحمولة التي تبلغ حالياً نحو 1,687 رطلاً، وهو ما يقل عن منافسيها مثل فورد رينجر التي توفر حمولة تتراوح بين 2,416 و3,135 رطلاً، مما دفع شيري لمواصلة العمل مع الفريق الأسترالي لتحسين هذا الجانب."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "محرك ديزل توربيني هجيني بالقابس بقوة إجمالية 469 حصانًا وعزم 590 رطل-قدم.",
+      "ناقل حركة هجيني مخصص من أربعة سرعات مع نظام دفع رباعي متطور وأقفال تفاضلية.",
+      "سعة حمولة حالية تبلغ 1,687 رطلاً بينما تعمل الشركة على تحسينها لتنافس الفئات المتاحة في السوق الأسترالي."
+    ],
+    "keyMetrics": [
+      "469 hp",
+      "590 lb-ft",
+      "60 ميل مدى"
+    ],
+    "specsTable": [
+      {
+        "label": "Engine",
+        "value": "2.5-Liter Four-Cylinder Turbodiesel Plug-In Hybrid"
+      },
+      {
+        "label": "Max Combined System Power",
+        "value": "469 hp"
+      },
+      {
+        "label": "Max Combined System Torque",
+        "value": "590 lb-ft"
+      },
+      {
+        "label": "Transmission",
+        "value": "Four-Speed Dedicated Hybrid Transmission (4DHT)"
+      },
+      {
+        "label": "Drivetrain",
+        "value": "Four-Wheel Drive"
+      },
+      {
+        "label": "4WD Drive Modes",
+        "value": "4H, 4L, Intelligent 4WD"
+      },
+      {
+        "label": "Battery",
+        "value": "Lithium Iron Phosphate (LFP)"
+      },
+      {
+        "label": "Battery Capacity",
+        "value": "34 kilowatt-hours"
+      }
+    ],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 21,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "AU",
+    "countryAr": "أستراليا",
+    "brandIds": [
+      "chery"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "toyota-hilux"
+    ],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-08.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-02.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-03.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-01.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-04.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-06.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-07.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-08.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-02.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-03.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-01.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-04.jpg?q=49&fit=contain&w=1920&h=1080&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-06.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/chery-stockman-07.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/chery-stockman-phev-diesel-pickup-comparison-ford-ranger-toyota-hilux/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2027-01-02T02:01:17+00:00",
+    "fetchedAt": "2027-01-02T02:37:47.569470+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "5bd729f9c4ef46f9",
+    "titleAr": "منافسة شرسة في سوق الدفع الرباعي: كيا سيلتوس تتفوق سعرياً على المنافسين",
+    "titleOriginal": "The Seltos Undercuts The Standard-AWD Crosstrek: 8 Small SUVs Ranked By AWD Entry Price",
+    "summaryAr": "يستعرض قطاع السيارات الرياضية متعددة الاستخدامات صغيرة الحجم خيارات متعددة بنظام الدفع الرباعي، حيث تتنافس طرازات مثل كيا سيلتوس ونتفولكس فاجن تاوس وهوندا HR-V لتقديم أفضل قيمة سعرية.",
+    "aiSummaryAr": "تقدم فئة السيارات الرياضية صغيرة الحجم خيارات متعددة للدفع الرباعي بأسعار متقاربة، مع خيارات محركات متنوعة بين الشاحن توربيني والتنفس الطبيعي.",
+    "bodyParagraphsAr": [
+      "يبحث عشاق السيارات الرياضية صغيرة الحجم المجهزة بأنظمة الدفع الرباعي في السوق الأمريكي عن خيارات عملية تنافسية، وغالباً ما يتجه الاتمام نحو سوبارو كروستريك بفضل شهرتها في توفير الدفع الرباعي القياسي، إلا أن هناك خيارات أخرى أقل سعراً مثل كيا سيلتوس لعام 2027.",
+      "يشهد هذا القطاع تنافسية شديدة وفوارق سعرية ضئيلة بين العلامات المختلفة، حيث تبرز سيارة فولكس فاجن تاوس كمنافس قوي في فئة الدفع الرباعي؛ إذ يبلغ سعر طراز S الأساسي 26,500 دولار للدفع الأمامي، بينما يتطلب الحصول على نظام الدفع الرباعي 4Motion دفع 1,700 دولار إضافية.",
+      "تعتمد فولكس فاجن تاوس في منظومتها الحركية على محرك رباعي الأسطوانات سعة 1.5 لتراً مزود بشاحن توربيني يولد قوة 174 حصاناً، متصلاً بناقل حركة أوتوماتيكي تقليدي من ثماني سرعات، مبتعدة بذلك عن ناقل الحركة المتغير باستمرار CVT الذي تفضله بعض المنافسات الآسيوية.",
+      "من جانبها، تطرح هوندا طراز HR-V LX لعام 2027 بسعر تبدأ من 26,600 دولار لنظام الدفع الأمامي، مع إمكانية إضافة نظام الدفع الرباعي مقابل 1,500 دولار إضافية على الفئة الأساسية دون الحاجة للترقية إلى فئات أعلى تجهيزاً.",
+      "تعتمد هوندا HR-V على محرك سعة 2.0 لتراً بالتنفس الطبيعي ينتج 158 حصاناً مرتبط بناقل حركة CVT، مع تحقيق كفاءة استهلاك وقود متقاربة جداً بين نسختي الدفع الأمامي والرباعي وفقاً لتقديرات وكالة حماية البيئة الأمريكية."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "فولكس فاجن تاوس تقدم خيار الدفع الرباعي بسعر إضافي 1,700 دولار للفئة الأساسية.",
+      "هوندا HR-V تعتمد على محرك سعة 2.0 لتر بقوة 158 حصاناً مع ناقل حركة CVT.",
+      "فوارق سعرية ضئيلة وتنافسية عالية بين سيارات الدفع الرباعي صغيرة الحجم."
+    ],
+    "keyMetrics": [
+      "174 حصان",
+      "158 حصان",
+      "26,500 دولار"
+    ],
+    "specsTable": [
+      {
+        "label": "Engine",
+        "value": "1.5-liter turbocharged inline-four"
+      },
+      {
+        "label": "Transmission",
+        "value": "Eight-speed automatic"
+      },
+      {
+        "label": "Drivetrain",
+        "value": "AWD"
+      },
+      {
+        "label": "Power (hp)",
+        "value": "174"
+      },
+      {
+        "label": "Torque (lb-ft)",
+        "value": "184"
+      }
+    ],
+    "categoryId": "prices",
+    "reportType": "news",
+    "stage": "pricing",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 34,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/859a2299-1-1.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/cropped-original-18474-240728vw01taosextmjr09031v2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/cropped-original-18469-240728vw01taosextmjr0739v2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/cropped-original-18456-240728vw01taosinterior0696v2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2025-volkswagen-taos-steering-wheel-and-instrument-gauge.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2025-volkswagen-taos-rear-seats.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/2026-honda-hr-v-3rd-gen-rv3_4_5_6-facelift-18.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/859a2299-1-1.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/cropped-original-18474-240728vw01taosextmjr09031v2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/cropped-original-18469-240728vw01taosextmjr0739v2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/cropped-original-18456-240728vw01taosinterior0696v2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2025-volkswagen-taos-steering-wheel-and-instrument-gauge.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2025-volkswagen-taos-rear-seats.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/2026-honda-hr-v-3rd-gen-rv3_4_5_6-facelift-18.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/small-all-wheel-drive-suvs-ranked-by-entry-price/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2027-01-02T01:07:17+00:00",
+    "fetchedAt": "2027-01-02T02:37:39.022034+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "f7e0736ac0378926",
+    "titleAr": "إنكور S1: تحفة لوتس إسبريت المعدلة بمظهر كلاسيكي وقوة مذهلة",
+    "titleOriginal": "Encor S1 driven: Lotus Esprit restomod blends late V8 with sharp early design",
+    "summaryAr": "كشفت شركة إنكور البريطانية عن طراز S1 المعدل المستند إلى لوتس إسبريت V8، والذي يجمع بين التصميم الكلاسيكي الأيقوني وهيكل متطور من أداء ألياف الكربون وخفة الوزن.",
+    "aiSummaryAr": "تقدم إنكور إس 1 نسخة مطورة كلياً من لوتس إسبريت V8 بوزن أخف وقوة تصل إلى 400 حصان مع تعديلات هندسية شاملة للمحرك والهيكل.",
+    "bodyParagraphsAr": [
+      "تخضع سيارة لوتس إسبريت V8 لتعديلات جذرية وشاملة على يد شركة إنكور البريطانية المقيمة في تشيلمسفورد، والتي تخطط لإنتاج 50 نسخة فقط من طراز Series 1. تبدأ العملية بتجريد سيارة إسبريت V8 تماماً من هيكلها المصنوع من الألياف الزجاجية واستبداله بقوقعة جديدة متطورة بالكامل من ألياف الكربون تتألف من أربعة أجزاء رئيسية تشمل السقف والجوانب والأرضية.",
+      "يتميز الهيكل الجديد بوزن يبلغ 80 كيلوجراماً فقط مع توفير صلابة هيكلية عالية ومقاطع مجوفة تعمل بمثابة قفص حماية من انقلاب السيارة، متجاوزة بذلك التصميم الأصلي الذي اعتمد على الخشب الرققي في الحاجز الفاصل بين المقصورة وحجرة المحرك. بفضل هذه التعديلات المتقدمة، تأتي سيارة إنكور S1 أخف وزناً وأسرع وأكثر صلابة مقارنة بالنسخة الأصلية.",
+      "تأتي السيارة ثمرة تعاون بين إنكور وشقيقتها سكاي شيبس أوتوموتيف، وتتوفر خدمة التعديل بسعر يبدأ من 430,000 جنيه إسترليني بخلاف الخيارات الإضافية. يحظى الهيكل الأساسي للسيارة بعمليات تنظيف وطلاء سيراميكي لتعزيز صلابته، بينما تم الاحتفاظ بمعظم مكونات نظام التعليق مع تعديل زوايا العجلات وزيادة زاوية الخروع لتحسين استجابة التوجيه والمرونة.",
+      "يبلغ وزن النموذج الأولي نحو 1107 كيلوجراماً فقط مع الوقود، وركّز المهندسون على ضبط نوابض إيباخ وممتصات الصدمات من بيلشتاين لتوفير ديناميكيات قيادة قريبة من طراز سبورت 350 الأصلي والموجه لعشاق الأداء الرياضي. كما تم الحفاظ على نظام التوجيه القياسي لضمان الشعور الأصيل بالتوجيه، مع تزويد السيارة بعجلات مقاس 17 بوصة للأمام و18 بوصة للخلف وإطارات بريجستون بوتينزا.",
+      "شهد محرك السيارة زيادة في القوة الحصانية لتصل إلى 400 حصان مقارنة بـ 375 حصاناً في النسخة الأصلية، وذلك بفضل تحسين نظام التبريد والمبرد الهوائي وتعديل تدفق الهواء للسيطرة على درجات الحرارة. كما زودت بمكابس مطورة حديثاً، وشواحن توربينية متطورة، وناقل حركة يدوي بخطوط نقل داخلية من كوايف مع ترس تفاضلي محدود الانزلاق لم يكن متوفراً في إسبريت V8 الأصلية."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "هيكل كامل من ألياف الكربون يزن 80 كجم ويوفر صلابة هيكلية فائقة.",
+      "رفع قوة المحرك إلى 400 حصان مع منظومة تبريد محسنة بالكامل.",
+      "وزن إجمالي يبلغ 1107 كجم مع ترقية نظام التعليق وعلبة السرعة."
+    ],
+    "keyMetrics": [
+      "400 حصان",
+      "1107 كجم",
+      "430,000 جنيه إسترليني"
+    ],
+    "specsTable": [
+      {
+        "label": "Price",
+        "value": "£430,000 plus donor car"
+      },
+      {
+        "label": "Engine",
+        "value": "V8, 3506cc, twin-turbocharged, petrol"
+      },
+      {
+        "label": "Power",
+        "value": "400bhp at 6200rpm"
+      },
+      {
+        "label": "Torque",
+        "value": "350lb ft at 5000rpm"
+      },
+      {
+        "label": "Transmission",
+        "value": "5-spd manual, RWD"
+      },
+      {
+        "label": "Kerb weight",
+        "value": "1130kg (est)"
+      },
+      {
+        "label": "0-62mph",
+        "value": "4.0sec"
+      },
+      {
+        "label": "Top speed",
+        "value": "175mph"
+      },
+      {
+        "label": "Economy",
+        "value": "20mpg (est)"
+      },
+      {
+        "label": "CO2, tax band",
+        "value": "366g/km, 37%"
+      },
+      {
+        "label": "Rivals",
+        "value": "Alfaholics GTA-R , Theon 911"
+      }
+    ],
+    "categoryId": "tuning",
+    "reportType": "tuning",
+    "stage": "reveal",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 58,
+    "regionIds": [
+      "world",
+      "europe",
+      "uk"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا",
+    "brandIds": [
+      "lotus"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": null,
+    "galleryImages": [],
+    "galleryUrls": [],
+    "sourceName": "Autocar",
+    "sourceUrl": "https://www.autocar.co.uk/car-news/new-cars/encor-s1-driven-lotus-esprit-restomod-blends-late-v8-sharp-early-design",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "isBackfill": true,
+    "publishedAt": "2027-01-02T00:01:00+00:00",
+    "fetchedAt": "2027-01-02T02:37:39.021498+00:00",
+    "extraSources": []
+  },
+  {
     "id": "c453639fb2fd9f5d",
     "titleAr": "أبرز شاحنات البيك أب بمحركات في 6 لعام 2027: القوة والقدرة بلا منافس",
     "titleOriginal": "Best V6 Pickup Trucks For 2027 | Top V6 Trucks | 2027 Ratings",
@@ -5511,307 +5812,5 @@
     "extraSources": [],
     "auditedVersion": 2,
     "auditedAt": "2027-01-01T04:30:03.941295+00:00"
-  },
-  {
-    "id": "89b228c9892cbb75",
-    "titleAr": "مازدا CX-70 بمحركها سداسي الأسطوانات تتحدى عمالقة ألمانيا بأسعار تنافسية",
-    "titleOriginal": "Mazda's $40K Inline-Six Crossover Embarrasses Its Downsized BMW And Mercedes Rivals",
-    "summaryAr": "تتألق مازدا CX-70 بمحركها الـ 3.3 لتر ذي الست أسطوانات في خط مستقيم، متفوقة على منافسيها الألمان الصغار من بي إم دبليو ومرسيدس-بنز بسعر يبدأ من نحو 42,250 دولاراً.",
-    "aiSummaryAr": "تسلط هذه المقالة الضوء على استراتيجية مازدا للتحول نحو الفخامة عبر تقديم محرك سداسي الأسطوانات في CX-70 بقيمة تنافسية تفوق سيارات الفئات الأصغر من المنافسين الألمان.",
-    "bodyParagraphsAr": [
-      "تحولت مازدا من التركيز على السيارات الاقتصادية إلى دخول سوق الفخامة مستفيدة من لغة تصميم Kodo الجذابة ومحركاتها المبتكرة سداسية الأسطوانات، بهدف منافسة علامات مثل BMW ومرسيدس-بنز وبأسعار أقل لتصبح بطلة الجمهور.",
-      "في هندسة السيارات الفاخرة، يضمن عدد الأسطوانات الأكبر سلاسة أكبر في التشغيل، حيث تقل الفترات الفاصلة بين عمليات الاحتراق لتوليد عزم دوران أفضل على دورات محرك منخفضة وتقليل الاهتزازات. ولتحقيق هذه الغاية، قدمت مازدا محرك Skyactiv-G سعة 3.3 لترات في عام 2022 لتجهيز طرازات SUV، ووصل مؤخراً إلى CX-70 كاملة.",
-      "تقدم مازدا CX-70 طرازاً أساسياً بمحرك توربيني سعة 3.3 لترات يولد 280 حصاناً و332 رطل-قدم من عزم الدوران، بينما يولد طراز S المزود بشاحن توربيني معدل قوة 340 حصاناً و369 رطل-قدم من عزم الدوران.",
-      "يبدأ سعر طراز Preferred الأساسي من 42,250 دولاراً، وهو ما يضعها في منافسة مباشرة من حيث السعر مع سيارات أصغر حجماً مثل BMW X1 xDrive 28i ومرسيدس-بنز GLA 250 4MATIC التي تقتصر على محركات رباعية الأسطوانات وأقل قوة ورقي مقارنة بمحرك مازدا السداسي."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "إطلاق محرك Skyactiv-G سعة 3.3 لترات بست أسطوانات في خط مستقيم.",
-      "تقديم طراز CX-70 المخصص لمنافسة الفئات الفاخرة الألمانية.",
-      "تسعير تنافسي يبدأ من 42,250 دولاراً لطراز Preferred الأساسي."
-    ],
-    "keyMetrics": [
-      "3.3L",
-      "280 hp",
-      "340 hp"
-    ],
-    "specsTable": [
-      {
-        "label": "Engine",
-        "value": "3.3L turbocharged I6"
-      },
-      {
-        "label": "Transmission",
-        "value": "8-Speed Auto"
-      },
-      {
-        "label": "Power",
-        "value": "280-340 hp"
-      },
-      {
-        "label": "Torque",
-        "value": "332-369 lb-ft"
-      },
-      {
-        "label": "0-60 mph",
-        "value": "6.3-7.0 seconds"
-      },
-      {
-        "label": "Base MSRP",
-        "value": "$42,750"
-      },
-      {
-        "label": "Model",
-        "value": "2026 BMW X1 xDrive 28i"
-      }
-    ],
-    "categoryId": "new_cars",
-    "reportType": "official",
-    "stage": "pricing",
-    "tier": "B",
-    "importanceScore": 8,
-    "priorityScore": 32,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "japan"
-    ],
-    "countryCode": "JP",
-    "countryAr": "اليابان",
-    "brandIds": [
-      "mazda"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026_cx-70_08-1.jpg",
-    "galleryImages": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/10/2026-mazda-cx-70.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/mazda-cx-90-inline-six-engine-bay.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/_34a2162-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2025-bmw-x1-m35i-action-4.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/cropped-cx70-4.JPG?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/cropped-2025_cx-70_16.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2026_cx-70_08-1.jpg",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/10/2026-mazda-cx-70.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/mazda-cx-90-inline-six-engine-bay.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/_34a2162-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2025-bmw-x1-m35i-action-4.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/cropped-cx70-4.JPG?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/cropped-2025_cx-70_16.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/mazda-cx70-inline-six-embarrasses-downsized-bmw-mercedes-rivals/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T01:09:18+00:00",
-    "fetchedAt": "2026-12-31T03:45:38.641631+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:10.645521+00:00"
-  },
-  {
-    "id": "4266cb2f43f3bf4e",
-    "titleAr": "تعديل السيارات في السعودية: متى ترفع قيمة مركبتك ومتى تخفض سعرها؟",
-    "titleOriginal": "هل تستحق السيارة المعدلة سعرًا أعلى أم أقل عند إعادة بيعها؟",
-    "summaryAr": "استعراض تأثير التعديلات على قيمة السيارات المستعملة في السوق السعودي، ومتى تصبح ميزة تنافسية أو سبباً لتخفيض السعر.",
-    "aiSummaryAr": "تحليل شامل من مؤسسة Kelley Blue Book يوضح الفارق بين التعديلات التي يتقبلها المشترون كمنظومات التعليق المحترفة، وتلك التي تثير الشكوك حول عمر المحرك.",
-    "bodyParagraphsAr": [
-      "ينفق بعض عشاق السيارات في السعودية آلاف الريالات على تعديل سياراتهم، سواء بهدف تعزيز أداء المحرك، أو تحسين قدراتها على الطرق الوعرة، أو منحها مظهرًا رياضيًا يعكس ذوقهم الشخصي، لكن عند اتخاذ قرار البيع، قد لا تكون هذه التعديلات استثمارًا ناجحًا بالضرورة.",
-      "فبينما يرى مالك السيارة أن التجهيزات الإضافية ترفع من قيمتها، قد ينظر إليها المشتري باعتبارها مصدرًا محتملًا للأعطال أو مؤشرًا على تعرض السيارة لاستخدام شاق، خاصة عندما يتعلق الأمر بتعديلات المحرك ومنظومة الدفع. وفي المقابل، توجد تعديلات تحظى بطلب بين فئات معينة مثل مهتمبي رحلات البر والسيارات الرياضية.",
-      "وفقًا لمؤسسة Kelley Blue Book المتخصصة في تقييم السيارات المستعملة، فإن بعض التجهيزات المضافة لا تتمتع بقيمة سوقية ثابتة يمكن احتسابها عند التسعير، نظرًا لتفاوت جودتها واختلاف تفضيلات المشترين، كما أن المبالغة في تخصيص السيارة قد تقلص دائرة المشترين المحتملين.",
-      "تكتسب التعديلات قيمة إضافية عندما تقدم فائدة عملية يحتاج إليها المشتري دون المساس بسلامة السيارة، مثل أنظمة التعليق المناسبة للطرق الوعرة، صفائح الحماية السفلية، الثلاجات، والبطاريات الإضافية المجهزة بأنظمة حماية، شريطة أن تكون من علامات موثوقة ومثبتة باحترافية.",
-      "على الجانب الآخر، قد تتحول تعديلات إعادة برمجة المحرك أو تركيب شاحن توربيني إضافي إلى نقطة ضعف تقلق المشتري بشأن العمر الافتراضي للمكونات الميكانيكية وتكاليف الصيانة، إلى جانب تأثير الألوان غير التقليدية والزوائد الخارجية التي قد تخفض عروض المعارض بسبب محدودية الطلب."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "تحديد نوعية التعديلات التي يتقبلها السوق السعودي",
-      "رأي مؤسسة Kelley Blue Book في تسعير المستعمل المعدل",
-      "أثر التعديلات الميكانيكية على قيمة إعادة البيع"
-    ],
-    "keyMetrics": [],
-    "specsTable": [
-      {
-        "label": "نوع التعديل",
-        "value": "التأثير المحتمل على السعر"
-      },
-      {
-        "label": "أفلام حماية الطلاء",
-        "value": "إيجابي عند الحفاظ على الطلاء الأصلي"
-      },
-      {
-        "label": "العزل الحراري النظامي",
-        "value": "إيجابي محدود"
-      },
-      {
-        "label": "تجهيزات التخييم",
-        "value": "إيجابي لدى الجمهور المستهدف"
-      },
-      {
-        "label": "أنظمة التعليق الاحترافية",
-        "value": "يتوقف على طبيعة الاستخدام"
-      },
-      {
-        "label": "تغيير الجنوط",
-        "value": "يتوقف على الجودة والمقاسات"
-      },
-      {
-        "label": "إعادة برمجة المحرك",
-        "value": "قد يكون سلبيًا"
-      },
-      {
-        "label": "تعديل الشاصي",
-        "value": "سلبي محتمل بصورة كبيرة"
-      },
-      {
-        "label": "تعديل التوصيلات الكهربائية عشوائيًا",
-        "value": "سلبي"
-      },
-      {
-        "label": "تغيير نظام العادم بصورة مبالغ فيها",
-        "value": "سلبي لدى شريحة من المشترين"
-      },
-      {
-        "label": "التعديلات الجمالية غير القابلة للإزالة",
-        "value": "قد تقلل فرص البيع"
-      },
-      {
-        "label": "نوع الفحص",
-        "value": "الرسوم"
-      },
-      {
-        "label": "فحص المركبة دون تعديل خاصيتها",
-        "value": "300 ريال"
-      },
-      {
-        "label": "فحص المركبة مع تعديل خاصيتها",
-        "value": "500 ريال"
-      },
-      {
-        "label": "تفاصيل البيع المنفصل",
-        "value": "القيمة"
-      },
-      {
-        "label": "سعر السيارة بعد إعادتها لوضع المصنع",
-        "value": "100,000 ريال"
-      }
-    ],
-    "categoryId": "prices",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 62,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi"
-    ],
-    "countryCode": "SA",
-    "countryAr": "السعودية",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg",
-    "galleryImages": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/Gray-Kia-Sorento-Beneath-the-Blue-Sky.png"
-    ],
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/Gray-Kia-Sorento-Beneath-the-Blue-Sky.png"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d9%87%d9%84-%d8%aa%d8%b3%d8%aa%d8%ad%d9%82-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b9%d8%af%d9%84%d8%a9-%d8%b3%d8%b9%d8%b1%d9%8b%d8%a7-%d8%a3%d8%b9%d9%84%d9%89/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T00:15:16+00:00",
-    "fetchedAt": "2026-12-31T00:39:30.386583+00:00",
-    "extraSources": [
-      {
-        "name": "المربع نت",
-        "url": "https://www.almuraba.net/%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7-6/",
-        "language": "ar"
-      },
-      {
-        "name": "المربع نت",
-        "url": "https://www.almuraba.net/%d9%86%d9%8a%d8%b3%d8%a7%d9%86-%d9%88%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7/",
-        "language": "ar"
-      },
-      {
-        "name": "المربع نت",
-        "url": "https://www.almuraba.net/%d8%ae%d9%84%d9%81%d9%8a%d8%a9-%d9%84%d9%83%d8%b2%d8%b3-lfa/",
-        "language": "ar"
-      },
-      {
-        "name": "المربع نت",
-        "url": "https://www.almuraba.net/%d8%aa%d9%8a%d8%b3%d9%84%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9/",
-        "language": "ar"
-      },
-      {
-        "name": "المربع نت",
-        "url": "https://www.almuraba.net/%d9%83%d9%8a%d8%a7-%d8%b3%d8%a8%d9%88%d8%b1%d8%aa%d8%a7%d8%ac-2027/",
-        "language": "ar"
-      }
-    ],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:12.112994+00:00"
-  },
-  {
-    "id": "b4806764e0f922e0",
-    "titleAr": "أفضل السيارات الهاتشباك المزودة بناقل حركة يدوي لعام 2027",
-    "titleOriginal": "Best Manual Hatchbacks For 2027 | 2027 Ratings",
-    "summaryAr": "استعراض لأبرز سيارات الهاتشباك التي ما زالت تتمسك بناقل الحركة اليدوي في عام 2027 وسط تراجع انتشاره.",
-    "aiSummaryAr": "يسلط المقال الضوء على خيارات ناقل الحركة اليدوي المتبقية في سيارات الهاتشباك الرياضية لعام 2027 رغم تحول الطرازات الشهيرة مثل فولكس فاجن جولف GTI للأوتوماتيك بالكامل.",
-    "bodyParagraphsAr": [
-      "يشهد قطاع السيارات العالمي تراجعاً ملحوظاً في توفر ناقل الحركة اليدوي لصالح النظم الأوتوماتيكية.",
-      "فقدت طرازات شهيرة مثل فولكس فاجن جولف GTI لعام 2027 خيار ناقل الحركة اليدوي التقليدي لتقتصر على الأوتوماتيك.",
-      "تستعرض القائمة السيارات القليلة المتبقية في السوق والتي تمنح عشاق القيادة متعة استخدام عصا التغيير اليدوية.",
-      "يتم تحديث هذه القوائم بانتظام بناءً على تقييمات الأداء والخيارات المتاحة في الأسواق العالمية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 2,
-    "whatsNewAr": [
-      "تراجع ناقل الحركة اليدوي في طرازات 2027",
-      "فولكس فاجن جولف GTI تتخلى عن العلبة اليدوية"
-    ],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "new_cars",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 5,
-    "priorityScore": 4,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "WW",
-    "countryAr": "عالمي",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/02/2023-honda-civic-type-r.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/02/2023-honda-civic-type-r.jpg"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/cars/manual-hatchbacks/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-30T23:00:18+00:00",
-    "fetchedAt": "2026-12-31T00:39:30.387034+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:16.636289+00:00"
   }
 ]
