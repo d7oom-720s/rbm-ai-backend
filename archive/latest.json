@@ -36,17 +36,12 @@
     ],
     "countryCode": "US",
     "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "genesis",
-      "volvo"
-    ],
+    "brandIds": [],
     "tunerIds": [],
     "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/01/2025-bmw-ix.jpg",
+    "imageUrl": null,
     "galleryImages": [],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/01/2025-bmw-ix.jpg"
-    ],
+    "galleryUrls": [],
     "sourceName": "CarBuzz",
     "sourceUrl": "https://carbuzz.com/cars/best-5-seater-suvs/",
     "originalLanguage": "en",
@@ -54,7 +49,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-02T03:30:18+00:00",
     "fetchedAt": "2027-01-02T03:40:00.004840+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:37.605693+00:00"
   },
   {
     "id": "bd0c0b0cc20f3646",
@@ -124,7 +121,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-02T03:04:18+00:00",
     "fetchedAt": "2027-01-02T03:40:00.005030+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:26.046204+00:00"
   },
   {
     "id": "e72c80b0f426cf70",
@@ -232,7 +231,9 @@
     "isBackfill": true,
     "publishedAt": "2027-01-02T02:01:17+00:00",
     "fetchedAt": "2027-01-02T02:37:47.569470+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:26.046219+00:00"
   },
   {
     "id": "5bd729f9c4ef46f9",
@@ -323,97 +324,9 @@
     "isBackfill": true,
     "publishedAt": "2027-01-02T01:07:17+00:00",
     "fetchedAt": "2027-01-02T02:37:39.022034+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "65c9100357035be8",
-    "titleAr": "كيا سيلتوس تتفوق سعرياً على سوبارو كروستريك: مقارنة أسعار الدفع الرباعي لـ 8 سيارات SUV",
-    "titleOriginal": "The Seltos Undercuts The Standard-AWD Crosstrek: 8 Small SUVs Ranked By AWD Entry Price",
-    "summaryAr": "نظرة مقارنة على أقل أسعار الدفع الرباعي لثماني سيارات SUV صغيرة في السوق الأمريكي، مع تصدر كيا سيلتوس لمشهد التنافسية السعرية.",
-    "aiSummaryAr": "تستعرض هذه القراءة خيارات الدفع الرباعي الاقتصادية لفئة سيارات الدفع الرباعي الصغيرة في أمريكا، مسلطة الضوء على خيارات فولكس فاجن تاوس وهوندا إتش آر في.",
-    "bodyParagraphsAr": [
-      "يبحث عشاق السيارات الرياضية متعددة الاستخدامات الصغيرة في السوق الأمريكي عن خيارات تجمع بين الاعتمادية وأنظمة الدفع الرباعي المحكمة. وعلى الرغم من هيمنة سوبارو كروستريك بسمعتها الطويلة في توفير نظام الدفع الرباعي القياسي لمعظم تشكيلتها، إلا أن المنافسين يقدمون بدائل منافسة وأقل ثمناً، من بينها طراز كيا سيلتوس لعام 2027.",
-      "يشهد هذا القطاع من السوق تنافسية شديدة وفوارق سعرية طفيفة بين المنافسين. ولتوضيح هذا التقارب، تسلط هذه القائمة الضوء على ثماني سيارات SUV صغيرة لعام 2027 مع التركيز على أدنى سعر تجزئة مقترح من الشركة المصنعة لأنظمة الدفع الرباعي، باستثناء رسوم الوجهات.",
-      "يمثل فئة الطراز الأساسي لفولكس فاجن تاوس خياراً يتيح للمشترين الاختيار بين منظومات الحركة المختلفة؛ حيث يبدأ طراز الدفع الأمامي من 26,500 دولار، بينما يرتفع السعر بمقدار 1,700 دولار لمن يرغب في الحصول على نظام الدفع الرباعي 4Motion الخاص بالشركة.",
-      "تعتمد فولكس فاجن نهجاً مغايراً لمنافستها عبر استخدام محرك رباعي الأسطوانات سعة 1.5 لتراً مزود بشاحن توربو يولد 174 حصاناً، متصلاً بناقل حركة أوتوماتيكي تقليدي من ثماني سرعات، متخلية عن نواقل الحركة المتغيرة باستمرار المفضلة لدى المنافسين اليابانيين والكوريين.",
-      "من جانبها، تتيح هوندا لعملائها خيار الدفع الرباعي دون فرض الترقية إلى الفئات العليا؛ إذ تبدأ هوندا إتش آر في LX لعام 2027 من 26,600 دولار بالدفع الأمامي، مع إضافة نظام الدفع الرباعي الفوري 1,500 دولار للفاتورة، لتسجل استهلاك وقود متقارب للغاية بين الطرازين."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "استعراض أدنى أسعار الدفع الرباعي لثماني سيارات SUV صغيرة لعام 2027.",
-      "فولكس فاجن تاوس توفر محرك توربو بسعة 1.5 لتر وقوة 174 حصاناً.",
-      "هوندا إتش آر في تضيف نظام الدفع الرباعي الفوري مقابل 1,500 دولار إضافية."
-    ],
-    "keyMetrics": [
-      "174 hp",
-      "$26,500",
-      "$26,600"
-    ],
-    "specsTable": [
-      {
-        "label": "Engine",
-        "value": "1.5-liter turbocharged inline-four"
-      },
-      {
-        "label": "Transmission",
-        "value": "Eight-speed automatic"
-      },
-      {
-        "label": "Drivetrain",
-        "value": "AWD"
-      },
-      {
-        "label": "Power (hp)",
-        "value": "174"
-      },
-      {
-        "label": "Torque (lb-ft)",
-        "value": "184"
-      }
-    ],
-    "categoryId": "prices",
-    "reportType": "news",
-    "stage": "pricing",
-    "tier": "C",
-    "importanceScore": 5,
-    "priorityScore": 32,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/859a2299-1-1.jpg",
-    "galleryImages": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/cropped-original-18474-240728vw01taosextmjr09031v2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/cropped-original-18469-240728vw01taosextmjr0739v2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/cropped-original-18456-240728vw01taosinterior0696v2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2025-volkswagen-taos-steering-wheel-and-instrument-gauge.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2025-volkswagen-taos-rear-seats.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/2026-honda-hr-v-3rd-gen-rv3_4_5_6-facelift-18.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
-    ],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/859a2299-1-1.jpg",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/cropped-original-18474-240728vw01taosextmjr09031v2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/cropped-original-18469-240728vw01taosextmjr0739v2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/cropped-original-18456-240728vw01taosinterior0696v2.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2025-volkswagen-taos-steering-wheel-and-instrument-gauge.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2025-volkswagen-taos-rear-seats.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/2026-honda-hr-v-3rd-gen-rv3_4_5_6-facelift-18.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/small-all-wheel-drive-suvs-ranked-by-entry-price/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2027-01-02T01:07:17+00:00",
-    "fetchedAt": "2027-01-02T03:40:00.004598+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:26.046249+00:00"
   },
   {
     "id": "784867d02c603ab1",
@@ -451,9 +364,7 @@
     ],
     "countryCode": "CN",
     "countryAr": "الصين",
-    "brandIds": [
-      "audi"
-    ],
+    "brandIds": [],
     "tunerIds": [],
     "carIds": [],
     "imageUrl": "https://cdn.motor1.com/images/mgl/1ZPXBW/s3/voyah-taishan-x8-climbs-snow-covered-slope-with-45-degree-gradient.jpg",
@@ -468,7 +379,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-02T01:00:00+00:00",
     "fetchedAt": "2027-01-02T03:40:00.004725+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:37.605709+00:00"
   },
   {
     "id": "f7e0736ac0378926",
@@ -570,63 +483,9 @@
     "isBackfill": true,
     "publishedAt": "2027-01-02T00:01:00+00:00",
     "fetchedAt": "2027-01-02T02:37:39.021498+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "548a1897f9a2eb9f",
-    "titleAr": "استعراض إنكور S1: ريستومود لوتس إسبريت يدمج محرك V8 بتصميم كلاسيكي متطرف",
-    "titleOriginal": "Encor S1 driven: Lotus Esprit restomod blends late V8 with sharp early design",
-    "summaryAr": "تكشف شركة Encor Design عن ريستومود لوتس إسبريت S1 المحدود بـ 50 نسخة، مستندة إلى محرك V8 بقوة 400 حصان وهيكل كربوني بالكامل.",
-    "aiSummaryAr": "تقدم إنسور دزاين تحفة فنية مبنية على لوتس إسبريت V8 بوزن أخف وهيكل كربوني وقوة معززة، لتقديم تجربة قيادة كلاسيكية بميكانيكا حديثة متطورة مقابل 430 ألف جنيه استرليني.",
-    "bodyParagraphsAr": [
-      "تخضع سيارة لوتس إسبريت V8 لتعديلات جذرية وشاملة على يد شركة Encor Design ومقرها تشيلمسفورد، والتي تخطط لإنتاج 50 نسخة فقط من طراز Series 1. تبدأ العملية بتفكيك السيارة الأصلية تماماً والتخلص من هيكلها المصنوع من الألياف الزجاجية، واستبداله بقشرة جديدة من ألياف الكربون تتكون من أربعة أجزاء رئيسية تشمل السقف والجوانب والأرضية. يزن الهيكل الجديد 80 كيلوجراماً فقط ويوفر صلابة هيكلية عالية.",
-      "على عكس النسخة الأصلية التي اعتمدت على حاجز خشبي بين المقصورة ومحرك V8 والتي كانت تعرض السيارة للصوت المزعج والترهل، اعتمدت إنسور تصميماً مزدوجاً ومحشواً بالفوم من ألياف الكربون ليعمل بمثابة قفص حماية مدمج. يبلغ وزن النموذج الأولي الحالي 1,107 كيلوجراماً فقط مع الوقود، وهو أثقل بقليل بسبب مواد عزل الصوت المضافة، لكنه يظل أخف بنحو 200 كيلوجرام مقارنة بطراز إسبريت V8 الأصلي.",
-      "تلقى محرك الـ V8 ثنائي التوربو ترقيات ميكانيكية بالأساس لرفع القوة إلى 400 حصان مقارنة بـ 375 حصاناً في الطراز القياسي، مع توفير نظام تبريد متطور وشواحن توربو بمكابس مطورة حديثاً لضمان السيطرة التامة على درجات الحرارة المرتفعة. كما حصل ناقل الحركة اليدوي خماسي السرعات على ترقيات من شركة Quaife مع إضافة ترس تفاضلي محدود الانزلاق لم يكن متوفراً في السابق.",
-      "تشمل التعديلات التعليق المعتمد على نوابض Eibach ومخمدات Bilstein المستوحاة هندسياً من طراز سبورت 350 الأيقوني، إلى جانب تعديل زوايا التوجيه لتعزيز خفة الحركة وتحسين التمركز الذاتي للعجلات. وتستوعب العجلات الكبيرة مكابح قوية ومطارات بريجستون بوتينزا بقياس 17 بوصة في المقدمة و18 بوصة في الخلف.",
-      "تبلغ تكلفة تحويل وتجهيز سيارة لوتس إسبريت V8 الخاصة بك لدى إنسور نحو 430 ألف جنيه استرليني مضافاً إليها خيارات التخصيص المتعددة. وتجمع المقصورة الداخلية ببراعة بين المواد الكلاسيكية الفاخرة والشاشات الرقمية المدمجة بدقة دون المساس بطابع القيادة الميكانيكي الخام الذي يفضله عشاق السيارات الرياضية البريطانية الكلاسيكية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "هيكل جديد بالكامل من ألياف الكربون يزن 80 كجم فقط.",
-      "رفع قوة المحرك إلى 400 حصان مع إضافة ترس تفاضلي محدود الانزلاق.",
-      "تكلفة التعديل تبدأ من 430 ألف جنيه استرليني لـ 50 نسخة فقط."
-    ],
-    "keyMetrics": [
-      "400 hp",
-      "1,107 kg",
-      "£430,000"
-    ],
-    "specsTable": [],
-    "categoryId": "tuning",
-    "reportType": "official",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 8,
-    "priorityScore": 56,
-    "regionIds": [
-      "world",
-      "europe",
-      "uk"
-    ],
-    "countryCode": "GB",
-    "countryAr": "بريطانيا",
-    "brandIds": [
-      "lotus"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": null,
-    "galleryImages": [],
-    "galleryUrls": [],
-    "sourceName": "Autocar",
-    "sourceUrl": "https://www.autocar.co.uk/car-news/new-cars/encor-s1-driven-lotus-esprit-restomod-blends-late-v8-sharp-early-design",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2027-01-02T00:01:00+00:00",
-    "fetchedAt": "2027-01-02T03:40:00.004410+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:48.686626+00:00"
   },
   {
     "id": "c453639fb2fd9f5d",
@@ -683,7 +542,15 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-02T00:00:17+00:00",
     "fetchedAt": "2027-01-02T00:40:03.403863+00:00",
-    "extraSources": []
+    "extraSources": [
+      {
+        "name": "CarBuzz",
+        "url": "https://carbuzz.com/cars/4-cylinder-trucks/",
+        "language": "en"
+      }
+    ],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:26.046238+00:00"
   },
   {
     "id": "3e7f369392f52a2f",
@@ -753,7 +620,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T23:06:17+00:00",
     "fetchedAt": "2027-01-02T00:40:03.403591+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:26.046227+00:00"
   },
   {
     "id": "d70fae52458f041a",
@@ -813,7 +682,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T23:00:00+00:00",
     "fetchedAt": "2027-01-02T00:40:03.404072+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:37.605676+00:00"
   },
   {
     "id": "3938295c72614e48",
@@ -868,7 +739,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T21:30:18+00:00",
     "fetchedAt": "2027-01-02T00:40:03.404249+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:43.379362+00:00"
   },
   {
     "id": "8b7a1de78a5567d4",
@@ -936,7 +809,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T21:00:18+00:00",
     "fetchedAt": "2027-01-01T21:30:55.277821+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:31.816242+00:00"
   },
   {
     "id": "020a8c77e35c03e7",
@@ -999,7 +874,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T21:00:00+00:00",
     "fetchedAt": "2027-01-01T21:30:55.278038+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:31.816282+00:00"
   },
   {
     "id": "16d7d24eeb51fa3d",
@@ -1116,7 +993,9 @@
     "isAiProcessed": false,
     "publishedAt": "2027-01-01T20:44:08+00:00",
     "fetchedAt": "2027-01-01T21:30:55.277588+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:20.184659+00:00"
   },
   {
     "id": "b2d377f5eda69345",
@@ -1204,7 +1083,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T20:05:18+00:00",
     "fetchedAt": "2027-01-01T21:30:55.278408+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:31.816266+00:00"
   },
   {
     "id": "ac1d9de88aa0c937",
@@ -1264,7 +1145,9 @@
     "isAiProcessed": false,
     "publishedAt": "2027-01-01T20:00:00+00:00",
     "fetchedAt": "2027-01-01T21:30:55.277154+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:20.184637+00:00"
   },
   {
     "id": "fbc38efff23a15b9",
@@ -1327,7 +1210,15 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T19:09:17+00:00",
     "fetchedAt": "2027-01-01T21:30:55.278228+00:00",
-    "extraSources": []
+    "extraSources": [
+      {
+        "name": "Carscoops",
+        "url": "https://www.carscoops.com/2359729/koenigsegg-regera-mazda-miata-swap/",
+        "language": "en"
+      }
+    ],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:31.816285+00:00"
   },
   {
     "id": "45e74a902097a31e",
@@ -1392,111 +1283,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T19:00:18+00:00",
     "fetchedAt": "2027-01-01T21:30:55.278570+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "431cb831bc00e863",
-    "titleAr": "تأجيل مشروع السيارات الطائرة في الصين وتحول المهندسين نحو برنامج A868",
-    "titleOriginal": "China's Flying Car Dream Just Hit A Major Roadblock",
-    "summaryAr": "نفت شركة Aridge وجود عمليات تسريح واسعة النطاق، بينما تأخر إطلاق الطراز الطائر X3-F عن موعده المستهدف لعام 2026، ليتجه التركيز نحو تطوير برنامج A868 بستة مقاعد.",
-    "aiSummaryAr": "يبرز هذا التطور التحولات الاستراتيجية لشركات التقنية والسيارات في الصين، حيث تم إعادة توجيه الجهود الهندسية نحو مشاريع أكثر واقعية مثل برنامج A868 بدلاً من الجدول الزمني السابق للسيارة الطائرة.",
-    "bodyParagraphsAr": [
-      "واجه قطاع السيارات الطائرة وتقنيات التنقل المتقدمة في الصين تحديات جديدة تمثلت في تأجيل الموعد المستهدف لإطلاق الطراز X3-F حتى لا يكون جاهزاً في عام 2026 كما كان مخططاً له مسبقاً، مما يعكس صعوبة الالتزام والجداول الزمنية الطموحة.",
-      "وفي ظل هذه التحديات، نفت الجهات المعنية في شركة Aridge التقارير التي تحدثت عن وجود عمليات تسريح واسعة النطاق داخل المؤسسة، مؤكدة استمرار العمل ولكن برؤية تنظيمية جديدة ومختلفة.",
-      "وعلى صعيد العمليات الهندسية، تم تحويل التركيز بشكل ملحوظ نحو برنامج الطراز الجديد A868 المكون من ستة مقاعد، والذي يبدو أنه يحظى بالأولوية الحالية لضمان نجاح تجاري أقرب للواقع.",
-      "تؤكد هذه التطورات أن قطاع التقنية الصينية يمر بمرحلة إعادة تقييم للمشاريع المستقبلية، مفضلاً التركيز على المنصات الأكثر استقراراً وقابلية للتنفيذ التجاري على المدى القريب."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 2,
-    "whatsNewAr": [
-      "تأجيل إطلاق الطراز الطائر X3-F عن موعده المستهدف في 2026",
-      "نفي وجود عمليات تسريح واسعة النطاق داخل شركة Aridge",
-      "تحول المهندسين للتركيز على برنامج A868 المكون من ستة مقاعد"
-    ],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "tech",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 4,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "china"
-    ],
-    "countryCode": "CN",
-    "countryAr": "الصين",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://cdn.motor1.com/images/mgl/ZnleZ2/s3/xpeng-aeroht-land-aircraft-carrier.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://cdn.motor1.com/images/mgl/ZnleZ2/s3/xpeng-aeroht-land-aircraft-carrier.jpg"
-    ],
-    "sourceName": "Motor1",
-    "sourceUrl": "https://www.motor1.com/news/820595/xpeng-aridge-job-cuts-certification/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2027-01-01T19:00:00+00:00",
-    "fetchedAt": "2027-01-01T21:30:55.278739+00:00",
-    "extraSources": []
-  },
-  {
-    "id": "f5f30489bc6bbdda",
-    "titleAr": "قصة تأسيس DealerNet كأول سوق رقمي للسيارات عبر الإنترنت في منتصف التسعينيات",
-    "titleOriginal": "The Dawn of Car Sales on the World Wide Web Is a Fascinating Story from Not That Long Ago",
-    "summaryAr": "يستعرض كتاب First Click قصة مارتن رود الذي أسس DealerNet.com عام 1994 ليصبح أول سوق رقمي للسيارات عبر الإنترنت في العالم.",
-    "aiSummaryAr": "توثق هذه القصة البدايات الأولى لتجارة السيارات عبر الإنترنت في صيف عام 1994، وكيف واجه المؤسس تحديات تقنية ومالية هائلة قبل انتهاء الرحلة السريعة.",
-    "bodyParagraphsAr": [
-      "يعود بنا التاريخ إلى صيف عام 1994 حين أدرك مارتن رود، وهو وكيل لسيارات نيسان وفولفوفي مدينة سياتل بالقرب من وادي السيليكون، أن شبكة الإنترنت العالمية ستغير كلياً طريقة بحث الشارين عن السيارات ومقارنة الأسعار.",
-      "قام رود بتأسيس موقع DealerNet.com الذي اعتبر بمثابة اختبار تجريبي للإنترنت وأول سوق رقمي للسيارات في العالم، مستخدماً حواسيب بدائية وموصولة ببعضها داخل مكاتب وكالته ومعارضها.",
-      "شهد المشروع نمواً متسارعاً بعد عقد شراكات مع شركات تصنيع سيارات محلية وعالمية، واستخدام الصور الرقمية المحدثة بدلاً من الرسوم البيانية البسيطة، ليحقق نجاحاً باهراً في مؤتمر اتحاد الوكلاء NADA عام 1995.",
-      "وعلى الرغم من الاستثمار الذاتي بمبلغ 400,000 دولار والدعم الجماهيري الكبير، انتهت رحلة DealerNet السريعة بعد نحو عام ونصف فقط من انطلاقها الفعلي في يونيو 1995 بسبب الضغوط المالية وتقلبات العصر التقني."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "تأسيس موقع DealerNet.com كأول سوق رقمي للسيارات عام 1994",
-      "استثمار مارتن رود بمبلغ 400,000 دولار من أمواله الخاصة في المشروع",
-      "انتهاء رحلة الشركة السريعة بعد نحو عام من الإطلاق الرسمي في يونيو 1995"
-    ],
-    "keyMetrics": [
-      "USD 400k"
-    ],
-    "specsTable": [],
-    "categoryId": "prices",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "C",
-    "importanceScore": 5,
-    "priorityScore": 4,
-    "regionIds": [
-      "world",
-      "usa"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/ca96f2836aad0842495a20b2d61690bf697be69e.png",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://hips.hearstapps.com/hmg-prod/images/ca96f2836aad0842495a20b2d61690bf697be69e.png"
-    ],
-    "sourceName": "Car and Driver",
-    "sourceUrl": "https://www.caranddriver.com/features/a74803302/first-click-story-of-dealernet-book-review/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2027-01-01T19:00:00+00:00",
-    "fetchedAt": "2027-01-01T21:30:55.278910+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:31.816274+00:00"
   },
   {
     "id": "13ac85b078985571",
@@ -1562,14 +1351,126 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T19:00:00+00:00",
     "fetchedAt": "2027-01-02T00:40:03.403267+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:31.816278+00:00"
+  },
+  {
+    "id": "431cb831bc00e863",
+    "titleAr": "تأجيل مشروع السيارات الطائرة في الصين وتحول المهندسين نحو برنامج A868",
+    "titleOriginal": "China's Flying Car Dream Just Hit A Major Roadblock",
+    "summaryAr": "نفت شركة Aridge وجود عمليات تسريح واسعة النطاق، بينما تأخر إطلاق الطراز الطائر X3-F عن موعده المستهدف لعام 2026، ليتجه التركيز نحو تطوير برنامج A868 بستة مقاعد.",
+    "aiSummaryAr": "يبرز هذا التطور التحولات الاستراتيجية لشركات التقنية والسيارات في الصين، حيث تم إعادة توجيه الجهود الهندسية نحو مشاريع أكثر واقعية مثل برنامج A868 بدلاً من الجدول الزمني السابق للسيارة الطائرة.",
+    "bodyParagraphsAr": [
+      "واجه قطاع السيارات الطائرة وتقنيات التنقل المتقدمة في الصين تحديات جديدة تمثلت في تأجيل الموعد المستهدف لإطلاق الطراز X3-F حتى لا يكون جاهزاً في عام 2026 كما كان مخططاً له مسبقاً، مما يعكس صعوبة الالتزام والجداول الزمنية الطموحة.",
+      "وفي ظل هذه التحديات، نفت الجهات المعنية في شركة Aridge التقارير التي تحدثت عن وجود عمليات تسريح واسعة النطاق داخل المؤسسة، مؤكدة استمرار العمل ولكن برؤية تنظيمية جديدة ومختلفة.",
+      "وعلى صعيد العمليات الهندسية، تم تحويل التركيز بشكل ملحوظ نحو برنامج الطراز الجديد A868 المكون من ستة مقاعد، والذي يبدو أنه يحظى بالأولوية الحالية لضمان نجاح تجاري أقرب للواقع.",
+      "تؤكد هذه التطورات أن قطاع التقنية الصينية يمر بمرحلة إعادة تقييم للمشاريع المستقبلية، مفضلاً التركيز على المنصات الأكثر استقراراً وقابلية للتنفيذ التجاري على المدى القريب."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [
+      "تأجيل إطلاق الطراز الطائر X3-F عن موعده المستهدف في 2026",
+      "نفي وجود عمليات تسريح واسعة النطاق داخل شركة Aridge",
+      "تحول المهندسين للتركيز على برنامج A868 المكون من ستة مقاعد"
+    ],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "china"
+    ],
+    "countryCode": "CN",
+    "countryAr": "الصين",
+    "brandIds": [
+      "xpeng"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/ZnleZ2/s3/xpeng-aeroht-land-aircraft-carrier.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/ZnleZ2/s3/xpeng-aeroht-land-aircraft-carrier.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820595/xpeng-aridge-job-cuts-certification/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T19:00:00+00:00",
+    "fetchedAt": "2027-01-01T21:30:55.278739+00:00",
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:37.605726+00:00"
+  },
+  {
+    "id": "f5f30489bc6bbdda",
+    "titleAr": "قصة تأسيس DealerNet كأول سوق رقمي للسيارات عبر الإنترنت في منتصف التسعينيات",
+    "titleOriginal": "The Dawn of Car Sales on the World Wide Web Is a Fascinating Story from Not That Long Ago",
+    "summaryAr": "يستعرض كتاب First Click قصة مارتن رود الذي أسس DealerNet.com عام 1994 ليصبح أول سوق رقمي للسيارات عبر الإنترنت في العالم.",
+    "aiSummaryAr": "توثق هذه القصة البدايات الأولى لتجارة السيارات عبر الإنترنت في صيف عام 1994، وكيف واجه المؤسس تحديات تقنية ومالية هائلة قبل انتهاء الرحلة السريعة.",
+    "bodyParagraphsAr": [
+      "يعود بنا التاريخ إلى صيف عام 1994 حين أدرك مارتن رود، وهو وكيل لسيارات نيسان وفولفوفي مدينة سياتل بالقرب من وادي السيليكون، أن شبكة الإنترنت العالمية ستغير كلياً طريقة بحث الشارين عن السيارات ومقارنة الأسعار.",
+      "قام رود بتأسيس موقع DealerNet.com الذي اعتبر بمثابة اختبار تجريبي للإنترنت وأول سوق رقمي للسيارات في العالم، مستخدماً حواسيب بدائية وموصولة ببعضها داخل مكاتب وكالته ومعارضها.",
+      "شهد المشروع نمواً متسارعاً بعد عقد شراكات مع شركات تصنيع سيارات محلية وعالمية، واستخدام الصور الرقمية المحدثة بدلاً من الرسوم البيانية البسيطة، ليحقق نجاحاً باهراً في مؤتمر اتحاد الوكلاء NADA عام 1995.",
+      "وعلى الرغم من الاستثمار الذاتي بمبلغ 400,000 دولار والدعم الجماهيري الكبير، انتهت رحلة DealerNet السريعة بعد نحو عام ونصف فقط من انطلاقها الفعلي في يونيو 1995 بسبب الضغوط المالية وتقلبات العصر التقني."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "تأسيس موقع DealerNet.com كأول سوق رقمي للسيارات عام 1994",
+      "استثمار مارتن رود بمبلغ 400,000 دولار من أمواله الخاصة في المشروع",
+      "انتهاء رحلة الشركة السريعة بعد نحو عام من الإطلاق الرسمي في يونيو 1995"
+    ],
+    "keyMetrics": [
+      "USD 400k"
+    ],
+    "specsTable": [],
+    "categoryId": "prices",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "C",
+    "importanceScore": 5,
+    "priorityScore": 4,
+    "regionIds": [
+      "world",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/ca96f2836aad0842495a20b2d61690bf697be69e.png",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/ca96f2836aad0842495a20b2d61690bf697be69e.png"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/features/a74803302/first-click-story-of-dealernet-book-review/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-01T19:00:00+00:00",
+    "fetchedAt": "2027-01-01T21:30:55.278910+00:00",
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:43.379333+00:00"
   },
   {
     "id": "f2f8732ca82a0d64",
-    "titleAr": "1990 Honda Accord: Common Problems, Price In 2027, And What Maintenance To Expect",
+    "titleAr": "هوندا أكورد 1990: المشاكل الشائعة، الأسعار المتوقعة، ونصائح الصيانة",
     "titleOriginal": "1990 Honda Accord: Common Problems, Price In 2027, And What Maintenance To Expect",
-    "summaryAr": "The 1990 Honda Accord was very popular in its day. Now it's becoming a collectible, these are the challenges and prices to look out for.",
-    "aiSummaryAr": "ملخص أولي من CarBuzz: The 1990 Honda Accord was very popular in its day. Now it's becoming a collectible, these are the challenges and prices to look out for.",
+    "summaryAr": "تحولت هوندا أكورد من جيلها الرابع الشهير إلى سيارة كلاسيكية مرغوبة لدى هواة التجميع، مسجلة أسعاراً مرتفعة في المزادات.",
+    "aiSummaryAr": "تجذب هوندا أكورد موديل 1990 اهتمام جامعي السيارات بفضل هندستها المتطورة وموثوقيتها العالية، مما يرفع أسعارها النسخ المبرمجة بشكل جيد.",
     "bodyParagraphsAr": [
       "كانت هوندا أكورد سيارة مألوفة بشوارع الولايات المتحدة وواحدة من أكثر سيارات الركاب مبيعاً، وبذلت هوندا جهوداً كبيرة في تطوير نسخة عام 1990 التي مثلت الجيل الرابع من هذه المركبة الشهيرة وحملت تحسينات في كل جانب تقريباً. وفي عام 2027، يتزايد الاتمام بالسيارات اليابانية من تلك الحقبة حيث تحظى النسخ المحافظ عليها جيداً بأسعار مرتفعة.",
       "تظهر ضغوط السوق بوضوح في مواقع المزادات الرائدة مثل Bring A Trailer؛ ففي مارس 2026 بيعت هوندا أكورد إل إكس كوبيه موديل 1990 مسافة 50,000 ميل بناقل حركة يدوي من خمس سرعات بمبلغ 16,250 دولاراً، وجاءت مع وثائق صيانة كاملة وتقرير كارفاكس يخلو من الحوادث إلى جانب إضافات معدلة.",
@@ -1578,11 +1479,11 @@
       "طورت هوندا هندسة تعليق متطورة بنظام عظم الترقوة المزدوج في كلا الطرفين، واعتمدت محركاً جديداً بالكامل سعة 2.2 لتراً من 4 اسطوانات متتالية بسحب طبيعي مع رأس أسطوانة من الألومنيوم، ليحافظ الجيل الرابع على تجربة قيادة ممتعة وعملية تضمن استمرار جاذبيتها حتى يومنا هذا."
     ],
     "fullReportGenerated": true,
-    "readTimeMinutes": 4,
+    "readTimeMinutes": 3,
     "whatsNewAr": [
-      "ارتفاع اهتمام الجامعين بنسخ الجيل الرابع من هوندا أكورد.",
-      "تحقيق نسخ الكوبيه أسعاراً تتراوح بين 9,800 و16,250 دولاراً في المزادات.",
-      "ميزانية مقترحة للنسخ الجيبة تتراوح بين 6,000 و10,000 دولار."
+      "تحول الجيل الرابع من هوندا أكورد إلى سيارة كلاسيكية مرغوبة.",
+      "أسعار مزادات قوية للنسخ النظيفة تتجاوز 10,000 دولار في كثير من الأحيان.",
+      "تجهيزها بنظام تعليق مزدوج العظام الأذرع يعزز متعة القيادة."
     ],
     "keyMetrics": [
       "$16,250",
@@ -1665,18 +1566,20 @@
     "sourceName": "CarBuzz",
     "sourceUrl": "https://carbuzz.com/1990-honda-accord-buyers-guide/",
     "originalLanguage": "en",
-    "isTranslated": false,
+    "isTranslated": true,
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T18:00:18+00:00",
     "fetchedAt": "2027-01-01T18:35:20.672419+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:43.379373+00:00"
   },
   {
     "id": "fce0b9d1ea9d6328",
-    "titleAr": "Toyota’s Two Wild Camry Project Cars Go Racing in Japan",
+    "titleAr": "تويوتا كامري تذهب إلى حلبات السباق في اليابان بنسختين معدلتين بشكل جنوني",
     "titleOriginal": "Toyota’s Two Wild Camry Project Cars Go Racing in Japan",
-    "summaryAr": "With the U.S.-built Camry to be sold in Japan, two examples get the JDM customization treatment and go racing.",
-    "aiSummaryAr": "ملخص أولي من Car and Driver: With the U.S.-built Camry to be sold in Japan, two examples get the JDM customization treatment and go racing.",
+    "summaryAr": "كشفت تويوتا عن نسختين معدلتين بالكامل من كامري في اليابان، إحداهما بمحركين وثثانية مستوحاة من ثقافة السباقات.",
+    "aiSummaryAr": "تتنافس فرق تويوتا الرياضية TRD وGazoo Racing بنسختين فريدتين ومعدلتين بقوة من طراز كامري على الطرق الجبلية في اليابان.",
     "bodyParagraphsAr": [
       "تمتلك تويوتا قسمين منفصلين لتطوير رياضة السيارات هما TRD وGazoo Racing. وفي خطوة تعكس المنافسة الداخلية بعد جلب كامري المصنعة في كنتاكي إلى السوق اليابانية، ابتكر الفريقان نسختين استثنائيتين تعديان بمثابة مضاد حيوي لسيارات كامري المملة من التسعينيات.",
       "في ركن Gazoo Racing، تأتي كامري بيضاء اللون بمحركين لتكون ربما السيارة الوحيدة بسبع أسطوانات على وجه الأرض؛ حيث يقع بالخارج محرك توربيني سعة 1.6 لتراً من 3 اسطوانات مأخوذ من جي آر كورولا وياريس، بينما يستقر في الخلف محرك تويوتا الأحدث التجريبي بسعة 2.0 لتراً وبقوة تصل لنحو 400 حصان، ليولد المحركان معاً نحو 700 حصان موزعة على العجلات الأربع.",
@@ -1685,11 +1588,11 @@
       "استخدم فريق TRD نفس المحرك التجريبي التوربيني سعة 2.0 لتراً ولكنه وُضع بصورة طولية لدفع العجلات الخلفية عبر ناقل حركة يدوي. وفي سباق استعراضي على طريق جبلي في اليابان، واجهت السيارتان صعوبات في وضع القوة على الأسفلت المبتل، لكن نسخة كايدو ريسر تفوقت وأنهت المسار أسرع بنحو 10 ثوانٍ."
     ],
     "fullReportGenerated": true,
-    "readTimeMinutes": 4,
+    "readTimeMinutes": 3,
     "whatsNewAr": [
-      "مواجهة مباشرة بين نسختين معدلتين بالكامل من تويوتا كامري في اليابان.",
-      "نسخة Gazoo Racing تعتمد على محركين بقوة إجمالية تبلغ 700 حصان ونظام دفع كلي.",
-      "نسخة TRD تعتمد على ثقافة كايدو ريسر ومحرك توربيني طولي يدفع العجلات الخلفية."
+      "نسخة Gazoo Racing تعتمد على محركين بقوة إجمالية نحو 700 حصان.",
+      "نسخة TRD مستوحاة من ثقافة Kaido Racer بمحرك خلفي وناقل حركة يدوي.",
+      "منافسة حماسية بين السيارتين على طرق جبلية في اليابان."
     ],
     "keyMetrics": [
       "700 hp",
@@ -1725,18 +1628,20 @@
     "sourceName": "Car and Driver",
     "sourceUrl": "https://www.caranddriver.com/news/a74819669/toyota-camry-race-cars-japan/",
     "originalLanguage": "en",
-    "isTranslated": false,
+    "isTranslated": true,
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T18:00:00+00:00",
     "fetchedAt": "2027-01-01T18:35:20.672704+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:43.379376+00:00"
   },
   {
     "id": "388c87dfe21c98c1",
-    "titleAr": "3.4L Inline-6, 190 HP, Less Than 3,000 LBS: The Performance Wagon Almost Nobody Knows Exists",
+    "titleAr": "سيارة بيوت عريقة نادرة بمحرك سداسي الأسطوانات: قصة جاكوار XK150 فوكسبات الفريدة",
     "titleOriginal": "3.4L Inline-6, 190 HP, Less Than 3,000 LBS: The Performance Wagon Almost Nobody Knows Exists",
-    "summaryAr": "With only a single example believed to have been built, this classic wagon is one of the rarest in the world.",
-    "aiSummaryAr": "ملخص أولي من CarBuzz: With only a single example believed to have been built, this classic wagon is one of the rarest in the world.",
+    "summaryAr": "تعد جاكوار XK150 'فوكسبات' واحدة من أندر سيارات الشوتينغ بريك في العالم، وهي نتيجة تعديل فريد يجمع بين هيكل جاكوار وخلفية موريس ماينور.",
+    "aiSummaryAr": "تم ابتكار سيارة فوكسبات الفريدة يدوياً لتلبية احتياجات مالكها العملية، وهي تحتفظ بمحرك جاكوار الأصلي بست أسطوانات.",
     "bodyParagraphsAr": [
       "تشهد فئة سيارات الستيشن واغون تراجعاً ملحوظاً في الولايات المتحدة بينما تحظى بشعبية واسعة في أوروبا، لا سيما طرازات شوتنج بريك ذات الأبواب الثلاثة. ومن بين النماذج النادرة الفريدة يبرز طراز جاكوار إكس كي 150 المسمى فوكسبات.",
       "لم تُنتج فوكسبات على خطوط إنتاج جاكوار في كوفنتري بإنجلترا، بل غادرت المصنع في أوائل عام 1959 كنسخة قياسية من إكس كي 150، قبل أن يخضع لتحول جذري عام 1959 على يد البريطاني جيفري ستيفنز الذي احتاج لمساحة لحيوانات وأدوات عمله.",
@@ -1745,11 +1650,11 @@
       "يُعد محرك 3.4 لتر النسخة الأساسية لمحركات جاكوار الأسطورية سداسية الأسطوانات، في حين توفرت نسخ أخرى بقوى أعلى في ذلك الوقت مثل SE بقوة 210 حصان وS بقوة 250 حصاناً، فضلاً عن محرك أكبر سعة 3.8 لترات ظهر لاحقاً في عام 1959."
     ],
     "fullReportGenerated": true,
-    "readTimeMinutes": 4,
+    "readTimeMinutes": 3,
     "whatsNewAr": [
-      "القصة الكاملة لسيارة جاكوار إكس كي 150 فوكسبات المصنوعة يدوياً كشوتنج بريك.",
-      "الاعتماد على هيكل موريس ماينور مدمج بخلفية جاكوار لتوفير مساحة عملية.",
-      "الاحتفاظ بالمحرك القياسي سداسي الأسطوانات سعة 3.4 لترات بقوة 190 حصاناً."
+      "تحويل سيارة جاكوار XK150 إلى فئة شوتينغ بريك يدوياً.",
+      "دمج الجزء الخلفي من موريس ماينور مع هيكل جاكوار.",
+      "الاحتفاظ بمحرك سداسي الأسطوانات سعة 3.4 لتر بقوة 190 حصاناً."
     ],
     "keyMetrics": [
       "3.4L",
@@ -1828,11 +1733,13 @@
     "sourceName": "CarBuzz",
     "sourceUrl": "https://carbuzz.com/the-jaguar-xk-150-foxbat-performance-wagon/",
     "originalLanguage": "en",
-    "isTranslated": false,
+    "isTranslated": true,
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T16:03:18+00:00",
     "fetchedAt": "2027-01-01T18:35:20.672953+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:43.379369+00:00"
   },
   {
     "id": "4c76130cfbdc5d30",
@@ -1884,7 +1791,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T16:00:00+00:00",
     "fetchedAt": "2027-01-01T18:35:20.673200+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:26.046241+00:00"
   },
   {
     "id": "3a051acb2bd9bf18",
@@ -1943,7 +1852,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T15:24:42+00:00",
     "fetchedAt": "2027-01-01T15:41:53.494231+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:37.605631+00:00"
   },
   {
     "id": "a173a644d542d55a",
@@ -1998,7 +1909,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T15:00:00+00:00",
     "fetchedAt": "2027-01-01T15:41:53.494365+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:37.605635+00:00"
   },
   {
     "id": "cc00ade1b82b1518",
@@ -2070,7 +1983,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T14:00:18+00:00",
     "fetchedAt": "2027-01-01T15:41:53.494556+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:26.046223+00:00"
   },
   {
     "id": "534721d18c7b2794",
@@ -2133,7 +2048,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T13:00:17+00:00",
     "fetchedAt": "2027-01-01T15:41:53.493929+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:31.816288+00:00"
   },
   {
     "id": "4f1c2fc6b42b2432",
@@ -2191,7 +2108,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T13:00:00+00:00",
     "fetchedAt": "2027-01-01T15:41:53.494082+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:43.379348+00:00"
   },
   {
     "id": "5b0a87b5a2446f5a",
@@ -2262,7 +2181,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T12:08:18+00:00",
     "fetchedAt": "2027-01-01T12:43:02.475619+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:31.816256+00:00"
   },
   {
     "id": "f7f0bdb62839551c",
@@ -2331,7 +2252,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T11:55:38+00:00",
     "fetchedAt": "2027-01-01T12:43:02.474229+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:20.184654+00:00"
   },
   {
     "id": "c41e03834f1c1ff7",
@@ -2374,7 +2297,9 @@
     "brandIds": [
       "toyota"
     ],
-    "tunerIds": [],
+    "tunerIds": [
+      "trd"
+    ],
     "carIds": [
       "toyota-supra"
     ],
@@ -2403,7 +2328,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T11:00:18+00:00",
     "fetchedAt": "2027-01-01T12:43:02.475471+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:31.816262+00:00"
   },
   {
     "id": "d08e9e2e088141af",
@@ -2472,7 +2399,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T10:09:18+00:00",
     "fetchedAt": "2027-01-01T12:43:02.474623+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:26.046230+00:00"
   },
   {
     "id": "0abe13857b382a33",
@@ -2541,7 +2470,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T10:00:00+00:00",
     "fetchedAt": "2027-01-01T12:43:02.474441+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:26.046235+00:00"
   },
   {
     "id": "77336ec2f6101a1f",
@@ -2598,7 +2529,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T10:00:00+00:00",
     "fetchedAt": "2027-01-01T12:43:02.475321+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:48.686641+00:00"
   },
   {
     "id": "1586bd4b3f0d173a",
@@ -2641,7 +2574,7 @@
     "countryCode": "AE",
     "countryAr": "الإمارات",
     "brandIds": [
-      "shelby"
+      "ford"
     ],
     "tunerIds": [
       "shelby-american"
@@ -2659,7 +2592,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T07:51:23+00:00",
     "fetchedAt": "2027-01-01T09:43:40.587388+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:20.184697+00:00"
   },
   {
     "id": "e92dfdf340142d6f",
@@ -2697,9 +2632,7 @@
     "countryCode": "GB",
     "countryAr": "بريطانيا",
     "brandIds": [],
-    "tunerIds": [
-      "alpina"
-    ],
+    "tunerIds": [],
     "carIds": [],
     "imageUrl": null,
     "galleryImages": [],
@@ -2711,7 +2644,9 @@
     "isAiProcessed": true,
     "publishedAt": "2027-01-01T06:00:00+00:00",
     "fetchedAt": "2027-01-01T09:43:40.587103+00:00",
-    "extraSources": []
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2027-01-02T04:19:48.686645+00:00"
   },
   {
     "id": "1131f78bce0c1cc2",
@@ -3349,64 +3284,6 @@
     "extraSources": [],
     "auditedVersion": 2,
     "auditedAt": "2027-01-01T04:29:34.685399+00:00"
-  },
-  {
-    "id": "81b16f00a0f69b57",
-    "titleAr": "أفضل شاحنات بيك أب بمحرك رباعي الأسطوانات لعام 2027",
-    "titleOriginal": "Best 4-Cylinder Pickup Trucks For 2027 | Top 4-Cylinder Trucks | 2027 Ratings",
-    "summaryAr": "تتألق شاحنات مثل جي إم سي كانيون وشيفروليه كولورادو كأفضل خيارات البيك أب رباعية الأسطوانات لعام 2027 بفضل محركات TurboMax القوية وتقنياتها العالية.",
-    "aiSummaryAr": "استعراض لأبرز شاحنات البيك أب بمحركات رباعية الأسطوانات لعام 2027، حيث تتصدر جي إم سي كانيون وشيفروليه كولورادو القائمة بفضل محرك TurboMax المحدث بقوة 350 حصاناً وقدرة قطر متفوقة تصل إلى 7,700 رطل.",
-    "bodyParagraphsAr": [
-      "أثبتت صانعات السيارات قدرتهن على استخراج طاقة هائلة من المحركات رباعية الأسطوانات لا تقل عن تلك التي تقدمها المحركات سداسية الأسطوانات في الماضي، مع الحفاظ على كفاءة واستهلاك اقتصادي وموثوقية عالية. وتُعد هذه الفئة من الشاحنات مثالية للاستخدامات المتوسطة دون الحاجة لمحركات عملاقة.",
-      "تتصدّق شاحنة جي إم سي كانيون قائمة أفضل الشاحنات رباعية الأسطوانات لعام 2027، حيث تجمع بين قدرات الطرق الوعرة وصلابة الهيكل الفولاذي وقدرة القطر المذهلة والمقصورة الفاخرة. وتستمد قوتها من محرك General Motors المسمى TurboMax، وهو محرك سعة 2.7 لتر مزود بشاحن توربيني رباعي الأسطوانات يولد 350 حصاناً و450 رطل-قدم من عزم الدوران.",
-      "تتفوق كانيون على منافساتها مثل تويوتا تاكوما وهوندا ريدجلاين بقدرة قطر قصوى تبلغ 7,700 رطل. كما توفر فئات متنوعة تبدأ من فئة Elevation الأساسية بسعر يبدأ من 39,900 دولار، مروراً بفئات AT4 وAT4X المخصصة للطرق الوعرة، وصولاً إلى فئة Denali الفاخرة التي تبلغ تكفلتها 54,300 دولار قبل الخيارات رسوم الوجهة.",
-      "تأتي شيفروليه كولورادو في مرتبة الوصيف كنسخة شقيقة لكانيون ومبنية على نفس المنصة ونفس محرك TurboMax المحدث لعام 2027 والذي يولد أيضاً 350 حصاناً و450 رطل-قدم من عزم الدوران، مع الحفاظ على قدرة قطر تبلغ 7,700 رطل.",
-      "توفر شيفروليه ست فئات مختلفة تبدأ من فئة WT بسعر 33,500 دولار وفئة Custom بسعر 34,645 دولار، إلى جانب فئات الطرق الوعرة المتدرجة مثل TrailBoss بعجلات 32 بوصة ورفعة مصنع بقبار 2 بوصة، وفئة Z71، وتتوج التشكيلة بفئة ZR2 بسعر 50,800 دولار مع عجلات 33 بوصة ورفعة بقبار 3 بوصات ونظام تعليق مضبوط خصيصاً."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "تصدر جي إم سي كانيون وشيفروليه كولورادو القائمة بمحركات TurboMax المحدثة",
-      "قوة تبلغ 350 حصاناً وعزم دوران 450 رطل-قدم للشاحنتين",
-      "قدرة قطر قصوى تصل إلى 7,700 رطل مع خيارات فئات متعددة"
-    ],
-    "keyMetrics": [
-      "350 hp",
-      "450 lb-ft",
-      "7,700 lbs"
-    ],
-    "specsTable": [],
-    "categoryId": "new_cars",
-    "reportType": "news",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 4,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/04/gmc-canyon-at4x-aev-edition-5.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/04/gmc-canyon-at4x-aev-edition-5.jpg"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/cars/4-cylinder-trucks/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T21:30:17+00:00",
-    "fetchedAt": "2027-01-01T00:43:29.950505+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2027-01-01T04:29:57.934540+00:00"
   },
   {
     "id": "1b0880fe4d520769",
@@ -5788,5 +5665,220 @@
     "extraSources": [],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:27:47.245441+00:00"
+  },
+  {
+    "id": "f928b57a6a5cb71f",
+    "titleAr": "تيسلا موديل 3 بيرفورمانس تحصل على حزمة بيريلي المخصصة للحلبات مقابل 4,950 دولاراً",
+    "titleOriginal": "Tesla Model 3 Performance Adds Sticky Pirelli Track Package For $4,950",
+    "summaryAr": "أطلقت تيسلا حزمة بيريلي تروفيو آر إلكتر الجديدة كلياً لسيارة موديل 3 بيرفورمانس، والتي توفر تماسكاً أعلى وجنات عجلات جديدة بالكامل بسعر 4,950 دولاراً.",
+    "aiSummaryAr": "تستهدف حزمة بيريلي الجديدة عشاق القيادة الرياضية على الحلبات، حيث تفرض تيسلا شراء الحزمة كاملة متضمنة الإطارات والعجلات بقيمة 4,950 دولاراً.",
+    "bodyParagraphsAr": [
+      "أعلنت تيسلا عن إضافة حزمة أداء جديدة ومخصصة للحلبات لسيارتها موديل 3 بيرفورمانس، والتي تعتمد على إطارات Pirelli P Zero Trofeo RS Elect المتطورة لتعزيز مستويات التماسك والسيطرة على المنعطفات.",
+      "تتضمن الحزمة الجديدة إطارات لاصقة وعجلات فريدة من نوعها مصممة خصيصاً لتحسين الأداء الديناميكي وقدرات التحمل تحت ضغط القيادة العالية على حلبات السباق.",
+      "فرضت الشركة الأمريكية قيوداً صارمة على المشترين، حيث لا تتيح شراء مكونات الحزمة بشكل منفصل، بل تلزم العملاء بالحصول على الحزمة الكاملة دفعة واحدة مقابل 4,950 دولاراً."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [
+      "إطارات Pirelli P Zero Trofeo RS Elect المخصصة للحلبات",
+      "عجلات جديدة كلياً ضمن الحزمة الرياضية",
+      "سعر الحزمة الكاملة يبلغ 4,950 دولاراً"
+    ],
+    "keyMetrics": [
+      "$4,950"
+    ],
+    "specsTable": [],
+    "categoryId": "tuning",
+    "reportType": "official",
+    "stage": "orders",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "tesla"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/BX16GA/s3/2027-tesla-model-3-performance.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/BX16GA/s3/2027-tesla-model-3-performance.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820557/tesla-model-3-performance-track/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T08:30:26+00:00",
+    "fetchedAt": "2026-12-31T09:44:59.746696+00:00",
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2026-12-31T13:28:22.607765+00:00"
+  },
+  {
+    "id": "fdb1643fab7d4905",
+    "titleAr": "تصميم سيارة الأحلام: عندما يجتمع أفضل ما في عالم السيارات",
+    "titleOriginal": "If there could only be one... we build our dream car for 2026",
+    "summaryAr": "استعراض لأفضل العناصر والمكونات من أحدث وأروع السيارات التي تم اختبارها خلال العام لبناء سيارة الأحلام المثالية.",
+    "aiSummaryAr": "بدلاً من الاكتفاء بمرآب الأحلام التقليدي، يتم اختيار ودمج العناصر المفضلة من أفضل الآلات التي قيدت على الطرق هذا العام.",
+    "bodyParagraphsAr": [
+      "بعيداً عن مفهوم مرآب الأحلام التقليدي الذي يضم ثلاثة سيارات، تتجه الأنظار نحو اختيار العناصر المفضلة من أفضل الآلات الهندسية في عالم السيارات لهذا العام.",
+      "بعد قيادة واختبار مجموعة واسعة من السيارات المذهلة، أثبتت كل مركبة تميزها بطريقتها الخاصة في الأداء والتصميم والتقنيات.",
+      "تتيح هذه التجربة الفريدة جمع أفضل الأجزاء والمميزات لتشكيل سيارة الأحلام المتكاملة التي تعكس ذروة تطور قطاع السيارات."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "اختيار أفضل العناصر من أحدث سيارات العام.",
+      "تجاوز مفهوم مرآب الأحلام التقليدي.",
+      "دمج أبرز مميزات الأداء والتصميم في منصة واحدة."
+    ],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "latest",
+    "reportType": "leak",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "europe",
+      "uk"
+    ],
+    "countryCode": "WW",
+    "countryAr": "عالمي",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [
+      "audi-rs3",
+      "audi-rs5"
+    ],
+    "imageUrl": null,
+    "galleryImages": [],
+    "galleryUrls": [],
+    "sourceName": "Autocar",
+    "sourceUrl": "https://www.autocar.co.uk/car-news/new-cars/if-there-could-only-be-one-we-build-our-dream-car-2026",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T06:00:00+00:00",
+    "fetchedAt": "2026-12-31T06:55:35.843977+00:00",
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2026-12-31T13:28:51.859368+00:00"
+  },
+  {
+    "id": "94a59fb7f73bf0a0",
+    "titleAr": "أودي S7: تحليل الأداء، الأسعار المستعملة واعتمادية محرك V8 وV6",
+    "titleOriginal": "Audi S7 0-60 Time, Used Pricing, And Reliability: A Performance Bargain",
+    "summaryAr": "نظرة تفصيلية على أداء واعتمادية سيارة أودي S7 Sportback الرياضية، ومقارنة شاملة بين محرك V8 ثنائي التيربو التاريخي ومحرك V6 الهجين الحديث.",
+    "aiSummaryAr": "يستعرض هذا التقرير تطور أودي S7 عبر جيلين، مقارناً بين أداء محرك V8 الساببق وتكنولوجيا محرك V6 الهجين، مع تسليط الضوء على قيمتها الحالية في سوق المستعمل.",
+    "bodyParagraphsAr": [
+      "تعتبر أودي S7 Sportback سيارة سيدان رياضية تجمع بين الفخامة وعملية الأبواب الخمسة. مرّت السيارة بقصة مثيرة تضمنت تحولاً جيلياً من محرك V8 ثنائي التيربو إلى محرك V6 يركز أكثر على التقنية، حيث أظهرت أرقام التسارع من صفر إلى 60 ميلاً في الساعة أن السيارة الجديدة لم تكن بالضرورة أسرع بشكل ملحوظ.",
+      "عند إطلاق الجيل الأول لطراز عام 2013، قدمت S7 أداءً قوياً دون إعلانات صاخبة، مزودة بمحرك V8 سعة 4.0 لترات بتصميم هندسي فريد يُعرف بـ \"hot V\"، حيث وضعت التيربو داخل زاوية حرف V لتقصير مسافة غازات العادم. وقد أنتج هذا المحرك في البداية 420 حصاناً، وارتفع إلى 450 حصاناً بعد تحديث عام 2016 مع عزم دوران ثابت بلغ 406 رطل-قدم، إضافة إلى تقنية إيقاف الأسطوانات لتقليل استهلاك الوقود.",
+      "سجل اختبار طويل الأمد في عام 2013 تسارعاً من صفر إلى 60 ميلاً في الساعة خلال 4.3 ثوانٍ، وتحسن الزمن إلى 3.8 ثوانٍ في نهاية اختبار امتد لـ 40,000 ميل. وفي الجيل الثاني الذي ظهر عام 2020، استبدلت أودي محرك الـ V8 بآخر سعة 2.9 لتر ثنائي التيربو مكون من 6 أسطوانات، ومدعم بناقل حركة كهربائي وكهرباء هجينة خفيفة بجهد 48 فولت.",
+      "على صعيد الأرقام، أنتج محرك V6 الجديد طاقة تقل بستة أحصنة عن محرك V8 السابق، لكنه وفر عزم دوران إضافياً قدره 37 رطل-قدم. ورغم افتقاد عشاق السيارات للصوت المميز لمحرك الثماني أسطوانات، إلا أن ناقل الحركة المزدوج ذي السرعات السبع في الجيل الأول استُبدل بناقل حركة أوتوماتيكي تقليدي من 8 سرعات في الجيل الثاني لتوفير سلاسة أكبر في القيادة اليومية."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "التحول من محرك V8 ثنائي التيربو إلى محرك V6 سعة 2.9 لتر هجين خفيف في الجيل الثاني.",
+      "تعديلات القوة لتصل إلى 450 حصاناً في طرازات التحديث قبل الانتقال للجيل الجديد.",
+      "استبدال ناقل الحركة ثنائي القابض بناقل أوتوماتيكي تقليدي بـ 8 سرعات لتعزيز سلاسة القيادة."
+    ],
+    "keyMetrics": [
+      "420 hp",
+      "450 hp",
+      "3.8s"
+    ],
+    "specsTable": [
+      {
+        "label": "Specifications",
+        "value": "2013 Audi S7"
+      },
+      {
+        "label": "Engine",
+        "value": "4.0-liter Twin-turbo V8"
+      },
+      {
+        "label": "Transmission",
+        "value": "Seven-speed DCT"
+      },
+      {
+        "label": "Drivetrain",
+        "value": "quattro All-wheel Drive"
+      },
+      {
+        "label": "Power (hp)",
+        "value": "420"
+      },
+      {
+        "label": "Torque (lb-ft)",
+        "value": "406"
+      },
+      {
+        "label": "0-60 mph (secs)",
+        "value": "3.8"
+      },
+      {
+        "label": "Quarter-mile (secs)",
+        "value": "12.3"
+      }
+    ],
+    "categoryId": "reviews",
+    "reportType": "review",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "audi"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-02a937c7414e1daa17ed16f63226d4ebc7-1.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-54e1c55790df429699beaa14e068cf9a92-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2013-audi-s7-audi-s7-3-9b53182ab79343c0524df1883f807ca5jpg.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2013-audi-s7-audi-s7-131-24de920dfedc83a7b71b789066b17504jpg.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/lxwul.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/37o5lpwv-3osthqy1ys-edit.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-e83bdfb6385acb9d8f5da9377493b87c10-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-02a937c7414e1daa17ed16f63226d4ebc7-1.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-54e1c55790df429699beaa14e068cf9a92-1.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2013-audi-s7-audi-s7-3-9b53182ab79343c0524df1883f807ca5jpg.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2013-audi-s7-audi-s7-131-24de920dfedc83a7b71b789066b17504jpg.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/lxwul.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/37o5lpwv-3osthqy1ys-edit.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-e83bdfb6385acb9d8f5da9377493b87c10-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/audi-s7-0-60-other-cool-facts/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2026-12-31T03:30:18+00:00",
+    "fetchedAt": "2026-12-31T03:45:38.641379+00:00",
+    "extraSources": [],
+    "auditedVersion": 2,
+    "auditedAt": "2026-12-31T13:28:04.857457+00:00"
   }
 ]
