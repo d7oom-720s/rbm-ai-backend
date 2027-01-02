@@ -1,5 +1,446 @@
 [
   {
+    "id": "d172f28d986d23d7",
+    "titleAr": "3 سيارات مرسيدس كلاسيكية فاخرة يمكنك اقتناؤها بأسعار معقولة الآن",
+    "titleOriginal": "3 Affordable Mercedes Collector's Cars You Can Buy Right Now",
+    "summaryAr": "استعرض تقرير حديث ثلاث سيارات مرسيدس-بنز كلاسيكية ذات قيمة استثمارية وتجربة قيادة مميزة تبدأ أسعارها من أقل من 5,000 دولار وتصل إلى نحو 60,000 دولار.",
+    "aiSummaryAr": "تسلط هذه القسيمة الضوء على طرازات مرسيدس الكلاسيكية المتاحة بأسعار معقولة مثل R129 SL وRenntech E60 RS، مما يمنح العشاق أداءً عالياً وطابعاً فريداً بعيداً عن أارهای السيارات الحديثة.",
+    "bodyParagraphsAr": [
+      "بناءً على نتائج المزads وقوائم الإعلانات المبوبة الحديثة، تبدأ أسعار هذه السيارات الكلاسيكية من أقل من 5,000 دولار في حدها الأدنى وتصل إلى نحو 60,000 دولار في حدها الأعلى. توفر كل سيارة من هذه السيارات تجربة فريدة يصعب التقاطها في سيارة جديدة، لا سيما بهذه الأسعار، مما يجعلها خياراً مثالياً لمن يرغب في التميز.",
+      "تم بناء جيل R129 من الفئة SL بين عامي 1989 و2002 بمحركات تتراوح من V6 إلى V12. وقد تم اختبار طراز SL 500 Silver Arrow Edition موديل 2002، والذي استخدم محرك V8 سعة 5.0 لترات بقوة 322 حصاناً وعزم دوران يبلغ 331 رطل-قدم. تتسارع السيارة إلى 60 ميلاً في الساعة خلال 6.2 ثوانٍ بفضل ناقل الحركة الأوتوماتيكي الخماسي السرعات.",
+      "تقدم هذه السيارة مقصورة فاخرة تحتوي على تجهيزات كهربائية شبه كاملة وخالية من الشاشات المضيئة التي تملأ سيارات اليوم الفاخرة، مع سقف صلب قابل للإزالة وقضبان حماية تعمل بالطاقة. وتتراوح أسعار SL 500 Silver Arrow بين 15,000 و20,000 دولار بناءً على المسافة المقطوعة والحالة، بينما يقل سعر SL 600 المزودة بمحرك V12 عن 30,000 دولار.",
+      "أما الباحثون عن أداء أعلى، فيمكنهم التوجه نحو طرازات AMG الأقدم مثل E55، أو طراز Renntech E60 RS النادر الذي صممه الكوميدي جيري ساينفيلد وتم تطويره بالتعاون بين AMG وRenntech في فلوريدا عبر توسيع محرك V8 من 4.2 إلى 6.0 لترات ليرفع القوة من 275 حصاناً إلى 434 حصاناً وعزم الدوران إلى 525 رطل-قدم.",
+      "تتضمن تعديلات E60 نظام عادم من الفولاذ المقاوم للصدأ، ومدخل هواء من الكربون، وتبريداً مُحسناً للزيت، وتروس تفاضلية محدودة الانزلاق، ومكابح أكبر لتنطلق إلى 60 ميلاً في الساعة في 4.6 ثوانٍ وتتجاوز سرعتها القصوى 200 ميل في الساعة. وعلى الرغم من صنع 60 وحدة فقط، يمكن العثور على نسخة غير تابعة لـ JS بسعر يقل عن 60,000 دولار."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "استعراض سيارات مرسيدس كلاسيكية بأسعار تتراوح بين 5,000 و60,000 دولار.",
+      "تسليط الضوء على قدرات طراز R129 SL 500 ومواصفاته العريقة.",
+      "إبراز ندرة وتاريخ طراز Renntech E60 RS المخصص لجيري ساينفيلد."
+    ],
+    "keyMetrics": [
+      "322 hp",
+      "434 hp",
+      "4.6s"
+    ],
+    "specsTable": [],
+    "categoryId": "prices",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "mercedes-benz"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/mercedes-benz-renntech-e60-rs-4.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2002-mercedes-benz-sl-500-1.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2002-mercedes-benz-sl-500-3.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2002-mercedes-benz-sl-500-4.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2002-mercedes-benz-sl-500-7.JPG?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2002-mercedes-benz-sl-500-10.JPG?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2002-mercedes-benz-sl-500-2.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/mercedes-benz-renntech-e60-rs-4.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2002-mercedes-benz-sl-500-1.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2002-mercedes-benz-sl-500-3.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2002-mercedes-benz-sl-500-4.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2002-mercedes-benz-sl-500-7.JPG?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2002-mercedes-benz-sl-500-10.JPG?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/2002-mercedes-benz-sl-500-2.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/affordable-mercedes-benz-collectors-cars-you-can-buy/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T12:05:18+00:00",
+    "fetchedAt": "2027-01-02T12:36:50.173867+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "ffc41fbbf0472d18",
+    "titleAr": "خلاف حاد ليلة رأس السنة ينتهي بانتزاع الجناح الخلفي للبرامبورغ هوراكان",
+    "titleOriginal": "Man Rips Rear Wing Off Lamborghini Huracán In Heated New Year's Eve Confrontation",
+    "summaryAr": "تحول خلاف حاد بسبب صوت عادم لامبورغيني هوراكان المرتفع إلى اشتباك جسدي أسفر عن إلحاق أضرار بالغة بالجناح الخلفي للسيارة الخارقة.",
+    "aiSummaryAr": "يوثق هذا الخبر حادثة تخريب لطراز لامبورغيني هوراكان نتيجة مشادة كلامية حول ضجيج العادم ليلة رأس السنة، مما يعكس الجDل المثار حول السيارات الصاخبة.",
+    "bodyParagraphsAr": [
+      "تطور خلاف حاد نشب بين بعض الأشخاص حول الصوت المرتفع لعادم سيارة لامبورغيني بسرعة ليتحول إلى اشتباك جسدي مباشر.",
+      "أسفر هذا التنازع عن تعرض السيارة الخارقة باهظة الثمن لأضرار مادية واضحة تمثلت في انتزاع جناحها الخلفي بشكل كامل.",
+      "تعكس الحادثة مدى حدة التوترات المرتبطة بالمركبات الرياضية ذات العوادم الصاخبة في الشوارع العامة خلال الاحتفالات."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [
+      "اشتباك جسدي بسبب صوت عادم لامبورغيني هوراكان المرتفع.",
+      "تخريب السيارة وانتزاع جناحها الخلفي ليلة رأس السنة."
+    ],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "supercars",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "C",
+    "importanceScore": 4,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "italy"
+    ],
+    "countryCode": "IT",
+    "countryAr": "إيطاليا",
+    "brandIds": [
+      "lamborghini"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "lamborghini-huracan"
+    ],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/2N9x7z/s3/man-rips-off-lamborghini-rear-wing.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/2N9x7z/s3/man-rips-off-lamborghini-rear-wing.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820609/man-rips-wing-off-lamborghini-video/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T12:00:00+00:00",
+    "fetchedAt": "2027-01-02T12:36:50.173990+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "0cde1c7fe7389666",
+    "titleAr": "فيراري تختبر نظام نقل الحركة اليدوي المحاكي على نموذج تجريبي لـ SF90",
+    "titleOriginal": "Ferrari’s Simulated Manual Could Be Coming To More Models Soon",
+    "summaryAr": "رصدت عدسات المصورين نموذجاً تجريبياً لـ فيراري SF90 بتمويهات خاصة، وسط ترجيحات بأن الشركة تختبر نظام ناقل الحركة اليدوي المحاكي المخصص لطرازاتها المستقبلية.",
+    "aiSummaryAr": "تختبر فيراري نظام \"Manuale\" الإلكتروني الجديد على منصة SF90، مما يشير إلى نية الصانع الإيطالي جلب تجربة ناقل الحركة اليدوي المبتكرة إلى طرازات مستقبلية أخرى بمحركات وسطى.",
+    "bodyParagraphsAr": [
+      "ظهر نموذج تجريبي غامض لسيارة فيراري SF90 مرتدياً تمويهات كثيفة، ويُعتقد أنه يعمل كمركبة اختبار لنظام التعشيق اليدوي المحاكي الذي ظهر لأول مرة في طراز 12Cilindri Manuale.",
+      "على الرغم من انتهاء إنتاج SF90 المزودة بمحرك V8 ثنائي التيربو هجين بقوة إجمالية تبلغ 986 حصاناً، فإن استخدام هذا الهيكل يشير إلى تخطيط فيراري لاعتماد النظام في سيارات ذات محرك خلفي وسطى.",
+      "تشمل الاحتمالات المستقبلية توفير النظام في بديلة SF90 التي تحمل اسم 849 Testarossa بقوة 1,036 حصاناً، أو حتى إضافته كإصدار خاص فائق على طراز F80 الرائد الذي يعتمد على محرك V6 هجين بقوة 1,184 حصاناً.",
+      "يعتمد نظام Manuale من فيراري على ناقل حركة يدوي إلكتروني بالكامل (manual-by-wire) يتحكم بناقل الحركة المزدوج ذي السرعات الثماني عبر إشارات كمبيوترية، مع بدّال قابض (دبرياج) يحاكي الشعور الحقيقي دون وصلات ميكانيكية تقليدية.",
+      "يتيح هذا النظام للسيارة العمل بوضع يدوي مكون من ست سرعات أو بوضع أوتوماتيكي كامل، مما يمنح فيراري فرصة لتعزيز هوامش الربح وتقديم تجربة قيادة فريدة في إصدارات حصرية."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "فيراري تختبر ناقل الحركة اليدوي المحاكي على هيكل SF90.",
+      "احتمالية تزويد طراز 849 Testarossa أو الفلاغشيب F80 بالنظام الجديد.",
+      "آلية عمل نظام Manuale الإلكتروني بدون وصلات ميكانيكية."
+    ],
+    "keyMetrics": [
+      "986 hp",
+      "1,184 hp",
+      "8-speed"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "spy",
+    "stage": "leak",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "italy"
+    ],
+    "countryCode": "IT",
+    "countryAr": "إيطاليا",
+    "brandIds": [
+      "ferrari"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/6a477105b943cb0021d01c8f-jh-ferrari167gh-100-1.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/ferrari-f80-aperta-spy-photo-4.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/6a47752f4fa1930021f74a94-12_cilindri_manuale_31-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/6a477105b943cb0021d01c8f-jh-ferrari167gh-100-1.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/07/ferrari-f80-aperta-spy-photo-4.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/6a47752f4fa1930021f74a94-12_cilindri_manuale_31-1.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/ferrari-sf90-simulated-manual-spy-december-2026/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T11:10:17+00:00",
+    "fetchedAt": "2027-01-02T12:36:50.174143+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "d11ba5bf4ac9f0c5",
+    "titleAr": "حصاد 2026 في دردشة عرب جي تي: استعراض أبرز السيارات وتجارب حصرية",
+    "titleOriginal": "حصاد 2026 في «دردشة 269»: أفضل سيارات جربناها",
+    "summaryAr": "استعرض فريق عرب جي تي حصاد عام 2026 في الحلقة 269 من برنامج دردشة سيارات، متضمنة تجارب حصرية لأبرز السيارات الخارقة والفاخرة.",
+    "aiSummaryAr": "يقدم فريق عرب جي تي تقييمًا شاملًا لأبرز سيارات عام 2026، مستعرضين تجارب حصرية لماكلارين W1 ومايباخ زبلين، إلى جانب انضمام أول سيارة صينية لكراج صهيب شعشاعة.",
+    "bodyParagraphsAr": [
+      "افتتح فريق عرب جي تي المكون من مصعب وصهيب شعشاعة وكريم ديب عامهم الجديد بالحلقة رقم 269 من برنامج دردشة سيارات لاستعراض أبرز محطات عام 2026 وتجاربهم القيادية المتنوعة.",
+      "تضمن حصاد مصعب شعشاعة تجربة نادرة لمايباخ زبلين المكشوفة بمحرك V12 سعة 7,000 سي سي، وتجربة كورفيت Z06 ورينج روفر الكهربائية في اسكتلندا، ودودج دورانجو هيلكات.",
+      "توج صهيب شعشاعة عامه بتجربة ماكلارين W1 على الحلبات كواحد من 13 صحفيًا فقط حول العالم، إلى جانب قيادة فيراري 12Cilindri و296 سبيشالي، والإعلان عن انضمام جيتور G700 نسخة 'ضرغام' لكراجه الشخصي بقوة 904 أحصنة.",
+      "تطرق الفريق إلى نقد موضوعي لبعض السيارات التي لم ترتقِ للتوقعات مثل بورش ميشن إس وماكان GTS الكهربائية، مع الإعلان عن عودة برنامج 'راس براس' بمواجهات موسعة في عام 2027."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "صهيب شعشاعة يضم سيارة جيتور G700 'ضرغام' إلى كراجه الشخصي",
+      "تجربة حصرية لماكلارين W1 على الحلبات ضمن 13 صحفيًا عالميًا",
+      "الإعلان عن عودة برنامج 'راس براس' بمواجهات خماسية جديدة في 2027"
+    ],
+    "keyMetrics": [
+      "904 hp",
+      "1,000 كم",
+      "12 سلندر"
+    ],
+    "specsTable": [],
+    "categoryId": "reviews",
+    "reportType": "review",
+    "stage": "none",
+    "tier": "A",
+    "importanceScore": 9,
+    "priorityScore": 10,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi",
+      "uae"
+    ],
+    "countryCode": "AE",
+    "countryAr": "الإمارات العربية المتحدة",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://arabgt.com/wp-content/uploads/2027/01/ez2dchdk6hy.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://arabgt.com/wp-content/uploads/2027/01/ez2dchdk6hy.jpg"
+    ],
+    "sourceName": "عرب جي تي",
+    "sourceUrl": "https://arabgt.com/اخبار-سيارات/%d9%85%d8%aa%d9%81%d8%b1%d9%82%d8%a7%d8%aa/%d8%ad%d8%b5%d8%a7%d8%af-2026-%d9%81%d9%8a-%d8%af%d8%b1%d8%af%d8%b4%d8%a9-269-%d8%a3%d9%81%d8%b6%d9%84-%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%ac%d8%b1%d8%a8%d9%86%d8%a7%d9%87%d8%a7/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T10:22:34+00:00",
+    "fetchedAt": "2027-01-02T12:36:50.175118+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "39437db9b25aeadd",
+    "titleAr": "تراجع مبيعات تويوتا راف فور ولاند كروزر في السوق الأمريكي خلال عام 2026",
+    "titleOriginal": "The Seven Biggest Sales Losers Of 2026: From The Ford Escape’s 98% Collapse To Struggling EVs",
+    "summaryAr": "شهد عام 2026 تقلبات حادة في مبيعات السوق الأمريكي، أبرزها تراجع تويوتا راف فور بنسبة 29.2% بسبب تحديثات المصانع والانتقال للتشكيلة الهجين.",
+    "aiSummaryAr": "يسلط هذا التقرير الضوء على أبرز التغيرات في مبيعات السيارات بالسوق الأمريكي لعام 2026، موضحًا أسباب تراجع موديلات بارزة مثل راف فور ولاند كروزر لصالح منافسين مثل هوندا.",
+    "bodyParagraphsAr": [
+      "شهد عام 2026 تغيرات كبيرة في قطاع السيارات الأمريكي، شملت تراجع مبيعات بعض الطرازات الشهيرة بسبب تحولات السوق ومشاكل سلاسل الإمداد وإعادة هيكلة خطوط الإنتاج.",
+      "سجلت تويوتا راف فور تراجعًا بنسبة 29.2% ما يمثل انخفاضًا بأكثر من 100,000 وحدة، مرجعًا ذلك إلى أسباب تتعلق بالتوريد وإعادة تجهيز المصانع للتحول نحو الطرازات الهجينة بالكامل.",
+      "استفادت منافسات الفئة من هذا الوضع، حيث ارتفعت مبيعات نيسان روج بنسبة 24.8%، بينما تصدرت هوندا CR-V فئة الكروس أوفر المدمجة مسجلة 403,579 مبيعًا بحلول نهاية شهر نوفمبر.",
+      "من جهة أخرى، خسرت تويوتا لاند كروزر نحو ربع مبيعاتها بحلول نهاية الربع الثالث، متأثرة بالمنافسة الداخلية الشديدة من طرازات تويوتا الأخرى مثل جراند هايلاندر و4Runner."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تراجع مبيعات تويوتا راف فور بنسبة 29.2% لأسباب إنتاجية",
+      "هوندا CR-V تتصدر الفئة بـ 403,579 وحدة مباعة حتى نوفمبر",
+      "تراجع مبيعات تويوتا لاند كروزر بنسبة 25% بسبب المنافسة الداخلية"
+    ],
+    "keyMetrics": [
+      "29.2%",
+      "403,579",
+      "24.8%"
+    ],
+    "specsTable": [
+      {
+        "label": "2026 YTD Sales",
+        "value": "253,664"
+      },
+      {
+        "label": "2025 YTD Sales",
+        "value": "358,134"
+      },
+      {
+        "label": "% Change",
+        "value": "-29.2%"
+      }
+    ],
+    "categoryId": "prices",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "ford"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/04/2027_landcruiser_heritageblue_004.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026-toyota-rav4-phev-exterior-6.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026-toyota-rav4-phev-exterior-3.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026_toyota-rav4-hev_limited_stormcloud_183_nr-1.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2026-toyota-rav4-hev-woodland.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2026-toyota-rav4-hev-woodland-exterior-3.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/2025-toyota-land-cruiser-004.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/04/2027_landcruiser_heritageblue_004.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026-toyota-rav4-phev-exterior-6.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026-toyota-rav4-phev-exterior-3.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/2026_toyota-rav4-hev_limited_stormcloud_183_nr-1.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2026-toyota-rav4-hev-woodland.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/09/2026-toyota-rav4-hev-woodland-exterior-3.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/2025-toyota-land-cruiser-004.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/biggest-sales-losers-of-2026/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T10:08:19+00:00",
+    "fetchedAt": "2027-01-02T12:36:50.174960+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "c36b1870a3c8cc13",
+    "titleAr": "رئيس رينو الجديد يقود خطة Futuready الصارمة لخفض تكاليف التطوير 40%",
+    "titleOriginal": "Exclusive: Testing Renault's top secret new cars - with the firm's boss",
+    "summaryAr": "يخوض الرئيس التنفيذي الجديد لشركة رينو، فرانسوا بروفوست، اختبارًا ميدانيًا مكثفًا على حلبة سرية قرب باريس لاستعراض 36 طرازًا جديدًا مخططًا إطلاقها بحلول عام 2030.",
+    "aiSummaryAr": "تكشف هذه الجولة السرية عن ملامح خطة Futuready التي يقودها فرانسوا بروفوست لتبسيط الإدارة وخفض تكاليف التطوير بنسبة 40%، مما يهم عشاق العلامة الفرنسية ومستقبل طرازاتها.",
+    "bodyParagraphsAr": [
+      "تولى فرانسوا بروفوست منصبه كمدير تنفيذي لمجموعة رينو في يوليو الماضي خلفًا للرئيس السابق، ليقود المرحلة القادمة وسط توقعات بالاستمرارية والتطوير الاستراتيجي المنهجي لخطط الشركة المستقبلية.",
+      "كشف بروفوست عن استراتيجية 'Futuready' الجديدة التي تهدف إلى تبسيط الهيكل الإداري لمجموعة رينو وخفض تكاليف تطوير الطرازات الجديدة بنسبة ملحوظة تصل إلى 40% لمواجهة المنافسة القوية.",
+      "تتضمن خطة العمل دمج أقسام سابقة مثل Mobilize وAmpere بهدف تحسين كفاءة التكاليف وتوزيع الخبرات، مع الالتزام بطرح 36 طرازًا جديدًا عبر مختلف العلامات التجارية بحلول عام 2030.",
+      "ركزت الجولة الميدانية السرية على حلبة جنوب غرب باريس على اختبار مجموعة متنوعة من السيارات والفانز، بحضور فريق ضخم يضم 20 مديرًا ورئيس قسم من بينهم مصمم مجموعة رينو لورنس فان دن أكر."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "إطلاق استراتيجية Futuready لخفض تكاليف تطوير السيارات بنسبة 40%",
+      "إعادة دمج قسمي Mobilize وAmpere لتعزيز الكفاءة المالية",
+      "التحضير لإطلاق 36 طرازًا جديدًا لجميع علامات المجموعة بحلول 2030"
+    ],
+    "keyMetrics": [
+      "40%",
+      "36 طرازًا",
+      "2030"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "europe",
+      "uk",
+      "france"
+    ],
+    "countryCode": "FR",
+    "countryAr": "فرنسا",
+    "brandIds": [
+      "renault"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "hyundai-ioniq5n"
+    ],
+    "imageUrl": null,
+    "galleryImages": [],
+    "galleryUrls": [],
+    "sourceName": "Autocar",
+    "sourceUrl": "https://www.autocar.co.uk/car-news/features/exclusive-testing-renaults-top-secret-new-cars-firms-boss",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T10:00:00+00:00",
+    "fetchedAt": "2027-01-02T12:36:50.174812+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "73555fb4f681e713",
+    "titleAr": "الصين تتوعد أمريكا بإجراءات انتقامية رداً على قانون حظر السيارات الصينية حتى 2042",
+    "titleOriginal": "الصين تتوعد أمريكا بإجراءات انتقامية رداً على قانون حظر السيارات الصينية حتى 2042",
+    "summaryAr": "المربع نت – لم يتأخر الرد الصيني على قرار الولايات المتحدة بإغلاق أسواقها أمام شركات السيارات الصينية لمدة 15 عاماً على الأقل، إذ أعلنت وزارة التجارة الصينية في الأول من يناير اعتزام بكين اتخاذ إجراءات مضادة لحماية مصالح شركاتها، دون الكشف",
+    "aiSummaryAr": "المربع نت – لم يتأخر الرد الصيني على قرار الولايات المتحدة بإغلاق أسواقها أمام شركات السيارات الصينية لمدة 15 عاماً على الأقل، إذ أعلنت وزارة التجارة الصينية في الأول من يناير اعتزام بكين اتخاذ إجراءات مضادة لحماية مصالح شركاتها، دون الكشف عن طبيعة هذه الإجراءات أو موعد تطبيقها. وكان الرئيس الأمريكي",
+    "bodyParagraphsAr": [
+      "المربع نت – لم يتأخر الرد الصيني على قرار الولايات المتحدة بإغلاق أسواقها أمام شركات السيارات الصينية لمدة 15 عاماً على الأقل، إذ أعلنت وزارة التجارة الصينية في الأول من يناير اعتزام بكين اتخاذ إجراءات مضادة لحماية مصالح شركاتها، دون الكشف عن طبيعة هذه الإجراءات أو موعد تطبيقها.",
+      "وكان الرئيس الأمريكي دونالد ترامب قد وقع في 30 ديسمبر الماضي على قانون أمن المركبات المتصلة، الذي يحظر استيراد وتصنيع وبيع السيارات المرتبطة بالصين في الولايات المتحدة حتى عام 2042 على الأقل، لتتحول القيود التجارية الحالية إلى تشريع يصعب التراجع عنه مستقبلاً.",
+      "وصفت وزارة التجارة الصينية القرار الأمريكي بأنه نموذج للسياسات الحمائية والأحادية، مؤكدة أنه ينتهك المبادئ الأساسية لمنظمة التجارة العالمية، وتعهدت باتخاذ إجراءات مضادة لحماية مصالح الصين والحقوق المشروعة لشركاتها.",
+      "كما أعربت الجمعية الصينية لمصنعي السيارات عن دعمها لموقف الحكومة، واصفة القانون بالتمييزي، ومحذرة من أن عزل صناعة السيارات الأمريكية عن المنافسة الصينية سيضعف قدرتها التنافسية على المدى الطويل.",
+      "دخلت القيود المفروضة على السيارات الكاملة حيز التنفيذ اعتباراً من الأول من يناير 2027، فيما سيتم تطبيق القيود على البرمجيات والمكونات الإلكترونية المرتبطة بأنظمة الاتصال والقيادة الذاتية بشكل تدريجي خلال الأعوام المقبلة، وصولاً إلى بعض الأنظمة الإلكترونية الخاصة ببطاريات السيارات الكهربائية والشاحنات الثقيلة.",
+      "ولا يقتصر القانون على منع استيراد السيارات الصينية، بل يغلق كذلك الباب أمام تصنيعها محلياً في الولايات المتحدة، مع فرض عقوبات مالية تبدأ من 1.5 مليون دولار (5.625 مليون ريال)، أو خمسة أضعاف قيمة المعاملة المخالفة، أيهما أعلى."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [],
+    "keyMetrics": [],
+    "specsTable": [],
+    "categoryId": "latest",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "C",
+    "importanceScore": 4,
+    "priorityScore": 10,
+    "regionIds": [
+      "world",
+      "gulf",
+      "saudi"
+    ],
+    "countryCode": "SA",
+    "countryAr": "السعودية",
+    "brandIds": [],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2027/01/WEB-1536x864.webp",
+    "galleryImages": [
+      "https://www.almuraba.net/wp-content/uploads/2027/01/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-2027-01-01T222935.847-1.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/Chery-Arrizo-7-Blue-Sedan-Showcase.png"
+    ],
+    "galleryUrls": [
+      "https://www.almuraba.net/wp-content/uploads/2027/01/WEB-1536x864.webp",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-2027-01-01T222935.847-1.jpg",
+      "https://www.almuraba.net/wp-content/uploads/2027/01/Chery-Arrizo-7-Blue-Sedan-Showcase.png"
+    ],
+    "sourceName": "المربع نت",
+    "sourceUrl": "https://www.almuraba.net/%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d8%a9-12/",
+    "originalLanguage": "ar",
+    "isTranslated": false,
+    "isAiProcessed": false,
+    "publishedAt": "2027-01-02T08:13:56+00:00",
+    "fetchedAt": "2027-01-02T12:36:50.175478+00:00",
+    "extraSources": []
+  },
+  {
     "id": "a8c2cc3635ec4424",
     "titleAr": "How low can you go? Meet the prize-winning hot rod hero",
     "titleOriginal": "How low can you go? Meet the prize-winning hot rod hero",
@@ -5359,522 +5800,5 @@
     "extraSources": [],
     "auditedVersion": 2,
     "auditedAt": "2027-01-01T04:29:49.833411+00:00"
-  },
-  {
-    "id": "98306480464bf8b8",
-    "titleAr": "أفضل سيارات الفئة الفاخرة تحت سقف 100 ألف دولار لعام 2027",
-    "titleOriginal": "Best Cars Under $100k For 2027 | 2027 Ratings | Cars Priced $75k To $100k",
-    "summaryAr": "دليلك الشامل لأفضل السيارات ضمن شريحة 75 إلى 100 ألف دولار لعام 2027، والتي تقدم أعلى قيمة مقابل المال.",
-    "aiSummaryAr": "يستعرض هذا الدليل السيارات الأبرز التي تقترب أسعارها من حاجز الستة أرقام، مسلطاً الضوء على الخيارات الرياضية والعائلية التي تحقق معادلة القيمة والأداء.",
-    "bodyParagraphsAr": [
-      "عندما تقترب ميزانية شراء السيارة من حاجز الستة أرقام، يصبح البحث عن القيمة القصوى مقابل كل دولار أمراً في غاية الأهمية. تتنوع الخيارات في شريحة السعر بين 75,000 و100,000 دولار بشكل هائل من حيث الحجم والغاية، سواء كان ذلك في سيارة رياضية كوبيه ممتعة مثل BMW M4 أو مركبة عائلية واسعة.",
-      "مع تجاوز متوسط سعر السيارة الجديدة في السوق لأول مرة حاجز 50,000 دولار، تشهد هذه الفئة السعرية منافسة محتدمة تتصاعد يوماً بعد يوم، مما يجعل التروي ودراسة الخيارات أمراً ضرورياً قبل اتخاذ قرار الشراء النهائي.",
-      "تم جمع أفضل خيارات السيارات التي تقل أسعارها عن 100,000 دولار بناءً على تجارب القيادة الميدانية وتقييمات الأداء ومدى ما تقدمه من عوائد حقيقية للمشتري مقابل ما يدفع من أموال.",
-      "تحصل السيارات المعنية على تقييمات دقيقة تُعرف باسم BuzzScore مقارنة بالمنافسين المباشرين في نفس الفئة، وهي تقييمات يتم تحديثها بشكل مستمر مواكبةً لأحدث الإصدارات التي تصل إلى الأسواق."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "تحديثات تقييمات السيارات لشريحة الأسعار حتى 100 ألف دولار",
-      "تحليل تنافسية السوق مع تجاوز متوسط الأسعار 50 ألف دولار"
-    ],
-    "keyMetrics": [
-      "$100k",
-      "$75k",
-      "$50k"
-    ],
-    "specsTable": [],
-    "categoryId": "prices",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 4,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/12/2023-2025-genesis-g90-sedan-4.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/12/2023-2025-genesis-g90-sedan-4.jpg"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/cars/75k-100k/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T11:30:18+00:00",
-    "fetchedAt": "2026-12-31T12:45:03.372431+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:10.645582+00:00"
-  },
-  {
-    "id": "fdf86bb8423b4936",
-    "titleAr": "فيراري F50: عندما نقلت الحصان الجامح محرك الفورمولا 1 إلى الشوارع",
-    "titleOriginal": "Ferrari Was Technically The First Automaker To Fit An F1 Engine In A Road-Legal Car",
-    "summaryAr": "قصة تطوير فيراري F50 وأول محرك سباقات فورمولا 1 يتم نقله رسمياً وتركيبه في سيارة مخصصة للطرقات العامة.",
-    "aiSummaryAr": "يستعرض هذا التقرير التاريخ الهندسي لفيراري F50 وكيف استمدت هيكلها ونظام تعليقها ومحركها V10 من سيارات الفورمولا 1 لتصبح أيقونة تسعينات القرن الماضي.",
-    "bodyParagraphsAr": [
-      "فكرة نقل تقنية الفورمولا 1 مباشرة إلى سيارة مخصصة للطرقات لم تصبح قديمة أبداً، وخير مثال على ذلك مرسيدس-AMG ONE التي تحمل عتاد الفورمولا 1 الحقيقي تحت هيكلها. ولكن قبل أن يتصدر هذا المشروع العناوين، قامت صانعة سيارات واحدة بهدوء بسبق الجميع وتطبيق الفكرة؛ إذ لم تكتفِ فيراري بالاستلهام من قمة رياضة المحركات، بل أخذت محرك فورمولا 1 حقيقي وطورته للشوارع وبنت سيارة كاملة حوله، وهي فيراري F50.",
-      "تعتبر فيراري F40 واحدة من أعظم السيارات في التاريخ، ولذلك كان على السيارة البديلة أن تملأ حذاءً ضخماً للغاية. ورغم أنها قصرت أحياناً عن سابقتها، إلا أن F50 امتلكت ما لم تمتلكه F40 أبداً: إرث فورمولا 1 منسوجاً في صميم حمضها النووي، حيث بدأت إنتاجها بين عامي 1995 و1997 كواحدة من أقصر دورات الإنتاج لفيراري.",
-      "تم نقل ثلاثة مكونات رئيسية مباشرة من سيارات الفورمولا 1 إلى فيراري F50: المحرك، هندسة التعليق، وحوض الألياف الكربونية المركب. تم ربط مقصورة الركاب المصنوعة من ألياف الكربون مباشرة بنظام التعليق الأمامي، إلى جانب هيكل فرعي أنبوبي لدعم المبرد والمكونات المساعدة الأخرى.",
-      "تميزت F50 بنظام تعليق مستقل بأربع عجلات يستخدم عظام ترقوة مع أذرع متصلة بنابض ومخمدات، تماماً مثل إعدادات سيارات الفورمولا 1 في ذلك العصر. والأكثر أهمية هو أن المحرك نفسه عمل كعنصر إجهاد رئيسي، حيث تم تثبيته بصلابة دون حوامل مطاطية ليعمل كعنصر حامل للأحمال لكل من ناقل الحركة والتعليق الخلفي.",
-      "نبض القلب في فيراري F50 كان محرك Tipo F130B V12 الشهير، المستمد مباشرة من محرك 3.5 لتر V12 المستخدم في سيارة الفورمولا 1 فيراري 641 لعام 1990. تميز المحرك بزاوية 65 درجة، وعمودين علويين للكامة لكل صف أسطوانات، ونظام تزييت حوض جاف، وخمس صمامات لكل أسطوانة، لتنقل القوة عبر ناقل حركة خلفي يدوي من ست سرعات."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 5,
-    "whatsNewAr": [
-      "فيراري F50 أول سيارة طرقات بمحرك فورمولا 1 حقيقي",
-      "استعراض التفاصيل الهندسية المستوحاة من حلبات السباق",
-      "تسليط الضوء على محرك V10 الشهير وتصميمها الفريد"
-    ],
-    "keyMetrics": [
-      "3.5L V12",
-      "1995-1997"
-    ],
-    "specsTable": [
-      {
-        "label": "Model",
-        "value": "Ferrari F50"
-      },
-      {
-        "label": "Engine",
-        "value": "4.7L NA V12"
-      },
-      {
-        "label": "Horsepower",
-        "value": "520 hp @ 8,000 rpm"
-      },
-      {
-        "label": "Torque",
-        "value": "347 lb-ft @ 6,500 rpm"
-      },
-      {
-        "label": "0-60",
-        "value": "3.8 seconds"
-      },
-      {
-        "label": "Top speed",
-        "value": "202 mph"
-      }
-    ],
-    "categoryId": "supercars",
-    "reportType": "official",
-    "stage": "production",
-    "tier": "A",
-    "importanceScore": 9,
-    "priorityScore": 32,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "italy"
-    ],
-    "countryCode": "IT",
-    "countryAr": "إيطاليا",
-    "brandIds": [
-      "ferrari"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior-9.jpg",
-    "galleryImages": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior-7.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior-8.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior-6.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior-1.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior-2.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
-    ],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior-9.jpg",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior-7.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior-8.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior-6.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior-1.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/03/1995-ferrari-f50-exterior-2.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/ferrari-f50-first-automaker-fit-f1-engine-road-legal-car/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T10:45:18+00:00",
-    "fetchedAt": "2026-12-31T12:45:03.371132+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:47.245409+00:00"
-  },
-  {
-    "id": "527c04d1b85e9bbe",
-    "titleAr": "فورد تتمسك بمنصاتها الخاصة رغم الشراكات مع رينو وجيلي",
-    "titleOriginal": "Ford Won't Abandon Its Own Platforms Despite Renault And Geely Partnerships",
-    "summaryAr": "تؤكد فورد التزامها باستخدام منصاتها الهندسية الخاصة في طرازات مثل برونكو الأوروبية رغم شراكاتها الاستراتيجية مع رينو وجيلي.",
-    "aiSummaryAr": "توضح خطط فورد الاستراتيجية قدرتها على الجمع بين تطوير منصاتها الخاصة في مشاريع رئيسية والاستفادة من التحالفات لتقليل التكاليف في طرازات أخرى.",
-    "bodyParagraphsAr": [
-      "تواصل شركة فورد رسم ملامح استراتيجيتها الصناعية في السوق الأوروبي والعالمي، مؤكدة تمسكها التام بتطوير واستخدام منصاتها الهندسية الخاصة بغض النظر عن الشراكات والتحالفات الواسعة التي عقدتها مؤخراً مع شركات كبرى مثل رينو وجيلي.",
-      "على سبيل المثال، تعتمد نسخة فورد برونكو المخصصة للسوق الأوروبية على منصة C2 الخاصة بالشركة الأمريكية، حيث يتم إنتاجها وتجميعها خط إنتاج واحد في مصنع فالنسيا إلى جانب طراز Kuga الشهير، مما يعكس ثقة الشركة في كفاءة هندستها الذاتية.",
-      "في المقابل، تستخدم فورد شراكاتها الاستراتيجية مع رينو وجيلي لتطوير وتصنيع طرازات أخرى محددة، وهي خطوة تهدف إلى تحسين الكفاءة التشغيلية وخفض تكاليف التطوير للسيارات ذات الجدوى الاقتصادية المختلفة.",
-      "تؤكد هذه السياسة المزدوجة التزام فورد بالحفاظ على الهوية الديناميكية والأداء المعهود في سياراتها الأيقونية، مع تبني مرونة تجارية تضمن لها الاستمرار والمنافسة بقوة في مشهد صناعة السيارات المتغير باستمرار."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 2,
-    "whatsNewAr": [
-      "فورد تؤكد الاعتماد على منصاتها الخاصة مثل C2 لطراز برونكو الأوروبي",
-      "استمرار الإنتاج في مصنع فالنسيا بجانب طراز Kuga",
-      "توظيف شراكات رينو وجيلي في طرازات محددة دون التخلي عن الهوية"
-    ],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "tech",
-    "reportType": "official",
-    "stage": "production",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "ford"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://cdn.motor1.com/images/mgl/A6bAx/s3/2021-ford-bronco-sport.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://cdn.motor1.com/images/mgl/A6bAx/s3/2021-ford-bronco-sport.jpg"
-    ],
-    "sourceName": "Motor1",
-    "sourceUrl": "https://www.motor1.com/news/820564/ford-europe-bronco-platform/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T10:31:39+00:00",
-    "fetchedAt": "2026-12-31T12:45:03.371894+00:00",
-    "extraSources": [
-      {
-        "name": "Autocar",
-        "url": "https://www.autocar.co.uk/car-news/new-cars/ford-commits-its-own-platforms-amid-tie-ups-renault-and-geely",
-        "language": "en"
-      }
-    ],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:16.636274+00:00"
-  },
-  {
-    "id": "4d5294f32d351056",
-    "titleAr": "أزمة غير مسبوقة تضرب وكالات السيارات في الصين وإغلاق آلاف المعارض",
-    "titleOriginal": "وكالات السيارات في الصين تواجه أكبر أزمة في تاريخها.. إغلاق آلاف المعارض وعملاء مهددون بخسارة أموالهم",
-    "summaryAr": "تشهد وكالات السيارات في الصين أزمة مالية خانقة أدت إلى إغلاق آلاف المعارض وسط تراجع الطلب وخسائر حادة لعلامات مرسيدس وبي إم دبليو وبورش.",
-    "aiSummaryAr": "تكشف الأزمة عن إغلاق نحو 1,800 معرض في النصف الأول من 2026 نتيجة حرب الأسعار، مع تورط عملاء في مشاكل قانونية ومالية لاسترداد أموالهم وتسجيل سياراتهم.",
-    "bodyParagraphsAr": [
-      "تواجه سوق السيارات في الصين أسوأ أزمة في تاريخها الحديث مع استمرار حرب الأسعار وتصاعد الضغوط المالية على وكلاء التوزيع وعجزهم عن الوفاء بالتزاماتهم.",
-      "أظهرت بيانات الجمعية الصينية لوكلاء السيارات خروج نحو 1,800 معرض معتمد من الخدمة خلال النصف الأول من عام 2026 بمعدل 10 معارض يومياً.",
-      "امتدت الخسائر لتشمل أبرز العلامات الفاخرة العالمية؛ إذ تراجعت شبكة معارض مرسيدس من 720 إلى 583 معرضاً، وانخفضت معارض بي إم دبليو إلى 549، بينما تستهدف بورش تقليص معارضها إلى 80 معرضاً.",
-      "تسببت هذه الاضطرابات في عجز مئات العملاء عن تسجيل سياراتهم أو استرداد أموالهم بعد رهن الوكلاء لشهادات الملكية لدى البنوك للحصول على القروض والسيولة.",
-      "رغم القوانين التي تُلزم الوكلاء بتسليم المستندات، فإن الشركات المصنعة لا تتحمل تلقائياً مسؤولية سداد ديون وكلائها أو تعويض العملاء المتضررين من هذه الانهيارات المالية المتسارعة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "إغلاق آلاف المعارض الصينية بمعدل 10 معارض يومياً في 2026.",
-      "تضرر علامات مرسيدس وبي إم دبليو وبورش بانكماش شبكات توزيعها.",
-      "عملاء مهددون بخسارة أموالهم وعجزهم عن تسجيل سياراتهم."
-    ],
-    "keyMetrics": [
-      "1,800 showrooms",
-      "33%",
-      "1.72 million"
-    ],
-    "specsTable": [],
-    "categoryId": "prices",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "A",
-    "importanceScore": 9,
-    "priorityScore": 10,
-    "regionIds": [
-      "world",
-      "gulf",
-      "saudi",
-      "china"
-    ],
-    "countryCode": "CN",
-    "countryAr": "الصين",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.almuraba.net/wp-content/uploads/2026/12/image-7-1.jpg",
-    "galleryImages": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/freelander_4s-1500x844-2.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/image-6.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg"
-    ],
-    "galleryUrls": [
-      "https://www.almuraba.net/wp-content/uploads/2026/12/image-7-1.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/freelander_4s-1500x844-2.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/image-6.jpg",
-      "https://www.almuraba.net/wp-content/uploads/2026/12/%D9%82%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D9%86%D8%AA-11.07.33-PM-99.jpg"
-    ],
-    "sourceName": "المربع نت",
-    "sourceUrl": "https://www.almuraba.net/%d9%88%d9%83%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d8%b5%d9%8a%d9%86/",
-    "originalLanguage": "ar",
-    "isTranslated": false,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T10:15:00+00:00",
-    "fetchedAt": "2026-12-31T12:45:03.372271+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:00.418926+00:00"
-  },
-  {
-    "id": "70c7b9b622b8ba03",
-    "titleAr": "شفروليه سيلفرايد الفاخرة بمحرك كامارو V8 بسعر ينافس سيارات البيك أب الصغيرة",
-    "titleOriginal": "Chevrolet’s 420-HP V8 Camaro-Powered Pickup Is Selling For Less Than A Ford Maverick Lariat",
-    "summaryAr": "توفر شفروليه سيلفرادو هاي كاونتري موديل 2022.5 محرك V8 المأخوذ من كامارو بقوة 420 حصاناً، وتباع في السوق المستعملة بأسعار تقل عن فورد مافريك لاريَات الجديدة.",
-    "aiSummaryAr": "يجمع هذا الطراز بين قوة محرك V8 سعة 6.2 لترات وتقنيات حديثة مثل نظام السوبر كروز وباب صندوق خلفي متعدد الوظائف، مقدمًا صفقة اقتصادية مقارنة بالشاحنات الصغيرة.",
-    "bodyParagraphsAr": [
-      "بعد مرور ثلاث سنوات على توقف إنتاج شفروليه كامارو، لا تزال أسعارها محافظة على مستوياتها حيث يباع طراز 1SS لعام 2022 بنحو 93% من سعرها الأصلي، مما دفع الباحثين عن الصفقات نحو بدائل ذكية.",
-      "تأتي شفروليه سيلفرادو هاي كاونتري موديل 2022.5 محملة بنفس محرك V8 الشهير الموجود في كامارو بقوة 420 حصاناً وسعة 6.2 لترات، والذي تم اعتماده منذ موديل 2014.",
-      "تتميز نسخة 2022.5 بتحديثات جوهرية تشمل نظام القيادة شبه الذاتية «سوبر كروز» المتوافق مع أكثر من 600,000 ميل من الطرق السريعة في أمريكا الشمالية، مع إمكانية استخدام النظام حتى عند سحب مقطورة.",
-      "تضم الشاحنة باب صندوق خلفي «Multi-Flex» مبتكر يوفر ست وضعيات مختلفة لتسهيل التحميل والتحويل إلى طاولة عمل محمولة أو عتبة صعود متطورة.",
-      "تُظهر جولات السوق المستعملة توفر هذه الشاحنات ذات العدادات المنخفضة بأسعار تنافسية تجعلها خيارًا أéconomيًّا ممتازًا مقارنة بفورد مافريك لاريات الجديدة تمامًا."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "محرك V8 بسعة 6.2 لتر بقوة 420 حصاناً مستوحى من كامارو.",
-      "نظام السوبر كروز للقيادة شبه الذاتية ودعم سحب المقطورات.",
-      "باب صندوق خلفي متعدد الوظائف بسته وضعيات تشغيل."
-    ],
-    "keyMetrics": [
-      "420 hp",
-      "6.2L V8",
-      "600,000 miles"
-    ],
-    "specsTable": [
-      {
-        "label": "Engine",
-        "value": "6.2-Liter V8"
-      },
-      {
-        "label": "Power",
-        "value": "420 hp"
-      },
-      {
-        "label": "Torque",
-        "value": "460 lb-ft"
-      },
-      {
-        "label": "Max. Towing Capacity",
-        "value": "13,300 lbs"
-      },
-      {
-        "label": "0-60",
-        "value": "5.5 Seconds"
-      },
-      {
-        "label": "Fuel Economy (combined)",
-        "value": "16 mpg"
-      },
-      {
-        "label": "Annual Fuel Expense",
-        "value": "$4,400"
-      }
-    ],
-    "categoryId": "prices",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "chevrolet"
-    ],
-    "tunerIds": [],
-    "carIds": [
-      "chevy-silverado"
-    ],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/07/2024-chevrolet-silverado-2500hd-high-country-06792-copy.jpg",
-    "galleryImages": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/12/2022-chevrolet-silverado-zr2-104.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/09/2022-chevrolet-silverado-highcountry-015-copy.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/2022-chevrolet-silverado-2500hd-multi-flex-tailgate-001-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/2022-2026-chevrolet-silverado-1500-4th-gen-gmtt1xx-facelift-40.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/08/2026-maverick-lariat_1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/chevrolet-silverado-2019-1280-dd6c0e4de7e40f0f3882d3fbf193076c15.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/07/2024-chevrolet-silverado-2500hd-high-country-06792-copy.jpg",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/12/2022-chevrolet-silverado-zr2-104.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/09/2022-chevrolet-silverado-highcountry-015-copy.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/05/2022-chevrolet-silverado-2500hd-multi-flex-tailgate-001-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/07/2022-2026-chevrolet-silverado-1500-4th-gen-gmtt1xx-facelift-40.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/08/2026-maverick-lariat_1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/chevrolet-silverado-2019-1280-dd6c0e4de7e40f0f3882d3fbf193076c15.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/chevrolet-silverado-1500-high-country-6-2-liter-v8-value/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T10:00:17+00:00",
-    "fetchedAt": "2026-12-31T12:45:03.372072+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2027-01-01T04:29:49.833425+00:00"
-  },
-  {
-    "id": "022328963d792e03",
-    "titleAr": "تجربة بي إم دبليو M135 الجديدة: هل فقدت بريقها الرياضي؟",
-    "titleOriginal": "The BMW M135 May Have Gone Soft, But It's Still Fun",
-    "summaryAr": "نظرة عن قرب على بي إم دبليو M135 الرابعة، بعد التخلي عن محرك الـ 6 أسطوانات والدفع الخلفي لصالح محرك 4 أسطوانات ودفع كلي.",
-    "aiSummaryAr": "تستعرض هذه المراجعة أداء الجيل الرابع من بي إم دبليو M135 وتنافسيتها مع أودي S3 ومرسيدس-AMG A35 بعد التحولات الكبيرة في منظومة الحركة.",
-    "bodyParagraphsAr": [
-      "تغيرت بي إم دبليو M135 كثيراً منذ إطلاقها لأول مرة في عام 2012. الطراز الأصلي كان يستخدم محرك بي إم دبليو الرائع المزود بشاحن توربيني سعة 3.0 لتر N55 بست أسطوانات مستقيمة بقوة 320 حصاناً و450 نيوتن متر من عزم الدوران مع دفع خلفي، مقدماً مستويات متعة قيادة رائدة في فئتها. تلا ذلك طراز M140i الأقوى المزود بمحرك B58 الشهير مع الاحتفاظ بالدفع الخلفي.",
-      "الآن، دخلت الفئة الأولى من بي إم دبليو جيلها الرابع، وتخلت M135 عن حرف 'i' من اسمها وتحولت إلى مفهوم مختلف تماماً. لقد ولت أيام الدفع الخلفي والمحرك سداسي الأسطوانات، لتستبدل بنظام دفع كلي على الروابع ومحرك رباعي الأسطوانات توربيني سعة 2.0 لتر، بهدف منافسة أودي S3 ومرسيدس-AMG A35.",
-      "على الورق قد لا تبدو M135 بنفس القوة الأداءية لسابقتها، لكنها تظل هاتشباك رياضية ممتعة. يولد محركها الجديد قوة 312 حصاناً و295 رطلاً قدماً (400 نيوتن متر) من العزم، متصلاً بناقل حركة من 7 سرعات ينقل القوة للعجلات الأربع، رغم أنها تتخلف قليلاً عن أودي S3 التي توفر 329 حصاناً.",
-      "تبدأ الأسعار في أستراليا لسيارة M135 من 95,109 دولار أسترالي (62,100 دولار أمريكي)، مما يجعلها باهظة الثمن مقارنة بمنافساتها مثل أودي S3 وسيارات فولكس فاجن غولف R، بينما تقل قليلاً عن مرسيدس-AMG A 35 التي تبدأ من 95,851 دولار أسترالي بقوة 302 حصان.",
-      "في الداخل، تتميز المقصورة بشاشة منحنية تضم لوحة عدادات بحجم 10.25 بوصة وشاشة مركزية بحجم 10.7 بوصة. تشمل التجهيزات القياسية مقاعد أمامية ماساج، شاشة عرض على الزجاج الأمامي، نظام صوتي من هارمان كاردون بـ 12 سماعة، وسقف زجاجي بانورامي، مما يعزز القيمة العملية للسيارة رغم تراجع بعض اللمسات المادية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "بي إم دبليو M135 تنتقل إلى محرك 4 أسطوانات ودفع كلي",
-      "مقارنة الأسعار والمواصفات مع أودي S3 ومرسيدس-AMG A35",
-      "تفاصيل التجهيزات التقنية والمقصورة الداخلية الجديدة"
-    ],
-    "keyMetrics": [
-      "312 hp",
-      "2.0L Turbo",
-      "400 Nm"
-    ],
-    "specsTable": [],
-    "categoryId": "reviews",
-    "reportType": "review",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 8,
-    "priorityScore": 32,
-    "regionIds": [
-      "world",
-      "europe",
-      "usa",
-      "germany",
-      "gulf",
-      "saudi"
-    ],
-    "countryCode": "DE",
-    "countryAr": "ألمانيا",
-    "brandIds": [
-      "bmw"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://www.carscoops.com/img/gallery/the-bmw-m135-may-have-gone-soft-but-its-still-fun/l-intro-1797951545.jpg",
-    "galleryImages": [
-      "https://www.carscoops.com/img/gallery/the-bmw-m135-may-have-gone-soft-but-its-still-fun/intro-1797951545.jpg",
-      "https://www.carscoops.com/img/gallery/the-bmw-m135-may-have-gone-soft-but-its-still-fun/its-new-but-expensive-1797951547.jpg",
-      "https://www.carscoops.com/img/gallery/the-bmw-m135-may-have-gone-soft-but-its-still-fun/sporty-and-familiar-cabin-1797951548.jpg",
-      "https://www.carscoops.com/img/uploads/embed/it-wDsXBx-1796954759.jpg",
-      "https://www.carscoops.com/img/gallery/the-bmw-m135-may-have-gone-soft-but-its-still-fun/how-quick-is-it-1797951549.jpg",
-      "https://www.carscoops.com/img/gallery/the-bmw-m135-may-have-gone-soft-but-its-still-fun/tell-me-more-about-the-engine-1797951551.jpg"
-    ],
-    "galleryUrls": [
-      "https://www.carscoops.com/img/gallery/the-bmw-m135-may-have-gone-soft-but-its-still-fun/l-intro-1797951545.jpg",
-      "https://www.carscoops.com/img/gallery/the-bmw-m135-may-have-gone-soft-but-its-still-fun/intro-1797951545.jpg",
-      "https://www.carscoops.com/img/gallery/the-bmw-m135-may-have-gone-soft-but-its-still-fun/its-new-but-expensive-1797951547.jpg",
-      "https://www.carscoops.com/img/gallery/the-bmw-m135-may-have-gone-soft-but-its-still-fun/sporty-and-familiar-cabin-1797951548.jpg",
-      "https://www.carscoops.com/img/uploads/embed/it-wDsXBx-1796954759.jpg",
-      "https://www.carscoops.com/img/gallery/the-bmw-m135-may-have-gone-soft-but-its-still-fun/how-quick-is-it-1797951549.jpg",
-      "https://www.carscoops.com/img/gallery/the-bmw-m135-may-have-gone-soft-but-its-still-fun/tell-me-more-about-the-engine-1797951551.jpg"
-    ],
-    "sourceName": "Carscoops",
-    "sourceUrl": "https://www.carscoops.com/2357665/2026-bmw-m135-review/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T10:00:00+00:00",
-    "fetchedAt": "2026-12-31T12:45:03.371366+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:47.245441+00:00"
-  },
-  {
-    "id": "f928b57a6a5cb71f",
-    "titleAr": "تيسلا موديل 3 بيرفورمانس تحصل على حزمة بيريلي المخصصة للحلبات مقابل 4,950 دولاراً",
-    "titleOriginal": "Tesla Model 3 Performance Adds Sticky Pirelli Track Package For $4,950",
-    "summaryAr": "أطلقت تيسلا حزمة بيريلي تروفيو آر إلكتر الجديدة كلياً لسيارة موديل 3 بيرفورمانس، والتي توفر تماسكاً أعلى وجنات عجلات جديدة بالكامل بسعر 4,950 دولاراً.",
-    "aiSummaryAr": "تستهدف حزمة بيريلي الجديدة عشاق القيادة الرياضية على الحلبات، حيث تفرض تيسلا شراء الحزمة كاملة متضمنة الإطارات والعجلات بقيمة 4,950 دولاراً.",
-    "bodyParagraphsAr": [
-      "أعلنت تيسلا عن إضافة حزمة أداء جديدة ومخصصة للحلبات لسيارتها موديل 3 بيرفورمانس، والتي تعتمد على إطارات Pirelli P Zero Trofeo RS Elect المتطورة لتعزيز مستويات التماسك والسيطرة على المنعطفات.",
-      "تتضمن الحزمة الجديدة إطارات لاصقة وعجلات فريدة من نوعها مصممة خصيصاً لتحسين الأداء الديناميكي وقدرات التحمل تحت ضغط القيادة العالية على حلبات السباق.",
-      "فرضت الشركة الأمريكية قيوداً صارمة على المشترين، حيث لا تتيح شراء مكونات الحزمة بشكل منفصل، بل تلزم العملاء بالحصول على الحزمة الكاملة دفعة واحدة مقابل 4,950 دولاراً."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 2,
-    "whatsNewAr": [
-      "إطارات Pirelli P Zero Trofeo RS Elect المخصصة للحلبات",
-      "عجلات جديدة كلياً ضمن الحزمة الرياضية",
-      "سعر الحزمة الكاملة يبلغ 4,950 دولاراً"
-    ],
-    "keyMetrics": [
-      "$4,950"
-    ],
-    "specsTable": [],
-    "categoryId": "tuning",
-    "reportType": "official",
-    "stage": "orders",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "tesla"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://cdn.motor1.com/images/mgl/BX16GA/s3/2027-tesla-model-3-performance.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://cdn.motor1.com/images/mgl/BX16GA/s3/2027-tesla-model-3-performance.jpg"
-    ],
-    "sourceName": "Motor1",
-    "sourceUrl": "https://www.motor1.com/news/820557/tesla-model-3-performance-track/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T08:30:26+00:00",
-    "fetchedAt": "2026-12-31T09:44:59.746696+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:22.607765+00:00"
   }
 ]
