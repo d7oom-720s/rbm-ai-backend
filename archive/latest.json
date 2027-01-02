@@ -1,5 +1,160 @@
 [
   {
+    "id": "a8c2cc3635ec4424",
+    "titleAr": "How low can you go? Meet the prize-winning hot rod hero",
+    "titleOriginal": "How low can you go? Meet the prize-winning hot rod hero",
+    "summaryAr": "فازت سيارة فولكس فواجن بيتل معدلة باسم Volksrod بجائزة مسابقة Hot Wheels Legends Tour في بريطانيا، وسيتم عرضها لدعم أبحاث سرطان البروستاتا.",
+    "aiSummaryAr": "تجسد هذه النسخة الفريدة من بيتل المعدلة بقطع غير تقليدية عقلية الابتكار الكلاسيكية للرودستر، مع هدف إنساني نبيل يعزز قيمتها.",
+    "bodyParagraphsAr": [
+      "فازت نسخة فولكس فواجن بيتل المعدلة والمعروفة باسم Volksrod بالجائزة الكبرى لجولة Hot Wheels Legends Tour لعام 2026 في المملكة المتحدة، والتي ابتكرها راي رامسي المعروف بأفكاره الاستثنائية وصناعته للسيارات بأسلوب فريد.",
+      "تعتمد السيارة الفائزة على موديل فولكس فواجن بيتل صُنع أصلاً في عام 1972، وتتميز بمحركها الأصلي سعة 1300 سيسي، مع سقف تم خفضه بمقدار 36 سنتيمتر ودفع المحور الأمامي إلى الأمام بمسافة 25 سنتيمتر، بجانب تصميم هيكلي خارجي معاكس يشبه قاعات المرايا.",
+      "استخدم رامسي قطعاً غريبة وغير تقليدية لإكمال تفاصيل السيارة، حيث استعان بمبرد شمبانيا قديم لاستضافة المصباح الأمامي وعدّاد السرعة، وعجلات بورش في المقدمة مع حواف شاحنات ضخمة في الخلف، إضافة إلى عجلة قيادة مصنوعة من سياج سلسلة معدنية وهوائي راديو مستوحى من خفاقة بيض.",
+      "ظهرت السيارة لأول مرة في معرض VolksWorld لعام 2025، ثم شاركت في مهرجان جودوود للسرعة قبل ترشيحها رسمياً لنهائيات هوت ويلز لعام 2026، ويعتزم رامسي بيع السيارة الفائزة لجمع تبرعات مالية لصالح أبحاث علاج سرطان البروستاتا الذي يتعايش معه.",
+      "يُذكر أن الفائز بنهائيات هوت ويلز العالمية لهذا العام هو مات مكنتيجارت من فلوريدا بسيارته شيفروليه إلكامينو موديل 1979، والتي ستتحول إلى نموذج لعبة مصغرة بمقياس 1:64 تُباع في المتاجر."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "فوز فولكس فواجن بيتل Volksrod بجائزة Hot Wheels Legends Tour البريطانية لعام 2026.",
+      "توظيف قطع غريبة شملت مبرد شمبانيا وخفاقة بيض في عملية التعديل الفريدة.",
+      "عرض السيارة للبيع بهدف جمع تبرعات لأبحاث سرطان البروستاتا."
+    ],
+    "keyMetrics": [
+      "1300cc",
+      "36cm",
+      "25cm"
+    ],
+    "specsTable": [],
+    "categoryId": "tuning",
+    "reportType": "news",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "europe",
+      "uk"
+    ],
+    "countryCode": "GB",
+    "countryAr": "بريطانيا",
+    "brandIds": [
+      "volkswagen",
+      "porsche"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": null,
+    "galleryImages": [],
+    "galleryUrls": [],
+    "sourceName": "Autocar",
+    "sourceUrl": "https://www.autocar.co.uk/car-news/features/how-low-can-you-go-meet-prize-winning-hot-rod-hero",
+    "originalLanguage": "en",
+    "isTranslated": false,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T06:00:00+00:00",
+    "fetchedAt": "2027-01-02T06:39:20.132136+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "140319f8bb826652",
+    "titleAr": "707 HP For Under $50K: The Hellcat Market Is Cooling Fast",
+    "titleOriginal": "707 HP For Under $50K: The Hellcat Market Is Cooling Fast",
+    "summaryAr": "تراجع أسعار سيارات دودج تشالنجر وشارغر SRT هيراكات المستعملة ذات القوة التي تتجاوز 700 حصان إلى أقل من 50,000 دولار.",
+    "aiSummaryAr": "يوفر التراجع الحالي في سوق المستعمل فرصة ذهبية لعشاق الأداء لاقتناء سيارات عضلات أمريكية خارقة بميزانية تقارب أسعار الطرازات الأساسية الجديدة.",
+    "bodyParagraphsAr": [
+      "تشهد أسعار سيارات دودج تشالنجر SRT هيراكات وشارغر SRT هيراكات المستعملة انخفاضاً ملحوظاً، لتصبح أقوى سيارات العضلات بمحركات V8 السوبرتشارج متاحة بأسعار أقل من 50,000 دولار وبمسافات مقطوعة قليلة جداً.",
+      "سلطت مزادات حديثة الضوء على هذا التراجع؛ حيث بيعت سيارة دودج تشالنجر SRT هيراكات موديل 2017 بمسافة 2,900 ميل فقط مقابل 49,350 دولاراً، مقارنة بسعرها الأساسي الأصلي الذي بلغ 70,975 دولاراً عند طرحها لأول مرة.",
+      "بالمقارنة مع طرازات شارغر الحديثة، يبلغ سعر شارغر Sixpack بفئة R/T وقوة 420 حصاناً نحو 49,995 دولاراً، بينما تبدأ فئة Scat Pack بقوة 550 حصاناً من 54,995 دولاراً، في حين أن هيلكات السابقة توفر 707 حصان بسعر أقل بكثير في السوق المستعمل.",
+      "أما طراز شارغر دايتونا الكهربائي Scat Pack فيقدم قوة تصل إلى 670 حصاناً مع خاصية PowerShot ويباع بسعر 59,995 دولاراً، ورغم تفوقه في التسارع من الصفر إلى 60 ميل في الساعة خلال 3.3 ثانية بفضل الدفع الرباعي، إلا أن هيلكات تبقى الخيار الأقوى من حيث الأرقام المطلقة.",
+      "على صعيد المقصورة، تفتقر طرازات هيلكات القديمة للتقنيات الحديثة مقارنة بشارغر الجديدة التي تحمل شاشات رقمية متطورة ونظام Uconnect 5، غير أن انخفاض أسعار هيلكات الحالي يمنح المشترين الذكيين فرصة استثنائية لاقتناء سيارة عضلات أيقونية قبل أن تبدأ قيمتها بالارتفاع مجدداً مع الندرة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "انخفاض أسعار دودج تشالنجر وشارغر SRT هيراكات المستعملة إلى أقل من 50 ألف دولار.",
+      "بيع نسخة 2017 بمسافة 2,900 ميل مقابل 49,350 دولاراً في مزاد Bring a Trailer.",
+      "مقارنة الأداء والأسعار مع طرازات شارغر Sixpack وDaytona الكهربائية الجديدة."
+    ],
+    "keyMetrics": [
+      "707 hp",
+      "550 hp",
+      "670 hp"
+    ],
+    "specsTable": [
+      {
+        "label": "Powertrain",
+        "value": "Supercharged 6.2-liter V8"
+      },
+      {
+        "label": "Transmission",
+        "value": "8-speed auto"
+      },
+      {
+        "label": "Drivetrain",
+        "value": "RWD"
+      },
+      {
+        "label": "Power",
+        "value": "707 hp"
+      },
+      {
+        "label": "0-60 mph",
+        "value": "3.6 seconds"
+      },
+      {
+        "label": "Starting Price",
+        "value": "Approximately $70,000 for 2023"
+      }
+    ],
+    "categoryId": "prices",
+    "reportType": "auction",
+    "stage": "pricing",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 19,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "dodge"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "dodge-charger"
+    ],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/dodge-challenger-srt-hellcat-jailbreak.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2019-dodge-challenger-100664908-h.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/06/untitled-1-11.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/06/2022_dodge_charger_and_challenger_srt_hellcat_redeye_widebody.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/06/2026-dodge-charger-daytona-scat-pack-interior-9.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/2018-charger-srt-hellcat-v8.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/tim-kuniskis-standing-in-front-of-dodge-challenger-hellcat.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/dodge-challenger-srt-hellcat-jailbreak.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/08/2019-dodge-challenger-100664908-h.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/06/untitled-1-11.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/06/2022_dodge_charger_and_challenger_srt_hellcat_redeye_widebody.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/06/2026-dodge-charger-daytona-scat-pack-interior-9.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/10/2018-charger-srt-hellcat-v8.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/tim-kuniskis-standing-in-front-of-dodge-challenger-hellcat.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/dodge-challenger-charger-srt-hellcat-used-prices/",
+    "originalLanguage": "en",
+    "isTranslated": false,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T04:05:17+00:00",
+    "fetchedAt": "2027-01-02T06:39:20.132422+00:00",
+    "extraSources": []
+  },
+  {
     "id": "1fc4707fa756c9ea",
     "titleAr": "أبرز سيارات الدفع الرباعي خماسية المقاعد لعام 2027",
     "titleOriginal": "Best 5-Seater SUVs For 2027 | Top SUVs With 5 Seats | 2027 Ratings",
@@ -5721,164 +5876,5 @@
     "extraSources": [],
     "auditedVersion": 2,
     "auditedAt": "2026-12-31T13:28:22.607765+00:00"
-  },
-  {
-    "id": "fdb1643fab7d4905",
-    "titleAr": "تصميم سيارة الأحلام: عندما يجتمع أفضل ما في عالم السيارات",
-    "titleOriginal": "If there could only be one... we build our dream car for 2026",
-    "summaryAr": "استعراض لأفضل العناصر والمكونات من أحدث وأروع السيارات التي تم اختبارها خلال العام لبناء سيارة الأحلام المثالية.",
-    "aiSummaryAr": "بدلاً من الاكتفاء بمرآب الأحلام التقليدي، يتم اختيار ودمج العناصر المفضلة من أفضل الآلات التي قيدت على الطرق هذا العام.",
-    "bodyParagraphsAr": [
-      "بعيداً عن مفهوم مرآب الأحلام التقليدي الذي يضم ثلاثة سيارات، تتجه الأنظار نحو اختيار العناصر المفضلة من أفضل الآلات الهندسية في عالم السيارات لهذا العام.",
-      "بعد قيادة واختبار مجموعة واسعة من السيارات المذهلة، أثبتت كل مركبة تميزها بطريقتها الخاصة في الأداء والتصميم والتقنيات.",
-      "تتيح هذه التجربة الفريدة جمع أفضل الأجزاء والمميزات لتشكيل سيارة الأحلام المتكاملة التي تعكس ذروة تطور قطاع السيارات."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "اختيار أفضل العناصر من أحدث سيارات العام.",
-      "تجاوز مفهوم مرآب الأحلام التقليدي.",
-      "دمج أبرز مميزات الأداء والتصميم في منصة واحدة."
-    ],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "latest",
-    "reportType": "leak",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 32,
-    "regionIds": [
-      "world",
-      "europe",
-      "uk"
-    ],
-    "countryCode": "WW",
-    "countryAr": "عالمي",
-    "brandIds": [],
-    "tunerIds": [],
-    "carIds": [
-      "audi-rs3",
-      "audi-rs5"
-    ],
-    "imageUrl": null,
-    "galleryImages": [],
-    "galleryUrls": [],
-    "sourceName": "Autocar",
-    "sourceUrl": "https://www.autocar.co.uk/car-news/new-cars/if-there-could-only-be-one-we-build-our-dream-car-2026",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T06:00:00+00:00",
-    "fetchedAt": "2026-12-31T06:55:35.843977+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:51.859368+00:00"
-  },
-  {
-    "id": "94a59fb7f73bf0a0",
-    "titleAr": "أودي S7: تحليل الأداء، الأسعار المستعملة واعتمادية محرك V8 وV6",
-    "titleOriginal": "Audi S7 0-60 Time, Used Pricing, And Reliability: A Performance Bargain",
-    "summaryAr": "نظرة تفصيلية على أداء واعتمادية سيارة أودي S7 Sportback الرياضية، ومقارنة شاملة بين محرك V8 ثنائي التيربو التاريخي ومحرك V6 الهجين الحديث.",
-    "aiSummaryAr": "يستعرض هذا التقرير تطور أودي S7 عبر جيلين، مقارناً بين أداء محرك V8 الساببق وتكنولوجيا محرك V6 الهجين، مع تسليط الضوء على قيمتها الحالية في سوق المستعمل.",
-    "bodyParagraphsAr": [
-      "تعتبر أودي S7 Sportback سيارة سيدان رياضية تجمع بين الفخامة وعملية الأبواب الخمسة. مرّت السيارة بقصة مثيرة تضمنت تحولاً جيلياً من محرك V8 ثنائي التيربو إلى محرك V6 يركز أكثر على التقنية، حيث أظهرت أرقام التسارع من صفر إلى 60 ميلاً في الساعة أن السيارة الجديدة لم تكن بالضرورة أسرع بشكل ملحوظ.",
-      "عند إطلاق الجيل الأول لطراز عام 2013، قدمت S7 أداءً قوياً دون إعلانات صاخبة، مزودة بمحرك V8 سعة 4.0 لترات بتصميم هندسي فريد يُعرف بـ \"hot V\"، حيث وضعت التيربو داخل زاوية حرف V لتقصير مسافة غازات العادم. وقد أنتج هذا المحرك في البداية 420 حصاناً، وارتفع إلى 450 حصاناً بعد تحديث عام 2016 مع عزم دوران ثابت بلغ 406 رطل-قدم، إضافة إلى تقنية إيقاف الأسطوانات لتقليل استهلاك الوقود.",
-      "سجل اختبار طويل الأمد في عام 2013 تسارعاً من صفر إلى 60 ميلاً في الساعة خلال 4.3 ثوانٍ، وتحسن الزمن إلى 3.8 ثوانٍ في نهاية اختبار امتد لـ 40,000 ميل. وفي الجيل الثاني الذي ظهر عام 2020، استبدلت أودي محرك الـ V8 بآخر سعة 2.9 لتر ثنائي التيربو مكون من 6 أسطوانات، ومدعم بناقل حركة كهربائي وكهرباء هجينة خفيفة بجهد 48 فولت.",
-      "على صعيد الأرقام، أنتج محرك V6 الجديد طاقة تقل بستة أحصنة عن محرك V8 السابق، لكنه وفر عزم دوران إضافياً قدره 37 رطل-قدم. ورغم افتقاد عشاق السيارات للصوت المميز لمحرك الثماني أسطوانات، إلا أن ناقل الحركة المزدوج ذي السرعات السبع في الجيل الأول استُبدل بناقل حركة أوتوماتيكي تقليدي من 8 سرعات في الجيل الثاني لتوفير سلاسة أكبر في القيادة اليومية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "التحول من محرك V8 ثنائي التيربو إلى محرك V6 سعة 2.9 لتر هجين خفيف في الجيل الثاني.",
-      "تعديلات القوة لتصل إلى 450 حصاناً في طرازات التحديث قبل الانتقال للجيل الجديد.",
-      "استبدال ناقل الحركة ثنائي القابض بناقل أوتوماتيكي تقليدي بـ 8 سرعات لتعزيز سلاسة القيادة."
-    ],
-    "keyMetrics": [
-      "420 hp",
-      "450 hp",
-      "3.8s"
-    ],
-    "specsTable": [
-      {
-        "label": "Specifications",
-        "value": "2013 Audi S7"
-      },
-      {
-        "label": "Engine",
-        "value": "4.0-liter Twin-turbo V8"
-      },
-      {
-        "label": "Transmission",
-        "value": "Seven-speed DCT"
-      },
-      {
-        "label": "Drivetrain",
-        "value": "quattro All-wheel Drive"
-      },
-      {
-        "label": "Power (hp)",
-        "value": "420"
-      },
-      {
-        "label": "Torque (lb-ft)",
-        "value": "406"
-      },
-      {
-        "label": "0-60 mph (secs)",
-        "value": "3.8"
-      },
-      {
-        "label": "Quarter-mile (secs)",
-        "value": "12.3"
-      }
-    ],
-    "categoryId": "reviews",
-    "reportType": "review",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 32,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "germany"
-    ],
-    "countryCode": "DE",
-    "countryAr": "ألمانيا",
-    "brandIds": [
-      "audi"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-02a937c7414e1daa17ed16f63226d4ebc7-1.jpg",
-    "galleryImages": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-54e1c55790df429699beaa14e068cf9a92-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2013-audi-s7-audi-s7-3-9b53182ab79343c0524df1883f807ca5jpg.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2013-audi-s7-audi-s7-131-24de920dfedc83a7b71b789066b17504jpg.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/lxwul.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/37o5lpwv-3osthqy1ys-edit.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-e83bdfb6385acb9d8f5da9377493b87c10-1.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-02a937c7414e1daa17ed16f63226d4ebc7-1.jpg",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-54e1c55790df429699beaa14e068cf9a92-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2013-audi-s7-audi-s7-3-9b53182ab79343c0524df1883f807ca5jpg.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2013-audi-s7-audi-s7-131-24de920dfedc83a7b71b789066b17504jpg.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/lxwul.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/37o5lpwv-3osthqy1ys-edit.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/11/audi-s7_sportback-2013-1280-e83bdfb6385acb9d8f5da9377493b87c10-1.jpg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/audi-s7-0-60-other-cool-facts/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T03:30:18+00:00",
-    "fetchedAt": "2026-12-31T03:45:38.641379+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:04.857457+00:00"
   }
 ]
