@@ -1,5 +1,320 @@
 [
   {
+    "id": "9daa09f8b97af599",
+    "titleAr": "تعديل خارق: مازدا مياتا تحصل على محرك كوينسيغ V8 بقوة 1,100 حصان",
+    "titleOriginal": "A Mazda Miata Is Getting A 1,100-HP Koenigsegg V8",
+    "summaryAr": "يتحول طراز مازدا مياتا موديل 1994 منخفض المسافة إلى تحفة فريدة بتجهيزه بمحرك V8 مأخوذ من سيارة كوينسيغ ريجيرا.",
+    "aiSummaryAr": "يستعرض هذا المشروع الجريء دمج هندسة السيارات الخارقة في هيكل كلاسيكي خفيف الوزن بفضل محرك الاحتراق العالي.",
+    "bodyParagraphsAr": [
+      "قام ستيف هاملتون بتحويل سيارة مازدا مياتا موديل 1994 منخفضة المسافة إلى تحفة فنية فريدة تشكل تحية تقدير للمؤسس كريستيان فون كوينسيغ.",
+      "يعتمد هذا المشروع الفريد من نوعه على زرع محرك V8 احتياطي مأخوذ مباشرة من سيارة كوينسيغ ريجيرا الشهيرة داخل مقصورة محرك مياتا الصغيرة.",
+      "تولد هذه التجهيزات الهائلة قوة مذهلة تبلغ 1,100 حصان، مما يرفع قدرات هذه السيارة الكلاسيكية خفيفة الوزن إلى مستويات غير مسبوقة في عالم التعديل.",
+      "يمثل هذا المشروع مزيجًا مجنونًا بين هندسة السيارات الخارقة السويدية العريقة ومنصة السيارات الرياضية اليابانية الأكثر شهرة في العالم."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [
+      "استخدام محرك V8 احتياطي من كوينسيغ ريجيرا",
+      "توليد قوة هائلة تصل إلى 1,100 حصان",
+      "تحويل مازدا مياتا 1994 إلى مشروع تعديل استثنائي"
+    ],
+    "keyMetrics": [
+      "1,100 hp"
+    ],
+    "specsTable": [],
+    "categoryId": "tuning",
+    "reportType": "tuning",
+    "stage": "production",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "SE",
+    "countryAr": "السويد",
+    "brandIds": [
+      "mazda",
+      "koenigsegg"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/ko821Q/s3/6xpsgaw1wi.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/ko821Q/s3/6xpsgaw1wi.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820603/koenigsegg-regera-miata-swap/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T15:00:00+00:00",
+    "fetchedAt": "2027-01-02T15:27:09.533853+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "d26b770a5e14d151",
+    "titleAr": "التاريخ الحقيقي للشحن التوربو: كيف سبقت إنترناشونال هارفيستر الجميع في عالم الدفع الرباعي",
+    "titleOriginal": "Not Porsche, Not GMC, This Was The First Turbocharged SUV",
+    "summaryAr": "قبل بورش وجي إم سي، كانت إنترناشونال هارفيستر رائدة في تقديم نظام الشحن التوربو لسيارات الدفع الرباعي خلال منتصف الستينيات.",
+    "aiSummaryAr": "تتبع هذا التقرير الجذور التاريخية لتقنية الشحن التوربو في سيارات الدفع الرباعي وصولاً إلى طراز سكاوت التاريخي.",
+    "bodyParagraphsAr": [
+      "عند الحديث عن أول سيارة رياضية متعددة الاستخدامات مزودة بشاحن توربيني، يتبادر إلى الذهن طرازات مثل جي إم سي تايقون أو بورش كايين توربو، لكن الحقيقة التاريخية تعود لفترة أقدم بكثير.",
+      "في منتصف الستينيات، قامت شركة معدات الزراعة إنترناشونال هارفيستر بتثبيت شاحن توربيني في طرازها العملي سكاوت، لتقدم أول مركبة دفع رباعي مزودة بهذا النظام.",
+      "تم إطلاق طراز سكاوت 80 الأساسي في عام 1961 بمحرك رباعي الأسطوانات سعة 2.5 لتر يولد 93 حصانًا وعزم دوران يبلغ 143 رطل-قدم.",
+      "بحلول عام 1964، قدمت الشركة خيار الشاحن التوربيني لمساعدة المزارعين في المرتفعات العالية، مما رفع القوة إلى 111 حصانًا وعزم الدوران إلى 166 رطل-قدم.",
+      "على الرغم من مواجهة بعض مشكلات القيادة والضمان، مهدت هذه الخطوة الطريق أمام تطور الأداء العالي في فئة سيارات الدفع الرباعي وصولاً إلى العصر الحديث."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "الكشف عن أول سيارة دفع رباعي بشاحن توربيني في التاريخ",
+      "دور إنترناشونال هارفيستر الريادي في الستينيات",
+      "تطور محركات الشحن التوربيني وصولاً للعصر الحديث"
+    ],
+    "keyMetrics": [
+      "111 hp",
+      "166 lb-ft"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "porsche",
+      "gmc"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "porsche-cayenne"
+    ],
+    "imageUrl": "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/l-intro-1797908964.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/intro-1797908964.jpg",
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/forced-induction-farm-truck-style-1797908965.jpg",
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/from-ranch-tool-to-street-rockets-1797908967.jpg",
+      "https://www.carscoops.com/img/uploads/embed/it-Z68wiN-1797821415.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/l-intro-1797908964.jpg",
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/intro-1797908964.jpg",
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/forced-induction-farm-truck-style-1797908965.jpg",
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/from-ranch-tool-to-street-rockets-1797908967.jpg",
+      "https://www.carscoops.com/img/uploads/embed/it-Z68wiN-1797821415.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2357430/not-porsche-gmc-but-international-harvester-scout-first-turbocharged-suv/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T15:00:00+00:00",
+    "fetchedAt": "2027-01-02T15:27:09.534046+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "62847260efc1e037",
+    "titleAr": "أسرع وأبطأ السيارات الكهربائية في اختبارات الشحن لعام 2026",
+    "titleOriginal": "These Are the Fastest- and Slowest-Charging EVs We Tested in 2026",
+    "summaryAr": "اختبارات شاملة تكشف عن أداء الشحن السريع للسيارات الكهربائية لعام 2026، وتتدرج بين بورش كايين إلكتريك وطرازات أخرى.",
+    "aiSummaryAr": "تسليط الضوء على كفاءة وأوقات شحن البطاريات للسيارات الكهربائية الحديثة وفقاً لاختبارات الأداء الميدانية.",
+    "bodyParagraphsAr": [
+      "تخضع مئات السيارات الكهربائية الجديدة لاختبارات شاملة تقيس قدراتها الحقيقية على الطرق السريعة ومحطات الشحن منذ عام 2021.",
+      "تتصدر بورش كايين إلكتريك القائمة كأسرع سيارة كهربائية في الشحن، حيث تبلغ قدرة شحنها القصوى 383 كيلوواط مع معدل شحن متوسط قدره 239 كيلوواط.",
+      "تستطيع بطارية كايين توربو إلكتريك سعة 108 كيلوواط/ساعة الانتقال من نسبة شحن 10 إلى 90 بالمئة خلال 24 دقيقة فقط.",
+      "أظهرت الطرازات الأخرى مثل فولفو EX60 وميرسيدس-بنز GLC400 أداءً منافساً بقوة شحن عالية وأوقات شحن قياسية تناسب الاستخدام اليومي الطويل.",
+      "تؤكد هذه البيانات موضوعية الأرقام في تقييم مدى كفاءة البنية التحتية الكهربائية والتقنيات المستخدمة في الجيل الجديد من المركبات."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 5,
+    "whatsNewAr": [
+      "تصدر بورش كايين إلكتريك لاختبارات الشحن السريع",
+      "تسجيل أوقات شحن قياسية من 10 إلى 90 بالمئة",
+      "تقييم أداء المدى الحقيقي على الطرق السريعة"
+    ],
+    "keyMetrics": [
+      "1,139 hp",
+      "383 kW",
+      "24 min"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "review",
+    "stage": "delivery",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "porsche",
+      "tesla"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "porsche-cayenne"
+    ],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/df4f3d95-a549-4eaf-8f75-da9567db8229.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/df4f3d95-a549-4eaf-8f75-da9567db8229.jpg"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/news/a74812914/fastest-slowest-ev-charging-times-tested-2026/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T14:00:00+00:00",
+    "fetchedAt": "2027-01-02T15:27:09.534187+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "c640244e1f420635",
+    "titleAr": "سوبارو تكشف موعد إطلاق نسخة Wilderness الكهربائية بالكامل",
+    "titleOriginal": "Subaru Wilderness Models Are About To Enter Uncharted Territory: This Is When It Happens",
+    "summaryAr": "سوبارو تخطط للكشف عن نسخة Wilderness الوعرة لطراز Uncharted الكهربائي في 5 يناير 2027 قبيل معرض بروكسل للسيارات.",
+    "aiSummaryAr": "تستعد سوبارو لتوسيع عائلة إصدارات Wilderness الوعرة لتشمل السيارات الكهربائية عبر إطلاق نسخة خاصة من الطراز Uncharted مجهزة بلمسات تصميمية وعملية مخصصة للمغامرات.",
+    "bodyParagraphsAr": [
+      "في خطوة مفاجئة قادمة من أوروبا، شوّقت شركة سوبارو الجماهير لإطلاق نسخة Wilderness جديدة تعتمد على محرك كهربائي بالكامل، وذلك بعد نشر مقطع فيديو تشويقي عبر إنستغرام يلمح بوضوح إلى الطراز المنتظر القادم تحت اسم Uncharted Wilderness.",
+      "حدد الفرع الأوروبي للشركة موعد الكشف الرسمي ليتم في 5 يناير 2027، وذلك قُبيل انطلاق فعاليات معرض بروكسل للسيارات حيث ستعرض السيارة أمام الجمهور للمرة الأولى. ويأتي الفيديو التشويقي بعبارات تحفيزية مثل لا تقهر وغير مقيدة لتأكيد الطابع الوعر للسيارة.",
+      "تظهر لقطات المقدمة إضافات من البلاستيك المحبب فوق الشبك الوهمي، إضافة إلى تفاصيل تصميمية مستوحاة من ألياف الكربون المطروقة وأقواس عجلات بارزة تميز عائلة Wilderness، فضلاً عن تجهيز السيارة بإطار احتياطي كامل الحجم مثبت على سقف السيارة لعشاق الطرق الوعرة.",
+      "على الرغم من أن المشروع يبدو مقوداً من القسم الأوروبي لسوبارو، إلا أن احتمالية وصول الطراز إلى السوق الأمريكي تبقى واردة بقوة نظرًا لشعبية هذه الفئة الكبيرة في أمريكا، فضلاً عن كونها طريقة سهلة واقتصادية لتعزيز مبيعات الطراز وتمييزه عن تويوتا C-HR.",
+      "تأتي هذه الخطوة تماشياً مع التوجه العام لسوق السيارات نحو توفير نسخ ذات طابع وعر للمركبات الكهربائية، مثل حزمة XRT من هيونداي وفئة Trail من فورد، مما يجعل إضافة نسخة Wilderness لخيار كهربائي خطوة استراتيجية ناجحة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تحديد موعد الكشف الرسمي في 5 يناير 2027.",
+      "استهداف السوق الأوروبي والأمريكي المحتمل بنسخة Wilderness كهربائية.",
+      "إضافات تصميمية وعملية للطرق الوعرة تشمل أقواس عجلات وحماية للهيكل."
+    ],
+    "keyMetrics": [
+      "Jan 5, 2027"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 12,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "subaru"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/instappa-post-dgh_-2kbil1-1.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-12-30-00-38-19-www-instagram-com-144c70d7b641-f5b5170358857be620204178de3c5369.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-12-29-23-59-17-www-instagram-com-a122c8050243-41427388d1252dba4b70bea228fb983b.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/instappa-post-dgh_-2kbil1-1.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-12-30-00-38-19-www-instagram-com-144c70d7b641-f5b5170358857be620204178de3c5369.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-12-29-23-59-17-www-instagram-com-a122c8050243-41427388d1252dba4b70bea228fb983b.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/subaru-uncharted-wilderness-reveal-date-december-2026/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T13:02:18+00:00",
+    "fetchedAt": "2027-01-02T15:27:09.534546+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "2237756b40af0ce1",
+    "titleAr": "دليل محركات BMW الشهيرة: لماذا يُعتبر الـ B58 الأسطورة الحديثة؟",
+    "titleOriginal": "What Makes BMW's Turbocharged B58 Inline-6 So Reliable?",
+    "summaryAr": "نظرة تفصيلية على أسباب اعتمادية وقوة محرك BMW ذي الست أسطوانات سعة 3.0 لتر توربو، وكيف أصبح الخيار المفضل للتعديل.",
+    "aiSummaryAr": "يستعرض التقرير الأسباب الهندسية التي تجعل محرك B58 من BMW، المصمم بهيكل مغلق وأجزاء داخلية مطروقة، يُقارن بمحرك 2JZ الأسطوري وقدرته على تحقيق أرقام تجاوزت 500 حصان.",
+    "bodyParagraphsAr": [
+      "حاز محرك BMW المزود بشاحن توربيني والمؤلف من 6 أسطوانات خطية سعة 3.0 لتر والمعروف باسم B58، على سمعة استثنائية من حيث القوة والاعتمادية وقدرته الفائقة على التعديل منذ طرحه قبل أكثر من عقد من الزمان. تم إنشاء هذا المحرك ليحل محل محرك N55 السابق، ويُنظر إليه من قبل الكثيرين باعتباره محرك Toyota 2JZ العصر الحديث، ويرجع فضل اعتماديته الكبيرة إلى طريقة بنائه وهندسته المتينة.",
+      "تكمن إحدى الأسباب الرئيسية لشهرة المحرك في تصميم الكتلة ذات السطح المغلق (Closed-Deck)، على عكس التصميم التقليدي ذي السطح المفتوح الذي يضحي ببعض القوة لصالح التبريد. في محرك B58، ترتبط قمم الأسطوانات معًا بقطعة صلبة من المعدن مع وجود فتحات صغيرة لوصول سائل التبريد إلى رأس الأسطوانة، كما زودت BMW المحرك بأذرع توصيل مطروقة وعمود كر من الصلب المطروق بدلاً من المكونات المسبوكة التقليدية.",
+      "شهد المحرك تحديثات متتالية منذ إطلاقه؛ ففي عام 2018 ظهر إصدار B58TU الذي جلب سلسلة توقيت معاد تصميمها وضغط حقن وقود ارتفع من 2,900 إلى أكثر من 5,000 رطل لكل بوصة مربعة. وفي عام 2022، أتى التحديث الأحدث B58TU2 مع نظام حقن مزدوج يدمج بين الحقن التقليدي في المانفولد والححقن المباشر لتقليل ترسبات الكربون والانبعاثات.",
+      "تتيح هذه المكونات الداخلية المطروحة والتصميم الهندسي إمكانية تعديل محرك B58 بسهولة لتوليد أكثر من 500 حصان باستخدام تعديلات بسيطة. كما استخدمت BMW هذا المحرك أساساً لمحرك S58 ثنائي التوربو الذي يغتدي طرازات مثل M3 وM4، مما ساعد في ترسيخ مكانة هذه السيارات كأيقونات حقيقية للأداء الخارق.",
+      "على الرغم من سمعته الطيبة، فإن المحرك ليس خالياً تماماً من العيوب؛ فهو عرضة لمشاكل حشية غطاء الصمامات التي قد تؤدي إلى تسرب الزيت بين 60,000 و100,000 ميل، إضافة إلى ضرورة تغيير فلاتر الزيت بانتظام. كما يوصي الخبراء بصيانة ناقل الحركة الأوتوماتيكي من ZF ذي السرعات الثماني كل 50,000 ميل أو خمس سنوات لضمان استمرار الأداء بأعلى كفاءة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "تحليل هندسي شامل لمحرك BMW B58 وأسباب تفوقه.",
+      "استعراض قدرات التعديل الخارقة وصولاً لأكثر من 500 حصان.",
+      "أبرز المشاكل الميكانيكية المحتملة ونصائح الصيانة الوقائية."
+    ],
+    "keyMetrics": [
+      "3.0L",
+      "500+ hp",
+      "5,000 psi"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "official",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 8,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "bmw"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/l-intro-1797909263.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/intro-1797909263.jpg",
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/bmw-kept-improving-it-and-tuners-love-it-1797909265.jpg",
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/the-b58s-known-weak-spots-1797909266.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/l-intro-1797909263.jpg",
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/intro-1797909263.jpg",
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/bmw-kept-improving-it-and-tuners-love-it-1797909265.jpg",
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/the-b58s-known-weak-spots-1797909266.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2357426/why-bmw-turbocharged-b58-inline-6-so-reliable/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T13:00:00+00:00",
+    "fetchedAt": "2027-01-02T15:27:09.534381+00:00",
+    "extraSources": []
+  },
+  {
     "id": "d172f28d986d23d7",
     "titleAr": "3 سيارات مرسيدس كلاسيكية فاخرة يمكنك اقتناؤها بأسعار معقولة الآن",
     "titleOriginal": "3 Affordable Mercedes Collector's Cars You Can Buy Right Now",
@@ -5389,416 +5704,5 @@
     "extraSources": [],
     "auditedVersion": 2,
     "auditedAt": "2027-01-01T04:29:57.934544+00:00"
-  },
-  {
-    "id": "644c0fa1f21e8e42",
-    "titleAr": "تجربة دودج تشارجر R/T كوبيه 2027: هيبة العضلات الأمريكية بصعوباتها اليومية",
-    "titleOriginal": "I'd Buy The Two-Door Dodge Charger, But Living With It Takes More Work",
-    "summaryAr": "نستعرض تجربة قيادة دودج تشارجر R/T كوبيه موديل 2027 لمقارنة تناغم تصميمها الكلاسيكي مع متطلبات الحياة اليومية مقارنة بنسخة السيدان.",
-    "aiSummaryAr": "تتناول هذه التجربة التحديات اليومية لاقتناء نسخة البابين من دودج تشارجر 2027، موازنة بين روعة التصميم الرياضي الكلاسيكي وعملية الأبواب الطويلة والمقاعد الخلفية.",
-    "bodyParagraphsAr": [
-      "عندما أعلنت دودج عن تقديم تشارجر الجديدة بنسختي الكوبيه والسيدان، لم يكن هناك جدل كبير حول أيهما أكثر عملية، حيث تميل سيارات السيدان عادة لتكون الخيار الأفضل عند البحث عن العملية. ولكن بعد قضضاء أسبوع كامل خلف عجلة القيادة لطراز دودج تشارجر R/T كوبيه موديل 2027، يمكنني تأكيد تفضيلي الشخصي لنسخة الكوبيه رغم بعض التنازلات البسيطة.",
-      "تتشابه نسخة البابين كثيراً مع نسخة السيدان التي تمت تجربتها سابقاً من حيث الراحة والمساحة والقدرة على استيعاب دراجة جبلية، إلا أنها تمنحنا المظهر الحقيقي لسيارات العضلات التي ترتبط باسم تشارجر في أذهان الجميع. ومع ذلك، يختلف التعامل مع السيارة يومياً بدءاً من فتح الأبواب في المواقف الضيقة وصولاً إلى الوصول إلى حزام الأمان وتنسيق حركة الركاب.",
-      "تتمثل التحديات اليومية الأبرز في الحجم الهائل للأبواب الطويلة في نسخة الكوبيه، والتي تتطلب حذراً شديداً عند ركن السيارة بجوار المركبات الأخرى لتجنب الاصطدام. وعلى الرغم من سهولة دخول السائق بفضل فتحة الباب الواسعة، إلا أن إدخال الركاب إلى المقاعد الخلفية وإخراجهم يتطلب مرونة وجهداً إضافياً، مما يجعل نسخة السيدان خياراً أوتوماتيكياً لمن ينقلون أفراداً ذوي قدرة محدودة على الحركة بانتظام.",
-      "من الناحية الإيجابية، توفر المقاعد الخلفية مساحة واسعة تتيح حتى للأشخاص طوال القامة مثل السائقين بطول 6 أقدام و6 بوصات الجلوس براحة دون الشعور بالضيق خلال الرحلات الطويلة. كما أن آلية طي المقاعد تعمل بسرعة وسهولة، مع ملاحظة أن مقعد السائق يتطلب إعادة ضبط وضعيته بينما يعتمد مقعد الراكب الأمامي على التعديل اليدوي بغياب التعديل الكهربائي ونظام الذاكرة في سيارة الاختبار الحالية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 3,
-    "whatsNewAr": [
-      "تقديم دودج تشارجر R/T بتصميم الكوبيه ذو البابين لعام 2027",
-      "أبواب أطول حجماً تتطلب انتباهاً إضافياً في المواقف الضيقة",
-      "مقصورة خلفية واسعة تتيح للركاب البالغين الجلوس براحة تامة"
-    ],
-    "keyMetrics": [
-      "6-foot-6-inch"
-    ],
-    "specsTable": [],
-    "categoryId": "reviews",
-    "reportType": "review",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "europe",
-      "usa"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "dodge"
-    ],
-    "tunerIds": [],
-    "carIds": [
-      "dodge-charger"
-    ],
-    "imageUrl": "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/l-intro-1798670647.jpg",
-    "galleryImages": [
-      "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/intro-1798670647.jpg",
-      "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/the-doors-1798670648.jpg",
-      "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/a-spacious-cabin-1798670649.jpg",
-      "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/the-belt-is-back-there-somewhere-1798670651.jpg",
-      "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/the-hatch-is-great-1798670652.jpg",
-      "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/driving-impressions-1798670653.jpg"
-    ],
-    "galleryUrls": [
-      "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/l-intro-1798670647.jpg",
-      "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/intro-1798670647.jpg",
-      "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/the-doors-1798670648.jpg",
-      "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/a-spacious-cabin-1798670649.jpg",
-      "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/the-belt-is-back-there-somewhere-1798670651.jpg",
-      "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/the-hatch-is-great-1798670652.jpg",
-      "https://www.carscoops.com/img/gallery/id-buy-the-two-door-dodge-charger-but-living-with-it-takes-more-work/driving-impressions-1798670653.jpg"
-    ],
-    "sourceName": "Carscoops",
-    "sourceUrl": "https://www.carscoops.com/2360587/2027-dodge-charger-r-t-two-door-review/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T13:00:00+00:00",
-    "fetchedAt": "2026-12-31T15:42:24.375009+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2027-01-01T04:29:57.934584+00:00"
-  },
-  {
-    "id": "cc2bf2c457b8adf9",
-    "titleAr": "جولة خاصة في مجموعة أومبرتو بانيني التاريخية لسيارات مازيراتي",
-    "titleOriginal": "A Stroll Among the Masterful Maseratis of the Umberto Panini Collection",
-    "summaryAr": "استعراض لأبرز سيارات مازيراتي التاريخية والنادرة المحفوظة في مجموعة عائلة بانيني بمدينة مودينا الإيطالية.",
-    "aiSummaryAr": "يأخذنا التقرير في جولة حصرية داخل مجموعة أومبرتو بانيني لسيارات مازيراتي النادرة في مودينا، مسلطاً الضوء على أبرز الطرازات الكلاسيكية والتصاميم الهندسية التي شكلت تاريخ العلامة الإيطالية.",
-    "bodyParagraphsAr": [
-      "اشتهر أومبرتو بانيني بشغفه الكبير بالصناعات الميكانيكية وإنتاج جبنة بارميجيانو ريجيانو الشهيرة في مقاطعة مودينا بشمال إيطاليا. وفي أواخر التسعينيات، أنقذ أومبرتو مجموعة فريدة من سيارات مازيراتي التراثية من خطر البيع في المزادات خلال إحدى الأزمات المالية للشركة العريقة.",
-      "بفضل جهود عائلة بانيني، استمرت هذه المجموعة بالتوسع والنمو وتم نقلها حديثاً إلى حظيرة مطار مستعادة خارج المدينة، حيث أتيحت فرصة جولة خاصة رفقة جيوفاني نجل أومبرتو لاستعراض هذه التحف الهندسة وتاريخها العريق.",
-      "تتضمن المجموعة طرازات استثنائية مثل 5000 GT النادرة التي صُمم منها نحو 34 نسخة فقط بواسطة ثامن هيئات تصنيع هياكل السيارات، إضافة إلى طراز ميسترال لعام 1967 المزود بمحرك ست أسطوانات سعة 3.7 لتر بقوة 248 حصاناً، والذي حمل تصميماً مميزاً من توقيع بيترو فغوا.",
-      "كما تشهد المجموعة على التحولات الكبرى في تصاميم مازيراتي، مثل طراز غيبلي الذي صممه جورجيتو جوبيارو بمقدمته المدببة والمصابيح المخفية، وصولاً إلى النموذج الاختباري الخارق بتصميم مارسيلو غانديني ومحرك V8 ثنائي التوربو بقوة 430 حصاناً، والذي كان قادراً على التسارع حتى 60 ميلًا في الساعة في 3.8 ثانية قبل أن توقفه الأزمات المالية."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "نقل مجموعة مازيراتي التراثية لـ أومبرتو بانيني إلى حظيرة مطار مستعادة في مودينا.",
-      "استعراض طرازات نادرة تشمل 5000 GT وميسترال وغيبلي الكلاسيكية.",
-      "تسليط الضوء على تصاميم تاريخية لجورجيتو جوبيارو ومارسيلو غانديني."
-    ],
-    "keyMetrics": [
-      "430 hp",
-      "3.8s",
-      "3.7L"
-    ],
-    "specsTable": [],
-    "categoryId": "latest",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 4,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe",
-      "italy"
-    ],
-    "countryCode": "IT",
-    "countryAr": "إيطاليا",
-    "brandIds": [
-      "maserati"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/bea3ecd2-0dc7-4ca3-a396-06c2991086d8.jpeg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://hips.hearstapps.com/hmg-prod/images/bea3ecd2-0dc7-4ca3-a396-06c2991086d8.jpeg"
-    ],
-    "sourceName": "Car and Driver",
-    "sourceUrl": "https://www.caranddriver.com/features/a74773059/maserati-umberto-panini-collection-details/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T13:00:00+00:00",
-    "fetchedAt": "2026-12-31T15:42:24.375858+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2027-01-01T04:30:03.941359+00:00"
-  },
-  {
-    "id": "5609b2fcc69ba494",
-    "titleAr": "تلميحات متناقضة من فورد حول موعد إطلاق Mustang Cobra الجديدة",
-    "titleOriginal": "New Mustang Cobra: Ford Drops Two Conflicting Clues About Its Arrival",
-    "summaryAr": "أثارت شركة فورد حيرة عشاق موستانج بعد نشرها لإشارات متضاربة تحدد موعد إطلاق طراز Mustang Cobra المنتظر بين أواخر ربيع 2027.",
-    "aiSummaryAr": "تكشف التناقضات الرسمية لفورد عن حالة الترقب الكبيرة لعودة اسم كوبربر، حيث تحاول الشركة إدارة توقعات العملاء وسط تباين المواعيد.",
-    "bodyParagraphsAr": [
-      "تثير شركة فورد حالة من الغموض والتساؤلات الكبيرة بين عشاق السيارات الرياضية وعملاء طرازات موستانج الأيقونية، وذلك بعد نشر إعلانات تشويقية متناقضة حول موعد وصول سيارة Mustang Cobra المرتقبة إلى الأسواق.",
-      "تتأرجح التلميحات الرسمية الصادرة عن الشركة بين نافذتين زمنيتين مختلفتين تماماً للإطلاق، حيث تارة تشير التوقعات إلى أواخر عام 2027، وتارة أخرى تتحدث عن نافذة زمنية مبكرة في ربيع نفس العام، مما يترك المشترين والمتابعين في حيرة مستمرة.",
-      "تأتي هذه التسريبات والتشويقات لتغذي الشائعات الواسعة حول المواصفات المحتملة والأداء الذي ستتمتع به النسخة القادمة، خاصة وأن اسم كوبرا يحمل تاريخاً عريقاً ومكانة خاصة لدى عشاق الأداء العالي والسيارات الرياضية الأمريكية.",
-      "حتى الآن، لم توضح فورد بشكل قاطع السبب وراء هذا التضارب في المواعيد ضمن حملتها الترويجية، مما يجعل المجتمع العربي والعالمي لعشاق السيارات يترقبون أي بيان رسمي جديد يزيل اللبس ويحدد الموعد النهائي بدقة."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 2,
-    "whatsNewAr": [
-      "إشارات رسمية متضاربة من فورد حول موعد الإطلاق",
-      "تأرجح الموعد بين أواخر وربيع عام 2027",
-      "حالة من الترقب والحيرة بين عشاق موستانج"
-    ],
-    "keyMetrics": [],
-    "specsTable": [],
-    "categoryId": "new_cars",
-    "reportType": "news",
-    "stage": "reveal",
-    "tier": "B",
-    "importanceScore": 6,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "ford"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://cdn.motor1.com/images/mgl/W8bZXo/s3/ford-mustang-cobra-rendering-by-motor1.jpg",
-    "galleryImages": [],
-    "galleryUrls": [
-      "https://cdn.motor1.com/images/mgl/W8bZXo/s3/ford-mustang-cobra-rendering-by-motor1.jpg"
-    ],
-    "sourceName": "Motor1",
-    "sourceUrl": "https://www.motor1.com/news/820575/ford-mustang-cobra-timeline-dates/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T12:40:12+00:00",
-    "fetchedAt": "2026-12-31T12:45:03.371528+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:28:10.645579+00:00"
-  },
-  {
-    "id": "b214a772b0ca919e",
-    "titleAr": "كم تكلفة صيانة لامبورغيني هوراكان المستعملة؟ الأرقام تكشف الواقع",
-    "titleOriginal": "V10 Engine, Epic Design, Lamborghini Badge: Here's How Much It Costs To Maintain A Supercar",
-    "summaryAr": "تقرير شامل يكشف التكاليف الحقيقية لصيانة وامتلاك سيارة لامبورغيني هوراكان المستعملة، من التأمين والوقود وحتى قطع الغيار.",
-    "aiSummaryAr": "يستعرض هذا التقرير تفاصيل تكاليف صيانة وتشغيل لامبورغيني هوراكان المستعملة من موديلات 2019 إلى 2024، مع تحليل دقيق لأسعار الشراء والتأمين والوقود.",
-    "bodyParagraphsAr": [
-      "شراء سيارة خارقة هو حلم يراود الكثيرين، ولكن السعر المبدئي على لوحة البيانات ليس سوى البداية. بمجرد أن تتلاشى نشوة توقيع الأوراق، تبرز حقيقة الحفاظ على آلة فائقة في أروقة الصيانة، والتي قد تكون مكلفة بقدر سعر الشراء نفسه. سواء كنت تتطلع إلى مكلارين 750S أو تبحث عن صفقة من بائع خاص، فإن تكاليف الصيانة تستحق مكانة متقدمة في ميزانيتك وليست مجرد فكرة لاحقة.",
-      "تعتبر لامبورغيني هوراكان مثالاً حياً ومرجعياً للسيارات الخارقة، لسببين رئيسيين؛ الأول ارتباطها الوثيق بأودي R8 مما يجعل صيانتها معقولة نسبياً، والثاني خروجها من خط الإنتاج منذ عامين مع إنتاج أعداد كبيرة جعلت أسعارها تنخفض نسبياً في السوق. انطلقت الهوراكان في عام 2014 كبديلة للغاياردو، مزودة بمحرك سداسي الاسطوانات V10 سعة 5.2 لتر التنفس الطبيعي بقوة 602 حصان ونظام دفع كلي.",
-      "في أواخر عام 2026، تتراوح أسعار لومبورغيني هوراكان المستعملة لعام 2019 في السوق الأمريكي بين 190,000 دولار و400,000 دولار وأكثر، حسب نظام الدفع والهطل والمسافة المقطوعة. وتشير تقديرات كيلي بلو بوك للسيارات بحالة جيدة إلى متوسطات تتراوح بين 201,000 و239,000 دولار للطرازات العادية، بينما ترتفع إلى 289,000–309,000 دولار لنسخ بيرفورمانتي الرياضية.",
-      "إلى جانب سعر الشراء، تأتي تكاليف التأمين المرتفعة نظراً لطبيعة السيارة الخارقة وعالية الأداء. تقدر شركة CarEdge أنك ستنفق حوالي 42,500 دولار لتأمين الهوراكان على مدى خمس سنوات، بمعدل يقارب 8,500 دولار سنوياً. إضافة إلى ذلك، تشير التقارير إلى استهلاك وقود بنحو 20,000 دولار خلال نفس الفترة نظراً لشراهة محركات V10.",
-      "تتطلب محركات V10 القوية عناية دقيقة لضمان بقائها في ذروة الأداء، إلى جانب المكابح والإطارات. وفقاً لشركة بافاريان رينسبورت المتخصصة في صيانة الهوراكان في فلوريدا، ستحتاج إلى إنفاق ما بين 15,000 و25,000 دولار على مدى خمس سنوات للصيانة، وهو رقم تؤكده تقديرات CarEdge التي تضع الرقم عند 21,603 دولار."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "تحليل تفصيلي لتكاليف امتلاك وصيانة لامبورغيني هوراكان",
-      "استعراض أسعار السوق الأمريكي لموديلات 2019 حتى 2024",
-      "تقديرات شاملة لتكاليف التأمين والوقود والصيانة الدورية"
-    ],
-    "keyMetrics": [
-      "602 hp",
-      "5.2L V10",
-      "$190k-$400k+"
-    ],
-    "specsTable": [
-      {
-        "label": "Engine",
-        "value": "5.2L NA V10"
-      },
-      {
-        "label": "Transmission",
-        "value": "7-Speed DCT"
-      },
-      {
-        "label": "Power",
-        "value": "571 hp - RWD"
-      },
-      {
-        "label": "Torque",
-        "value": "398 lb-ft - RWD"
-      },
-      {
-        "label": "0-62 mph",
-        "value": "3.4 seconds - RWD"
-      },
-      {
-        "label": "Top Speed",
-        "value": "199 mph - RWD"
-      },
-      {
-        "label": "Five-Year Maintenance",
-        "value": "$21,603"
-      },
-      {
-        "label": "Yearly Service",
-        "value": "$850-$1,500"
-      },
-      {
-        "label": "Major Service",
-        "value": "$3,500-$6,000"
-      },
-      {
-        "label": "Tires",
-        "value": "$3,000-$5,000 per set"
-      },
-      {
-        "label": "Brake Rotors/Pads",
-        "value": "$2,000-$4,000 per set"
-      },
-      {
-        "label": "Major Body Panels",
-        "value": "$5,000+"
-      },
-      {
-        "label": "Average Insurance Cost",
-        "value": "$8,507 per year"
-      }
-    ],
-    "categoryId": "prices",
-    "reportType": "news",
-    "stage": "none",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 32,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "lamborghini"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/lamborghini-huracan.png",
-    "galleryImages": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/09/lamborghinihuracan_lp61042015128096ee4bc33e81f64199f481d240a6d35e76.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/02/651756-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/529106_v3-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/431600_v2-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/02/2019-lamborghini-huracan-evo-v10.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/02/2019-lamborghini-huracan-evo-nose.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
-    ],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/lamborghini-huracan.png",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/09/lamborghinihuracan_lp61042015128096ee4bc33e81f64199f481d240a6d35e76.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/02/651756-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/529106_v3-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/11/431600_v2-1.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/02/2019-lamborghini-huracan-evo-v10.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/02/2019-lamborghini-huracan-evo-nose.jpg?q=49&fit=contain&w=750&h=422&dpr=2"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/how-much-costs-to-maintain-lamborghini-huracan-supercar/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T12:03:18+00:00",
-    "fetchedAt": "2026-12-31T12:45:03.370912+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2026-12-31T13:27:47.245380+00:00"
-  },
-  {
-    "id": "ab73a52ac289ddf1",
-    "titleAr": "فورد F-150 Platinum المستعملة بسعر يقل عن سيارة Mazda CX-50 Hybrid جديدة",
-    "titleOriginal": "A Twin-Turbo V6 Ford F-150 Platinum Now Sells For Less Used Than A Brand-New Mazda CX-50 Hybrid",
-    "summaryAr": "فقدت شاحنة فورد F-150 Platinum المصنعة بين 2018 و2020 جزءاً كبيراص من قيمتها لتصبح متاحة بسعر يماثل سعر مازدا CX-50 الهجينة الجديدة.",
-    "aiSummaryAr": "يقدم السوق المستعمل فرصة ذهبية لشراء شاحنة فورد الفاخرة مقابل ميزانية سيارة دفع رباعي مدمجة، مع قدرات سحب وقوة هائلة تفوق السيارات العادية.",
-    "bodyParagraphsAr": [
-      "عندما يفكر السائقون في شراء مركبة للاستخدام اليومي، فإنهم عادة ما يبحثون عن الراحة والأمان والاعتمادية ضمن ميزانية معقولة، مما يدف البعض لاختيار سيارات مدمجة مثل تويوتا راف فور أو مازدا CX-50 الهجينة الجديدة التي تبدأ أسعارها من نحو 35,500 دولار لطراز 2027.",
-      "على الجانب الآخر، يفضل قطاع واسع من السائقين اقتناء الشاحنات، وهنا يبرز طراز فورد F-150 Platinum المنتتج بين عامي 2018 و2020، والذي انخفض سعره الأصلي الذي كان يتجاوز 55,000 دولار ليصبح متاحاً اليوم في السوق المستعمل بنحو 35,000 دولار، وهو ما يوازي تماماً سعر سيارة مازدا الجديدة.",
-      "تتمتع فورد F-150 Platinum المستعملة بمقصورة فاخرة تضم مقاعد أمامية بخاصية التدليك، وتدفئة للمقاعد والمقود، ونظام صوتي فاخر من علامة Bang & Olufsen بـ10 مكبرات صوت، فضلاً عن عجلات معدنية مصقولة قياس 20 بوصة ومظهر خارجي هجومي وأنيق.",
-      "من الناحية الميكانيكية، تعتمد الشاحنة على محرك EcoBoost V6 سعة 3.5 لتر بشاحن توربيني مزدوج يولد قوة تبلغ 375 حصاناً وعزم دوران يصل إلى 470 رطل-قدم، مما يمنحها قدرة سحب هائلة تصل إلى 13,200 رطل، وحمولة سرير تصل إلى 2,870 رطل للطرازات المزودة بنظام الدفع الخلفي.",
-      "في المقابل، توفر مازدا CX-50 الهجينة كفاءة عالية في استهلاك الوقود بمعدل يقارب 38 ميلًا لكل جالون، بينما تقدم فورد مدى قيادة طويل على الطرق السريعة يصل إلى 600 أو حتى 700 ميل عند اختيار خزان الوقود الأكبر سعة 36 جالوناً، مما يجعل المقارنة بين الخيارين محط اهتمام الباحثين عن القيمة مقابل السعر."
-    ],
-    "fullReportGenerated": true,
-    "readTimeMinutes": 4,
-    "whatsNewAr": [
-      "انخفاض أسعار فورد F-150 Platinum موديلات 2018-2020 لمستوى سيارات الـ SUV الجديدة",
-      "مقارنة شاملة بين قدرات الشاحنة الأمريكية وميزات مازدا الهجينة",
-      "محرك V6 بقوة 375 حصاناً وقدرة سحب تصل إلى 13,200 رطل"
-    ],
-    "keyMetrics": [
-      "375 hp",
-      "470 lb-ft",
-      "13,200 lbs"
-    ],
-    "specsTable": [
-      {
-        "label": "Powertrain",
-        "value": "3.5-Liter Turbocharged V6"
-      },
-      {
-        "label": "Transmission",
-        "value": "10-Speed Automatic"
-      },
-      {
-        "label": "Drivetrain",
-        "value": "RWD or 4WD"
-      },
-      {
-        "label": "Horsepower",
-        "value": "375 hp"
-      },
-      {
-        "label": "Torque",
-        "value": "470 lb-ft"
-      },
-      {
-        "label": "Towing Capacity",
-        "value": "13,200 pounds"
-      }
-    ],
-    "categoryId": "prices",
-    "reportType": "news",
-    "stage": "pricing",
-    "tier": "B",
-    "importanceScore": 7,
-    "priorityScore": 19,
-    "regionIds": [
-      "world",
-      "usa",
-      "europe"
-    ],
-    "countryCode": "US",
-    "countryAr": "الولايات المتحدة",
-    "brandIds": [
-      "ford"
-    ],
-    "tunerIds": [],
-    "carIds": [],
-    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2018-ford-f-150-platinum.jpg",
-    "galleryImages": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2019_ford_f-150_crew-cab-pickup_limited_fq_oem_2_1280x855.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/02/2025-mazda-cx-50-hybrid-hero-shot-exterior.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2019_ford_f-150_crew-cab-pickup_limited_d_oem_1_1280x855.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2019_ford_f-150_crew-cab-pickup_limited_rq_oem_1_1280x855.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2019_ford_f-150_crew-cab-pickup_limited_i_oem_1_1280x855.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/02/ford-coyote-v8-engine.jpeg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "galleryUrls": [
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2018-ford-f-150-platinum.jpg",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2019_ford_f-150_crew-cab-pickup_limited_fq_oem_2_1280x855.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/02/2025-mazda-cx-50-hybrid-hero-shot-exterior.jpg?q=49&fit=crop&w=875&h=540&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2019_ford_f-150_crew-cab-pickup_limited_d_oem_1_1280x855.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2019_ford_f-150_crew-cab-pickup_limited_rq_oem_1_1280x855.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2025/06/2019_ford_f-150_crew-cab-pickup_limited_i_oem_1_1280x855.jpg?q=49&fit=crop&w=825&dpr=2",
-      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/02/ford-coyote-v8-engine.jpeg?q=49&fit=crop&w=825&dpr=2"
-    ],
-    "sourceName": "CarBuzz",
-    "sourceUrl": "https://carbuzz.com/used-ford-f-150-platinum-costs-less-than-new-mazda-cx-50-hybrid/",
-    "originalLanguage": "en",
-    "isTranslated": true,
-    "isAiProcessed": true,
-    "publishedAt": "2026-12-31T11:30:18+00:00",
-    "fetchedAt": "2026-12-31T12:45:03.371736+00:00",
-    "extraSources": [],
-    "auditedVersion": 2,
-    "auditedAt": "2027-01-01T04:29:49.833411+00:00"
   }
 ]

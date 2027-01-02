@@ -1,5 +1,320 @@
 [
   {
+    "id": "9daa09f8b97af599",
+    "titleAr": "تعديل خارق: مازدا مياتا تحصل على محرك كوينسيغ V8 بقوة 1,100 حصان",
+    "titleOriginal": "A Mazda Miata Is Getting A 1,100-HP Koenigsegg V8",
+    "summaryAr": "يتحول طراز مازدا مياتا موديل 1994 منخفض المسافة إلى تحفة فريدة بتجهيزه بمحرك V8 مأخوذ من سيارة كوينسيغ ريجيرا.",
+    "aiSummaryAr": "يستعرض هذا المشروع الجريء دمج هندسة السيارات الخارقة في هيكل كلاسيكي خفيف الوزن بفضل محرك الاحتراق العالي.",
+    "bodyParagraphsAr": [
+      "قام ستيف هاملتون بتحويل سيارة مازدا مياتا موديل 1994 منخفضة المسافة إلى تحفة فنية فريدة تشكل تحية تقدير للمؤسس كريستيان فون كوينسيغ.",
+      "يعتمد هذا المشروع الفريد من نوعه على زرع محرك V8 احتياطي مأخوذ مباشرة من سيارة كوينسيغ ريجيرا الشهيرة داخل مقصورة محرك مياتا الصغيرة.",
+      "تولد هذه التجهيزات الهائلة قوة مذهلة تبلغ 1,100 حصان، مما يرفع قدرات هذه السيارة الكلاسيكية خفيفة الوزن إلى مستويات غير مسبوقة في عالم التعديل.",
+      "يمثل هذا المشروع مزيجًا مجنونًا بين هندسة السيارات الخارقة السويدية العريقة ومنصة السيارات الرياضية اليابانية الأكثر شهرة في العالم."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 2,
+    "whatsNewAr": [
+      "استخدام محرك V8 احتياطي من كوينسيغ ريجيرا",
+      "توليد قوة هائلة تصل إلى 1,100 حصان",
+      "تحويل مازدا مياتا 1994 إلى مشروع تعديل استثنائي"
+    ],
+    "keyMetrics": [
+      "1,100 hp"
+    ],
+    "specsTable": [],
+    "categoryId": "tuning",
+    "reportType": "tuning",
+    "stage": "production",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe"
+    ],
+    "countryCode": "SE",
+    "countryAr": "السويد",
+    "brandIds": [
+      "mazda",
+      "koenigsegg"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://cdn.motor1.com/images/mgl/ko821Q/s3/6xpsgaw1wi.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://cdn.motor1.com/images/mgl/ko821Q/s3/6xpsgaw1wi.jpg"
+    ],
+    "sourceName": "Motor1",
+    "sourceUrl": "https://www.motor1.com/news/820603/koenigsegg-regera-miata-swap/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T15:00:00+00:00",
+    "fetchedAt": "2027-01-02T15:27:09.533853+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "d26b770a5e14d151",
+    "titleAr": "التاريخ الحقيقي للشحن التوربو: كيف سبقت إنترناشونال هارفيستر الجميع في عالم الدفع الرباعي",
+    "titleOriginal": "Not Porsche, Not GMC, This Was The First Turbocharged SUV",
+    "summaryAr": "قبل بورش وجي إم سي، كانت إنترناشونال هارفيستر رائدة في تقديم نظام الشحن التوربو لسيارات الدفع الرباعي خلال منتصف الستينيات.",
+    "aiSummaryAr": "تتبع هذا التقرير الجذور التاريخية لتقنية الشحن التوربو في سيارات الدفع الرباعي وصولاً إلى طراز سكاوت التاريخي.",
+    "bodyParagraphsAr": [
+      "عند الحديث عن أول سيارة رياضية متعددة الاستخدامات مزودة بشاحن توربيني، يتبادر إلى الذهن طرازات مثل جي إم سي تايقون أو بورش كايين توربو، لكن الحقيقة التاريخية تعود لفترة أقدم بكثير.",
+      "في منتصف الستينيات، قامت شركة معدات الزراعة إنترناشونال هارفيستر بتثبيت شاحن توربيني في طرازها العملي سكاوت، لتقدم أول مركبة دفع رباعي مزودة بهذا النظام.",
+      "تم إطلاق طراز سكاوت 80 الأساسي في عام 1961 بمحرك رباعي الأسطوانات سعة 2.5 لتر يولد 93 حصانًا وعزم دوران يبلغ 143 رطل-قدم.",
+      "بحلول عام 1964، قدمت الشركة خيار الشاحن التوربيني لمساعدة المزارعين في المرتفعات العالية، مما رفع القوة إلى 111 حصانًا وعزم الدوران إلى 166 رطل-قدم.",
+      "على الرغم من مواجهة بعض مشكلات القيادة والضمان، مهدت هذه الخطوة الطريق أمام تطور الأداء العالي في فئة سيارات الدفع الرباعي وصولاً إلى العصر الحديث."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "الكشف عن أول سيارة دفع رباعي بشاحن توربيني في التاريخ",
+      "دور إنترناشونال هارفيستر الريادي في الستينيات",
+      "تطور محركات الشحن التوربيني وصولاً للعصر الحديث"
+    ],
+    "keyMetrics": [
+      "111 hp",
+      "166 lb-ft"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "news",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 6,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa"
+    ],
+    "countryCode": "US",
+    "countryAr": "الولايات المتحدة",
+    "brandIds": [
+      "porsche",
+      "gmc"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "porsche-cayenne"
+    ],
+    "imageUrl": "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/l-intro-1797908964.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/intro-1797908964.jpg",
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/forced-induction-farm-truck-style-1797908965.jpg",
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/from-ranch-tool-to-street-rockets-1797908967.jpg",
+      "https://www.carscoops.com/img/uploads/embed/it-Z68wiN-1797821415.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/l-intro-1797908964.jpg",
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/intro-1797908964.jpg",
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/forced-induction-farm-truck-style-1797908965.jpg",
+      "https://www.carscoops.com/img/gallery/not-porsche-not-gmc-this-was-the-first-turbocharged-suv/from-ranch-tool-to-street-rockets-1797908967.jpg",
+      "https://www.carscoops.com/img/uploads/embed/it-Z68wiN-1797821415.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2357430/not-porsche-gmc-but-international-harvester-scout-first-turbocharged-suv/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T15:00:00+00:00",
+    "fetchedAt": "2027-01-02T15:27:09.534046+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "62847260efc1e037",
+    "titleAr": "أسرع وأبطأ السيارات الكهربائية في اختبارات الشحن لعام 2026",
+    "titleOriginal": "These Are the Fastest- and Slowest-Charging EVs We Tested in 2026",
+    "summaryAr": "اختبارات شاملة تكشف عن أداء الشحن السريع للسيارات الكهربائية لعام 2026، وتتدرج بين بورش كايين إلكتريك وطرازات أخرى.",
+    "aiSummaryAr": "تسليط الضوء على كفاءة وأوقات شحن البطاريات للسيارات الكهربائية الحديثة وفقاً لاختبارات الأداء الميدانية.",
+    "bodyParagraphsAr": [
+      "تخضع مئات السيارات الكهربائية الجديدة لاختبارات شاملة تقيس قدراتها الحقيقية على الطرق السريعة ومحطات الشحن منذ عام 2021.",
+      "تتصدر بورش كايين إلكتريك القائمة كأسرع سيارة كهربائية في الشحن، حيث تبلغ قدرة شحنها القصوى 383 كيلوواط مع معدل شحن متوسط قدره 239 كيلوواط.",
+      "تستطيع بطارية كايين توربو إلكتريك سعة 108 كيلوواط/ساعة الانتقال من نسبة شحن 10 إلى 90 بالمئة خلال 24 دقيقة فقط.",
+      "أظهرت الطرازات الأخرى مثل فولفو EX60 وميرسيدس-بنز GLC400 أداءً منافساً بقوة شحن عالية وأوقات شحن قياسية تناسب الاستخدام اليومي الطويل.",
+      "تؤكد هذه البيانات موضوعية الأرقام في تقييم مدى كفاءة البنية التحتية الكهربائية والتقنيات المستخدمة في الجيل الجديد من المركبات."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 5,
+    "whatsNewAr": [
+      "تصدر بورش كايين إلكتريك لاختبارات الشحن السريع",
+      "تسجيل أوقات شحن قياسية من 10 إلى 90 بالمئة",
+      "تقييم أداء المدى الحقيقي على الطرق السريعة"
+    ],
+    "keyMetrics": [
+      "1,139 hp",
+      "383 kW",
+      "24 min"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "review",
+    "stage": "delivery",
+    "tier": "A",
+    "importanceScore": 8,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "porsche",
+      "tesla"
+    ],
+    "tunerIds": [],
+    "carIds": [
+      "porsche-cayenne"
+    ],
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/df4f3d95-a549-4eaf-8f75-da9567db8229.jpg",
+    "galleryImages": [],
+    "galleryUrls": [
+      "https://hips.hearstapps.com/hmg-prod/images/df4f3d95-a549-4eaf-8f75-da9567db8229.jpg"
+    ],
+    "sourceName": "Car and Driver",
+    "sourceUrl": "https://www.caranddriver.com/news/a74812914/fastest-slowest-ev-charging-times-tested-2026/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T14:00:00+00:00",
+    "fetchedAt": "2027-01-02T15:27:09.534187+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "c640244e1f420635",
+    "titleAr": "سوبارو تكشف موعد إطلاق نسخة Wilderness الكهربائية بالكامل",
+    "titleOriginal": "Subaru Wilderness Models Are About To Enter Uncharted Territory: This Is When It Happens",
+    "summaryAr": "سوبارو تخطط للكشف عن نسخة Wilderness الوعرة لطراز Uncharted الكهربائي في 5 يناير 2027 قبيل معرض بروكسل للسيارات.",
+    "aiSummaryAr": "تستعد سوبارو لتوسيع عائلة إصدارات Wilderness الوعرة لتشمل السيارات الكهربائية عبر إطلاق نسخة خاصة من الطراز Uncharted مجهزة بلمسات تصميمية وعملية مخصصة للمغامرات.",
+    "bodyParagraphsAr": [
+      "في خطوة مفاجئة قادمة من أوروبا، شوّقت شركة سوبارو الجماهير لإطلاق نسخة Wilderness جديدة تعتمد على محرك كهربائي بالكامل، وذلك بعد نشر مقطع فيديو تشويقي عبر إنستغرام يلمح بوضوح إلى الطراز المنتظر القادم تحت اسم Uncharted Wilderness.",
+      "حدد الفرع الأوروبي للشركة موعد الكشف الرسمي ليتم في 5 يناير 2027، وذلك قُبيل انطلاق فعاليات معرض بروكسل للسيارات حيث ستعرض السيارة أمام الجمهور للمرة الأولى. ويأتي الفيديو التشويقي بعبارات تحفيزية مثل لا تقهر وغير مقيدة لتأكيد الطابع الوعر للسيارة.",
+      "تظهر لقطات المقدمة إضافات من البلاستيك المحبب فوق الشبك الوهمي، إضافة إلى تفاصيل تصميمية مستوحاة من ألياف الكربون المطروقة وأقواس عجلات بارزة تميز عائلة Wilderness، فضلاً عن تجهيز السيارة بإطار احتياطي كامل الحجم مثبت على سقف السيارة لعشاق الطرق الوعرة.",
+      "على الرغم من أن المشروع يبدو مقوداً من القسم الأوروبي لسوبارو، إلا أن احتمالية وصول الطراز إلى السوق الأمريكي تبقى واردة بقوة نظرًا لشعبية هذه الفئة الكبيرة في أمريكا، فضلاً عن كونها طريقة سهلة واقتصادية لتعزيز مبيعات الطراز وتمييزه عن تويوتا C-HR.",
+      "تأتي هذه الخطوة تماشياً مع التوجه العام لسوق السيارات نحو توفير نسخ ذات طابع وعر للمركبات الكهربائية، مثل حزمة XRT من هيونداي وفئة Trail من فورد، مما يجعل إضافة نسخة Wilderness لخيار كهربائي خطوة استراتيجية ناجحة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 3,
+    "whatsNewAr": [
+      "تحديد موعد الكشف الرسمي في 5 يناير 2027.",
+      "استهداف السوق الأوروبي والأمريكي المحتمل بنسخة Wilderness كهربائية.",
+      "إضافات تصميمية وعملية للطرق الوعرة تشمل أقواس عجلات وحماية للهيكل."
+    ],
+    "keyMetrics": [
+      "Jan 5, 2027"
+    ],
+    "specsTable": [],
+    "categoryId": "new_cars",
+    "reportType": "official",
+    "stage": "reveal",
+    "tier": "B",
+    "importanceScore": 7,
+    "priorityScore": 12,
+    "regionIds": [
+      "world",
+      "usa",
+      "europe",
+      "japan"
+    ],
+    "countryCode": "JP",
+    "countryAr": "اليابان",
+    "brandIds": [
+      "subaru"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/instappa-post-dgh_-2kbil1-1.jpg",
+    "galleryImages": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-12-30-00-38-19-www-instagram-com-144c70d7b641-f5b5170358857be620204178de3c5369.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-12-29-23-59-17-www-instagram-com-a122c8050243-41427388d1252dba4b70bea228fb983b.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "galleryUrls": [
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/instappa-post-dgh_-2kbil1-1.jpg",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-12-30-00-38-19-www-instagram-com-144c70d7b641-f5b5170358857be620204178de3c5369.jpg?q=49&fit=crop&w=825&dpr=2",
+      "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/2026-12-29-23-59-17-www-instagram-com-a122c8050243-41427388d1252dba4b70bea228fb983b.jpg?q=49&fit=crop&w=825&dpr=2"
+    ],
+    "sourceName": "CarBuzz",
+    "sourceUrl": "https://carbuzz.com/subaru-uncharted-wilderness-reveal-date-december-2026/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T13:02:18+00:00",
+    "fetchedAt": "2027-01-02T15:27:09.534546+00:00",
+    "extraSources": []
+  },
+  {
+    "id": "2237756b40af0ce1",
+    "titleAr": "دليل محركات BMW الشهيرة: لماذا يُعتبر الـ B58 الأسطورة الحديثة؟",
+    "titleOriginal": "What Makes BMW's Turbocharged B58 Inline-6 So Reliable?",
+    "summaryAr": "نظرة تفصيلية على أسباب اعتمادية وقوة محرك BMW ذي الست أسطوانات سعة 3.0 لتر توربو، وكيف أصبح الخيار المفضل للتعديل.",
+    "aiSummaryAr": "يستعرض التقرير الأسباب الهندسية التي تجعل محرك B58 من BMW، المصمم بهيكل مغلق وأجزاء داخلية مطروقة، يُقارن بمحرك 2JZ الأسطوري وقدرته على تحقيق أرقام تجاوزت 500 حصان.",
+    "bodyParagraphsAr": [
+      "حاز محرك BMW المزود بشاحن توربيني والمؤلف من 6 أسطوانات خطية سعة 3.0 لتر والمعروف باسم B58، على سمعة استثنائية من حيث القوة والاعتمادية وقدرته الفائقة على التعديل منذ طرحه قبل أكثر من عقد من الزمان. تم إنشاء هذا المحرك ليحل محل محرك N55 السابق، ويُنظر إليه من قبل الكثيرين باعتباره محرك Toyota 2JZ العصر الحديث، ويرجع فضل اعتماديته الكبيرة إلى طريقة بنائه وهندسته المتينة.",
+      "تكمن إحدى الأسباب الرئيسية لشهرة المحرك في تصميم الكتلة ذات السطح المغلق (Closed-Deck)، على عكس التصميم التقليدي ذي السطح المفتوح الذي يضحي ببعض القوة لصالح التبريد. في محرك B58، ترتبط قمم الأسطوانات معًا بقطعة صلبة من المعدن مع وجود فتحات صغيرة لوصول سائل التبريد إلى رأس الأسطوانة، كما زودت BMW المحرك بأذرع توصيل مطروقة وعمود كر من الصلب المطروق بدلاً من المكونات المسبوكة التقليدية.",
+      "شهد المحرك تحديثات متتالية منذ إطلاقه؛ ففي عام 2018 ظهر إصدار B58TU الذي جلب سلسلة توقيت معاد تصميمها وضغط حقن وقود ارتفع من 2,900 إلى أكثر من 5,000 رطل لكل بوصة مربعة. وفي عام 2022، أتى التحديث الأحدث B58TU2 مع نظام حقن مزدوج يدمج بين الحقن التقليدي في المانفولد والححقن المباشر لتقليل ترسبات الكربون والانبعاثات.",
+      "تتيح هذه المكونات الداخلية المطروحة والتصميم الهندسي إمكانية تعديل محرك B58 بسهولة لتوليد أكثر من 500 حصان باستخدام تعديلات بسيطة. كما استخدمت BMW هذا المحرك أساساً لمحرك S58 ثنائي التوربو الذي يغتدي طرازات مثل M3 وM4، مما ساعد في ترسيخ مكانة هذه السيارات كأيقونات حقيقية للأداء الخارق.",
+      "على الرغم من سمعته الطيبة، فإن المحرك ليس خالياً تماماً من العيوب؛ فهو عرضة لمشاكل حشية غطاء الصمامات التي قد تؤدي إلى تسرب الزيت بين 60,000 و100,000 ميل، إضافة إلى ضرورة تغيير فلاتر الزيت بانتظام. كما يوصي الخبراء بصيانة ناقل الحركة الأوتوماتيكي من ZF ذي السرعات الثماني كل 50,000 ميل أو خمس سنوات لضمان استمرار الأداء بأعلى كفاءة."
+    ],
+    "fullReportGenerated": true,
+    "readTimeMinutes": 4,
+    "whatsNewAr": [
+      "تحليل هندسي شامل لمحرك BMW B58 وأسباب تفوقه.",
+      "استعراض قدرات التعديل الخارقة وصولاً لأكثر من 500 حصان.",
+      "أبرز المشاكل الميكانيكية المحتملة ونصائح الصيانة الوقائية."
+    ],
+    "keyMetrics": [
+      "3.0L",
+      "500+ hp",
+      "5,000 psi"
+    ],
+    "specsTable": [],
+    "categoryId": "tech",
+    "reportType": "official",
+    "stage": "none",
+    "tier": "B",
+    "importanceScore": 8,
+    "priorityScore": 32,
+    "regionIds": [
+      "world",
+      "europe",
+      "usa",
+      "germany"
+    ],
+    "countryCode": "DE",
+    "countryAr": "ألمانيا",
+    "brandIds": [
+      "bmw"
+    ],
+    "tunerIds": [],
+    "carIds": [],
+    "imageUrl": "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/l-intro-1797909263.jpg",
+    "galleryImages": [
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/intro-1797909263.jpg",
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/bmw-kept-improving-it-and-tuners-love-it-1797909265.jpg",
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/the-b58s-known-weak-spots-1797909266.jpg"
+    ],
+    "galleryUrls": [
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/l-intro-1797909263.jpg",
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/intro-1797909263.jpg",
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/bmw-kept-improving-it-and-tuners-love-it-1797909265.jpg",
+      "https://www.carscoops.com/img/gallery/what-makes-bmws-turbocharged-b58-inline-6-so-reliable/the-b58s-known-weak-spots-1797909266.jpg"
+    ],
+    "sourceName": "Carscoops",
+    "sourceUrl": "https://www.carscoops.com/2357426/why-bmw-turbocharged-b58-inline-6-so-reliable/",
+    "originalLanguage": "en",
+    "isTranslated": true,
+    "isAiProcessed": true,
+    "publishedAt": "2027-01-02T13:00:00+00:00",
+    "fetchedAt": "2027-01-02T15:27:09.534381+00:00",
+    "extraSources": []
+  },
+  {
     "id": "d172f28d986d23d7",
     "titleAr": "3 سيارات مرسيدس كلاسيكية فاخرة يمكنك اقتناؤها بأسعار معقولة الآن",
     "titleOriginal": "3 Affordable Mercedes Collector's Cars You Can Buy Right Now",
